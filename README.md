@@ -3,7 +3,7 @@
 
 Experimental design and fabrication of an open-source polariscope for ice thin section analysis
 
-![Images/Saroma-ko_lagoon_rivermouth_thinsection.JPG]
+![Caption.](Images/Saroma-ko_lagoon_rivermouth_thinsection.JPG/JPG)
 
 ## 1. Introduction
 Polariscopes for ice thin section analysis either require an infrastructure-level laboratory investment ([G50 fabric analyser](https://www.russellheadinstruments.com/)) or are custom-made by laboratory technicians for in-house use. There are no off-the-shelf solutions for budget-limited ice engineers and scientists. The traditional device, generally referred to as a universal stage, has been called a Rigsby stage after late glaciologist George P. Rigsby (1915-2009). In honor of Rigsby, I would like to call this open-source polariscope device the _Rigsby stage 2.0_.
