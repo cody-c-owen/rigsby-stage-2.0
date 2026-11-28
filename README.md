@@ -22,13 +22,25 @@ My name is Cody and I am the creator of this project.
 In progress...
 
 ## 2. Methods
+
+### 2.1 Version 350
+Rigsby stage 2.0 version 350 is the larger design with nominal outer dimensions of 350 mm in length, width, and height. The stage is compatible with an acrylic sample plate of 210 mm by 210 mm.
+
+In progress...
+
+### 2.2 Version 200
+Rigsby stage 2.0 version 200 is the smaller design with nominal outer dimensions of 200 mm in length, width, and height. The stage is compatible with an acrylic sample plate of 120 mm by 120 mm.
+
 In progress...
 
 ## Repository contents
 In progress...
 
 ## License information
-The Rigsby stage 2.0 is licensed under the Creative Commons Attribution 4.0 International [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+The Rigsby stage 2.0 is licensed under the Creative Commons Attribution 4.0 International [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) [cc-by-image]][cc-by].
+
+[cc-by]: http://creativecommons.org
+[cc-by-image]: https://licensebuttons.net
 
 Best regards,
 
