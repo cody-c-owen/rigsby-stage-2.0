@@ -1,7 +1,7 @@
 # Rigsby stage 2.0
 ![License](https://img.shields.io/github/license/cody-c-owen/rigsby-stage-2.0)
 
-Experimental design and fabrication of an open-source polariscope for ice thin section analysis
+Experimental design and fabrication of an open-source polariscope for ice thin section analysis.
 
 <p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/Saroma-ko_lagoon_rivermouth_thinsection.JPG" width="480"></p>
 <p align="center"><b>Figure 1:</b> Horizontal thin section of ice taken on 24 February 2024 from the Saromabetsu River mouth.</p>
