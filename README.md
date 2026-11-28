@@ -37,11 +37,9 @@ In progress...
 In progress...
 
 ## License information
-The Rigsby stage 2.0 is licensed under the Creative Commons Attribution 4.0 International [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) [![cc-by-image]].
-
-[![CC BY 4.0](https://licensebuttons.net)](https://creativecommons.org)
-
-[cc-by-image]: [[https://licensebuttons.net](https://licensebuttons.net/l/by-nc/4.0/80x15.png)](https://licensebuttons.net/l/by/4.0/88x31.png)
+The Rigsby stage 2.0 is licensed under the Creative Commons Attribution 4.0 International [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) <a href="https://creativecommons.org">
+  <img src="https://licensebuttons.net/l/by/4.0/88x31.png" alt="CC BY 4.0" />
+</a>
 
 Best regards,
 
