@@ -1,11 +1,12 @@
 # Rigsby stage 2.0
+![License](https://img.shields.io/github/license/cody-c-owen/rigsby-stage-2.0)
 Experimental design and fabrication of an open-source polariscope for ice thin section analysis
 
 ## What the project does
 This project describes the experimental design and fabrication steps necessary to build your own polariscope (known as a Rigsby stage in the ice science/engineering community) for ice thin section analysis. The majority of the components can be fabricated by conventional FDM 3D printers using PLA or ABS material. Components which are not 3D-printed are common in most countries and can be purchased at hardware stores or online. Recommendations are given for these components.
 
 ## Why the project is useful
-Polariscopes for ice thin section analysis either require an infrastructure-level laboratory investment (https://www.russellheadinstruments.com/) or are custom-made by laboratory technicians for in-house use. There are no off-the-shelf solutions for budget-limited ice engineers and scientists. The traditional device, generally referred to as a universal stage, has been called a Rigsby stage after late glaciologist George P. Rigsby (1915-2009). In honor of Rigsby, I would like to call this open-source device the Rigsby stage 2.0.
+Polariscopes for ice thin section analysis either require an infrastructure-level laboratory investment [G50 fabric analyser](https://www.russellheadinstruments.com/) or are custom-made by laboratory technicians for in-house use. There are no off-the-shelf solutions for budget-limited ice engineers and scientists. The traditional device, generally referred to as a universal stage, has been called a Rigsby stage after late glaciologist George P. Rigsby (1915-2009). In honor of Rigsby, I would like to call this open-source device the Rigsby stage 2.0.
 
 ## How users can get started with the project
 In progress...
