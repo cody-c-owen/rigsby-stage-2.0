@@ -17,3 +17,19 @@ My name is Cody, feel free to contact me here on GitHub.
 
 ## Who maintains and contributes to the project
 My name is Cody and I am the creator of this project.
+
+## 1. Introduction
+In progress...
+
+## 2. Methods
+In progress...
+
+## Repository contents
+In progress...
+
+## License information
+The Rigsby stage 2.0 is licensed under the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Best regards,
+
+**Cody C. Owen**
