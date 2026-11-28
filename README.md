@@ -8,8 +8,10 @@ This project describes the experimental design and fabrication steps necessary t
 Polariscopes for ice thin section analysis are either prohibitively costly or are custom-made by laboratories for in-house use. There are no off-the-shelf solutions for budget-limited ice engineers and scientists.
 
 ## How users can get started with the project
+In progress...
 
 ## Where users can get help with your project
+In progress...
 
 ## Who maintains and contributes to the project
 My name is Cody and I am the creator of this project.
