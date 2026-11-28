@@ -37,11 +37,7 @@ In progress...
 In progress...
 
 ## License information
-The Rigsby stage 2.0 is licensed under the Creative Commons Attribution 4.0 International [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) <a href="https://creativecommons.org">
-  <img src="https://licensebuttons.net/l/by/4.0/88x31.png" alt="CC BY 4.0" />
-</a>
-
-<p xmlns:cc="http://creativecommons.org/ns#" >The Rigsby stage 2.0 is licensed under <a href="https://creativecommons.org" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">CC BY 4.0 <img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1" alt=""><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1" alt=""></a></p>
+<p xmlns:cc="http://creativecommons.org/ns#" >The Rigsby stage 2.0 is licensed under Creative Commons Attribution 4.0 International <a href="https://creativecommons.org" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">CC BY 4.0 <img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1" alt=""><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1" alt=""></a></p>
 
 
 Best regards,
