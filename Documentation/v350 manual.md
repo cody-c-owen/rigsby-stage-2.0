@@ -7,7 +7,7 @@
 
 The Rigsby stage 2.0 version-350 (v350) is an open-source polariscope design intended for ice thin section analysis. I hope that this design provides budget-limited ice scientists and engineers the means to build their own polariscope for ice thin section analysis. Let's define some terms.
 
-A polariscope is a device to view a thin section of ice in polarized light for the purpose of microstructural analysis. The light can be:
+A polariscope is a device to view a thin section of ice in transmitted polarized light for the purpose of microstructural analysis. The light can be:
 * crossed-polarized (orthogonal/perpendicular polarizer orientations)
 * plane-polarized (parallel polarizer orientations)
 * elliptically-polarized (orthogonal polarizer orientations with a wave-plate between the polarizers).
@@ -22,6 +22,16 @@ A polarizer is generally a plastic film or sheet with specific properties that f
 Only very rigorous, well-funded scientists care about the _a_-axis of each grain in their sample, which can be determined with complicated processes such as surface etching or electron backscatter diffraction ([Schulson and Duval, 2009](
 https://doi.org/10.1017/CBO9780511581397)). We are but poor, simple ice scientists and engineers, so we only focus on the _c_-axis of each grain, which is perpendicular to the dominant growth direction in sea and freshwater ice, and tells us something about the deformation and strength properties of the grain. To determine the _c_-axis of each grain, we inspect each grain and rotate the specimen relative to the polarizers. With this information, we can map the _c_-axis orientations relative to the polarizers and to each other. This is already more than what most studies include, and I do not blame them. Preparing ice thin sections and analyzing each grain in freezing conditions is not exactly the most pleasant experience. But hopefully, the Rigsby stage 2.0 can help make that experience faster and easier in your ice laboratory (or maybe even in the field!). 
 
-## 2.0
+## 2.0 Description
 
-## 3.0
+The v350 is in essence a table with four levels and four legs. In order from bottom to top:
+* First level is a support for the *light source*.
+* Second level is a support for the first *polarizer source*.
+* Third level is a support for the *ice source*.
+* Fourth level is a support for the second *polarizer source*.
+
+
+
+## 3.0 Fabrication
+
+## 4.0 Components to order 
