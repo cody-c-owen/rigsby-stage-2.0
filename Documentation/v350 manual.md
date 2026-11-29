@@ -56,7 +56,7 @@ Before proceeding with slicing the STL files and generating GCODE for your print
 You will need to purchase the following equipment which cannot be 3D printed.
 
 ### 4.1 Light source
-The light source can be a tracing lightpad, a light bulb with a diffuser, a modified ceiling light, whatever suits your needs. Make sure to find out the color temperature of the light source, you will need it for analysis at some point.
+The light source can be a tracing lightpad, a light bulb with a diffuser, a modified ceiling light, whatever suits your needs. Make sure to find out the color temperature of the light source (e.g., 4000 k), you will need it for analysis at some point.
 
 ### 4.2 Polarizers
 Linear polarizing film or sheets can be ordered from optics manufacturers. I have had success with [Edmond Optics](https://www.edmundoptics.eu/) and [Thorlabs](https://www.thorlabs.com/) in the past. For example, a linear polarizer which fits the v350 is [this one](https://www.edmundoptics.eu/ViewDocument/prnt_20242.pdf) from Edmond Optics.
