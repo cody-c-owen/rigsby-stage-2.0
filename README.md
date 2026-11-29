@@ -16,15 +16,10 @@ This project describes the experimental design and fabrication steps necessary t
 ### 2.1. Version-350
 [Rigsby stage 2.0 version-350 (v350)](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Documentation/v350%20instruction%20guide.md) is the larger design with nominal outer dimensions of 350 mm in length, width, and height. The stage is compatible with an acrylic specimen plate of 210 mm by 210 mm. The v350 is suitable for thin sections of 200 mm by 200 mm or smaller, compatible with ice cores from the Kovacs Mark V Ice Coring System (140 mm diameter). The v350 requires print bed dimensions of at least 350 mm by 350 mm, which is typically much larger than conventional hobby 3D printers. The alternative for smaller printers is to split the parts in your slicer software for printing, and then glue them together.
 
-![](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/Version%20350/rigsby%20stage%202.0%20v350%20Drawing.pdf)
-
 In progress...
 
 ### 2.2. Version-200
 [Rigsby stage 2.0 version-200 (v200)](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Documentation/v200%20instruction%20guide.md) is the smaller design with nominal outer dimensions of 200 mm in length, width, and height. The stage is compatible with an acrylic specimen plate of 120 mm by 120 mm. The v200 is suitable for thin sections of 110 mm by 110 mm or smaller, compatible with ice cores from the Kovacs Mark II Ice Coring System (90 mm diameter). The v200 requires print bed dimensions of at least 200 mm by 200 mm, which is typical for most conventional hobby 3D printers.
-
-![]([https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/Version%20350/rigsby%20stage%202.0%20v350%20Drawing.pdf](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/Version%20200/rigsby%20stage%202.0%20v200%20Drawing.pdf))
-
 
 In progress...
 
