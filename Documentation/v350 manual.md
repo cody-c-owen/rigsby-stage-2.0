@@ -74,7 +74,7 @@ Linear polarizing film or sheets can be ordered from optics manufacturers. I hav
 ### 4.4 Acrylic plates
 
 No matter the type of acrylic plates you buy, make sure that they are **cast** and NOT extruded acrylic. The difference in manufacturing is this:
-* Cast acrylic is poured into a mold and allowed to settle and cool to gain its form, releasing and residual stresses during the pouring process.
+* Cast acrylic is poured into a mold and allowed to settle and cool to gain its form, releasing any residual stresses from the pouring process.
 * Extruded acrylic is forced through a mold or form into its shape, which retains the residual stresses during cooling.
 
 Extruded acrylic contains residual stresses which are visible as stress-induced birefringence and will visually interfere your transmitted light system (e.g., you can observe this in a transparent ruler). Cast acrylic is much less likely to have stress-induced birefringence. If you do not believe me, order one of each and compare them in crossed-polarized light.
