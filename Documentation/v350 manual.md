@@ -40,10 +40,10 @@ When assembled, the light system goes something like this:
 ### 3.1 Files on files on files
 
 To allow for the most accessible form of open-source, I have included in this repository all necessary file types which describe the hardware:
-* CAD: Autodesk Fusion .f3d files for components and .f3z file for the assembly.
-* STL: .stl files of the components, which can be viewed in GitHub.
-* PROJECT: example .3mf project files of the components, which contain the relevant component orientation and printer settings to generate the G-code.
-* GCODE: example .gcode files to illustrate the file size and print duration in the file names.
+* [CAD](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/Version%20350/CAD): Autodesk Fusion .f3d files for components and .f3z file for the assembly.
+* [STL](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/Version%20350/STL): .stl files of the components, which can be viewed in GitHub.
+* [PROJECT](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/Version%20350/PROJECT): example .3mf project files of the components, which contain the relevant component orientation and printer settings to generate the G-code.
+* [GCODE](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/Version%20350/GCODE): example .gcode files to illustrate the file size, material type, and print duration in the file names.
 
 **Warning**: the files in the PROJECT folder are based on a specific slicer and printer and may not be readable in all slicer softwares.
 
