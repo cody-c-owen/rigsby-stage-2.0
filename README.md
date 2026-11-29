@@ -25,7 +25,7 @@ In progress...
 
 ## 2. References
 
-Nomura, D., Akino, R., Hara, K., Kanna, N., Kunimatsu, K., Kuramoto, T., Kuroi, R., Kurosaki, Y., Kurosawa, N., Makabe, R., Matoba, S., Matsuda, R., Mori, N., Narusawa, M., Nosaka, Y., Numata, M., Obata, H., Ohnishi, F., Owen, C. C., … Zhan, L. (2025). Overview of the SLOPE2024 for sea ice biogeochemistry and physics in Saroma-ko Lagoon, Hokkaido, Japan. Bulletin of Glaciological Research, 43(0), 25R01. https://doi.org/10.5331/bgr.25R01
+  Nomura, D., Akino, R., Hara, K., Kanna, N., Kunimatsu, K., Kuramoto, T., Kuroi, R., Kurosaki, Y., Kurosawa, N., Makabe, R., Matoba, S., Matsuda, R., Mori, N., Narusawa, M., Nosaka, Y., Numata, M., Obata, H., Ohnishi, F., Owen, C. C., … Zhan, L. (2025). Overview of the SLOPE2024 for sea ice biogeochemistry and physics in Saroma-ko Lagoon, Hokkaido, Japan. Bulletin of Glaciological Research, 43(0), 25R01. https://doi.org/10.5331/bgr.25R01
 
 ## Repository contents
 
