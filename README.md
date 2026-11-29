@@ -19,7 +19,7 @@ Rigsby stage 2.0 version-350 (v350) is the larger design with nominal outer dime
 In progress...
 
 ### 2.2. Version-200
-Rigsby stage 2.0 version-200 (v200) is the smaller design with nominal outer dimensions of 200 mm in length, width, and height. The stage is compatible with an acrylic specimen plate of 120 mm by 120 mm. The v200 is suitable for thin sections of 110 mm by 110 mm or smaller, compatible with ice cores from the Kovacs Mark II Ice Coring Systems (90 mm diameter). The v200 requires print bed dimensions of at least 200 mm by 200 mm, which is typical for most conventional hobby 3D printers.
+Rigsby stage 2.0 version-200 (v200) is the smaller design with nominal outer dimensions of 200 mm in length, width, and height. The stage is compatible with an acrylic specimen plate of 120 mm by 120 mm. The v200 is suitable for thin sections of 110 mm by 110 mm or smaller, compatible with ice cores from the Kovacs Mark II Ice Coring System (90 mm diameter). The v200 requires print bed dimensions of at least 200 mm by 200 mm, which is typical for most conventional hobby 3D printers.
 
 In progress...
 
