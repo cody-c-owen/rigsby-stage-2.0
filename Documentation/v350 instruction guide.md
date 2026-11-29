@@ -1,3 +1,4 @@
 # Rigsby stage 2.0 v350 instruction guide
 
-In progress...
+
+*WARNING: This document is under construction!*
