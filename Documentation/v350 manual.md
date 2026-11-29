@@ -69,7 +69,7 @@ The light source can be a tracing lightpad, a light bulb with a diffuser, a modi
 ### 4.2 Polarizers
 Linear polarizing film or sheets can be ordered from optics manufacturers. I have had success with [Edmond Optics](https://www.edmundoptics.eu/) and [Thorlabs](https://www.thorlabs.com/) in the past. For example, a linear polarizer which fits the v350 is [this one](https://www.edmundoptics.eu/ViewDocument/prnt_20242.pdf) from Edmond Optics.
 
-The polarizers will have to be cut to size: a diameter of 310 mm.
+The polarizers will have to be cut to size: a diameter of 320 mm.
 
 ### 4.3 Wave-plate
 
