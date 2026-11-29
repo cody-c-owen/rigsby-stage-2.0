@@ -42,7 +42,10 @@ When assembled, the light system goes something like this:
 You will need to purchase the following equipment which cannot be 3D printed.
 
 ### 4.1 Light source
-The light source can be a tracing lightpad, a light bulb with a diffuser, a modified ceiling light, whatever suits your needs (make sure to find out the color temperature of the light source, you will need it for analysis at some point).
+The light source can be a tracing lightpad, a light bulb with a diffuser, a modified ceiling light, whatever suits your needs. Make sure to find out the color temperature of the light source, you will need it for analysis at some point.
 
 ### 4.2 Polarizers
 Linear polarizing film or sheets can be ordered from optics manufacturers. I have had success with [Edmond Optics](https://www.edmundoptics.eu/) and [Thorlabs](https://www.thorlabs.com/) in the past.
+
+## Cost estimates
+Table 1 summarizes the costs associated with 3D printing and sourcing components based on my experience. Be forewarned, the 3D printing estimates are based on success on the first try, which almost never happens; include a cost buffer of 100 % for the 3D printing if you are new to 3D printing.
