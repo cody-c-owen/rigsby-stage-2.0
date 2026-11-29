@@ -5,7 +5,7 @@
 
 ## 1.0 Introduction
 
-The Rigsby stage 2.0 version-350 (v350) is an open-source polariscope design intended for ice thin section analysis. I hope that this design provides budget-limited ice scientists and engineers the means to build their own polariscope for ice thin section analysis. Here are some definitions.
+The Rigsby stage 2.0 version-350 (v350) is an open-source polariscope design intended for ice thin section analysis. I hope that this design provides budget-limited ice scientists and engineers the means to build their own polariscope for ice thin section analysis. Let's define some terms.
 
 A polariscope is a device to view a thin section of ice in polarized light for the purpose of microstructural analysis. The light can be:
 * crossed-polarized (orthogonal/perpendicular polarizer orientations)
