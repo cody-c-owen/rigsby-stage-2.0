@@ -24,7 +24,7 @@ https://doi.org/10.1017/CBO9780511581397)). We are but poor, simple ice scientis
 
 ## 2.0 Description
 
-The v350 is in essence a table with four levels and four legs. In order from bottom to top:
+The [v350](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/Version%20350/rigsby%20stage%202.0%20v350%20Drawing.pdf) is in essence a table with four levels and four legs. In order from bottom to top:
 * First level is a support for the *light source*.
 * Second level is a support for the first *polarizer source*.
 * Third level is a support for the *ice source*.
