@@ -45,9 +45,9 @@ To allow for the most accessible form of open-source, I have included in this re
 * PROJECT: .3mf project files of the components, which contain the relevant component orientation and printer settings to generate the gcode.
 * GCODE: example .gcode files to illustrate the file size and print duration in the file names.
 
-* Warning *: the files in the PROJECT folder are based on a specific slicer and printer and may not be readable in all slicer softwares.
+**Warning**: the files in the PROJECT folder are based on a specific slicer and printer and may not be readable in all slicer softwares.
 
-* Warning *: the files in the GCODE  folder are based on a specific slicer and printer and will not be readable on all printers.
+**Warning**: the files in the GCODE  folder are based on a specific slicer and printer and will not be readable on all printers.
 
 ## 4.0 Components to order
 
