@@ -37,7 +37,8 @@ When assembled, the light system goes something like this:
 
 What makes the v350 especially useful is the ability to rotate the polarizers relative to a stationary ice specimen. This is performed with the *gear shaft* which you can turn by hand, which rotates a *gear small* on each of the *polarizer source* levels, which in turn rotates a *gear big*, upon which is the polarizer. The polarizer film is sandwiched between two acrylic plates which support and protect the film.
 
-### 2.1 Gear design
+### 2.1 Gear system
+
 
 
 ## 3.0 Fabrication
