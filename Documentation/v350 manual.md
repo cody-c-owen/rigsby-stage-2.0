@@ -47,5 +47,14 @@ The light source can be a tracing lightpad, a light bulb with a diffuser, a modi
 ### 4.2 Polarizers
 Linear polarizing film or sheets can be ordered from optics manufacturers. I have had success with [Edmond Optics](https://www.edmundoptics.eu/) and [Thorlabs](https://www.thorlabs.com/) in the past.
 
+### 4.3 Wave-plate
+
+### 4.4 Acrylic plates
+
+#### 4.4.1 Polarizer plates
+
+#### 4.4.2 Ice specimen plates
+
+
 ## Cost estimates
 Table 1 summarizes the costs associated with 3D printing and sourcing components based on my experience. Be forewarned, the 3D printing estimates are based on success on the first try, which almost never happens; include a cost buffer of 100 % for the 3D printing if you are new to 3D printing.
