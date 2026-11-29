@@ -11,7 +11,7 @@ Polariscopes for ice thin section analysis either require an infrastructure-leve
 
 This project describes the experimental design and fabrication steps necessary to build your own polariscope for ice thin section analysis. The majority of the components can be fabricated by conventional FDM 3D printers using PLA or ABS material. Components which are not 3D-printed are common in most countries and can be purchased at hardware stores or online. Recommendations are given for these components.
 
-## 2. Methods
+## 2. Instruments
 
 ### 2.1. Version-350
 Rigsby stage 2.0 version-350 is the larger design with nominal outer dimensions of 350 mm in length, width, and height. The stage is compatible with an acrylic specimen plate of 210 mm by 210 mm.
