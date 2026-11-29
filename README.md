@@ -4,7 +4,7 @@
 Experimental design and fabrication of an open-source polariscope for ice thin section analysis.
 
 <p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/Saroma-ko_lagoon_rivermouth_thinsection.JPG" width="480"></p>
-<p align="center"><b>Figure 1:</b> Horizontal thin section of ice taken on 24 February 2024 from the Saromabetsu River mouth, viewed through crossed polarizers on a polariscope [[1]](https://doi.org/10.5331/bgr.25R01).</p>
+<p align="center"><b>Figure 1:</b> Horizontal thin section of ice taken on 24 February 2024 from the Saromabetsu River mouth, viewed through crossed polarizers on a polariscope <a href="https://doi.org/10.5331/bgr.25R01">[1]</a>.</p>
 
 [[1]](https://doi.org/10.5331/bgr.25R01)
 
