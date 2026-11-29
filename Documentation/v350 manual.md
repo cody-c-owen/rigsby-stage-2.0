@@ -37,4 +37,12 @@ When assembled, the light system goes something like this:
 
 ## 3.0 Fabrication
 
-## 4.0 Components to order 
+## 4.0 Components to order
+
+You will need to purchase the following equipment which cannot be 3D printed.
+
+### 4.1 Light source
+The light source can be a tracing lightpad, a light bulb with a diffuser, a modified ceiling light, whatever suits your needs (make sure to find out the color temperature of the light source, you will need it for analysis at some point).
+
+### 4.2 Polarizers
+Linear polarizing film or sheets can be ordered from optics manufacturers. I have had success with [Edmond Optics](https://www.edmundoptics.eu/) and [Thorlabs](https://www.thorlabs.com/) in the past.
