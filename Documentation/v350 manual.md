@@ -73,10 +73,21 @@ Linear polarizing film or sheets can be ordered from optics manufacturers. I hav
 
 ### 4.4 Acrylic plates
 
+No matter the type of acrylic plates you buy, make sure that they are **cast** and NOT extruded acrylic. The difference in manufacturing is this:
+* Cast acrylic is poured into a mold and allowed to settle and cool to gain its form, releasing and residual stresses during the pouring process.
+* Extruded acrylic is forced through a mold or form into its shape, which retains the residual stresses during cooling.
+
+Extruded acrylic contains residual stresses which are visible as stress-induced birefringence and will visually interfere your transmitted light system (e.g., you can observe this in a transparent ruler). Cast acrylic is much less likely to have stress-induced birefringence. If you do not believe me, order one of each and compare them in crossed-polarized light.
+
 #### 4.4.1 Polarizer plates
+
+To support the polarizer films, you will need to order cast acrylic plates:
+* four (4) items: 320 mm diameter, 3 mm thickness.
 
 #### 4.4.2 Ice specimen plates
 
+To support the ice specimens, you should to order cast acrylic plates:
+* two (2) items: 210 mm by 210 mm by 10 mm thickness.
 
 ## Cost estimates
 Table 1 summarizes the costs associated with 3D printing and sourcing components based on my experience. Be forewarned, the 3D printing estimates are based on success on the first try, which almost never happens; include a cost buffer of 100 % for the 3D printing if you are new to 3D printing.
