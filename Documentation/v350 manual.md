@@ -26,7 +26,7 @@ To determine the _c_-axis of each grain, we inspect each grain and rotate the sp
 
 ## 2.0 Description
 
-The [v350](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/Version%20350/rigsby%20stage%202.0%20v350%20Drawing.pdf) is in essence a table with four levels and four legs. In order from bottom to top:
+The [v350](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/Version%20350/rigsby%20stage%202.0%20v350%20Drawing.pdf) is in essence a table with four legs and four levels. The levels in order from bottom to top:
 * First level is a support for the *light source*.
 * Second level is a support for the first *polarizer source*.
 * Third level is a support for the *ice source*.
