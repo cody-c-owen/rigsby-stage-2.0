@@ -29,7 +29,7 @@ Nomura, D., Akino, R., Hara, K., Kanna, N., Kunimatsu, K., Kuramoto, T., Kuroi, 
 
 ## Repository contents
 
-* **/Documentation** - Assembly, use, and troubleshooting guides, as well as information on components used and associated costs.
+* **/Documentation** - Design, fabrication, assembly, and use and troubleshooting guides, as well as information on components used and associated costs.
 
 * **/Hardware** - Design files: CAD-->STL-->PROJECT-->GCODE.
 
