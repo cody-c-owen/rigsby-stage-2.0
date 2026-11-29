@@ -31,7 +31,7 @@ Nomura, D., Akino, R., Hara, K., Kanna, N., Kunimatsu, K., Kuramoto, T., Kuroi, 
 
 * **/Documentation** - Design, fabrication, assembly, and use and troubleshooting guides, as well as information on components used and associated costs.
 
-* **/Hardware** - Design files: CAD-->STL-->PROJECT-->GCODE.
+* **/Hardware** - Design files: CAD &rarr; STL &rarr; PROJECT &rarr; GCODE.
 
 * **/Images** -  Images used for this README file.
 
