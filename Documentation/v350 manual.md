@@ -37,6 +37,17 @@ When assembled, the light system goes something like this:
 
 ## 3.0 Fabrication
 
+### 3.1 Files on files on file
+
+To allow for the most accessible form of open-source, I have included in this repository all necessary file types which describe the hardware:
+* CAD: Autodesk Fusion .f3d files for components and .f3z file for the assembly.
+* STL: .stl files of the components, which can be viewed in GitHub.
+* PROJECT: .3mf project files of the components, which contain the relevant component orientation and printer settings to generate the gcode.
+* GCODE: example .gcode files to illustrate the file size and print duration in the file names.
+
+Warning: the files in the PROJECT folder are based on a specific slicer and printer and may not be readable in all slicer softwares.
+Warning: the files in the GCODE  folder are based on a specific slicer and printer and will not be readable on all printers.
+
 ## 4.0 Components to order
 
 You will need to purchase the following equipment which cannot be 3D printed.
