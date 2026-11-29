@@ -20,7 +20,9 @@ A polarizer is generally a plastic film or sheet with specific properties that f
 * fabric: crystallographic axes of each grain (_c_-axis and _a_-axis)
 
 Only very rigorous, well-funded scientists care about the _a_-axis of each grain in their sample, which can be determined with complicated processes such as surface etching or electron backscatter diffraction ([Schulson and Duval, 2009](
-https://doi.org/10.1017/CBO9780511581397)). We are but poor, simple ice scientists and engineers, so we only focus on the _c_-axis of each grain, which is perpendicular to the dominant growth direction in sea and freshwater ice, and tells us something about the deformation and strength properties of the grain. To determine the _c_-axis of each grain, we inspect each grain and rotate the specimen relative to the polarizers. With this information, we can map the _c_-axis orientations relative to the polarizers and to each other. This is already more than what most studies include, and I do not blame them. Preparing ice thin sections and analyzing each grain in freezing conditions is not exactly the most pleasant experience. But hopefully, the Rigsby stage 2.0 can help make that experience faster and easier in your ice laboratory (or maybe even in the field!). 
+https://doi.org/10.1017/CBO9780511581397)). We are but poor, simple ice scientists and engineers, so we only focus on the _c_-axis of each grain, which is perpendicular to the dominant growth direction in sea and freshwater ice, and tells us something about the deformation and strength properties of the grain. 
+
+To determine the _c_-axis of each grain, we inspect each grain and rotate the specimen relative to the polarizers. With this information, we can map the _c_-axis orientations relative to the polarizers and to each other. This is already more than what most studies include, and I do not blame them. Preparing ice thin sections and analyzing each grain in freezing conditions is not exactly the most pleasant experience. But hopefully, the Rigsby stage 2.0 can help make that experience faster and easier in your ice laboratory (or maybe even in the field!). 
 
 ## 2.0 Description
 
