@@ -10,7 +10,7 @@ The Rigsby stage 2.0 version-350 (v350) is an open-source polariscope design int
 A polariscope is a device to view a thin section of ice in polarized light for the purpose of microstructural analysis. The light can be:
 * crossed-polarized (orthogonal/perpendicular polarizer orientations)
 * plane-polarized (parallel polarizer orientations)
-* elliptically-polarized (orthogonal polarizer orientations with a wave-plate between the polarizers, usually at 45° to the lower polarizer).
+* elliptically-polarized (orthogonal polarizer orientations with a wave-plate between the polarizers).
 
 <p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/crossed-polarized%20example.JPG" width="240" >
 <img width="240" src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/parallel-polarized%20example.JPG"> <img width="240" src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/elliptical-polarized%20example.JPG"></p>
