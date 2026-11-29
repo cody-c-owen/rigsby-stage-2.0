@@ -37,7 +37,7 @@ When assembled, the light system goes something like this:
 
 ## 3.0 Fabrication
 
-### 3.1 Files on files on file
+### 3.1 Files on files on files
 
 To allow for the most accessible form of open-source, I have included in this repository all necessary file types which describe the hardware:
 * CAD: Autodesk Fusion .f3d files for components and .f3z file for the assembly.
