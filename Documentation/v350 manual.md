@@ -19,7 +19,7 @@ A polarizer is generally a plastic film or sheet with specific properties that f
 * texture: grain size and shape
 * fabric: crystallographic axes of each grain (_c_-axis and _a_-axis)
 
-Only very fancy people care about the _a_-axis of each grain in their sample, which can be determined with complicated processes such as surface etching or electron backscatter diffraction. We are but poor, simple ice scientists and engineers, so we only focus on the _c_-axis of each grain, which is perpendicular to the dominant growth direction of sea and freshwater ice, and tells us something about its deformation and strength properties.
+Only very fancy people care about the _a_-axis of each grain in their sample, which can be determined with complicated processes such as surface etching or electron backscatter diffraction. We are but poor, simple ice scientists and engineers, so we only focus on the _c_-axis of each grain, which is perpendicular to the dominant growth direction of sea and freshwater ice, and tells us something about the deformation and strength properties of the grain.
 
 ## 2.0
 
