@@ -1,4 +1,4 @@
-# Rigsby stage 2.0 v350 instruction guide
+# Rigsby stage 2.0 v350 manual
 
 
 *WARNING: This document is under construction!*
