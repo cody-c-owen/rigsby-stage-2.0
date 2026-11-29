@@ -30,7 +30,10 @@ The v350 is in essence a table with four levels and four legs. In order from bot
 * Third level is a support for the *ice source*.
 * Fourth level is a support for the second *polarizer source*.
 
-When assembled, the light system goes something like this: light source &rarr; first polarizer &rarr; ice specimen &rarr; second polarizer &rarr; viewer (camera or your beautiful eyes).
+When assembled, the light system goes something like this: 
+
+* crossed- and parallel-polarized system: light source &rarr; first polarizer &rarr; ice specimen &rarr; second polarizer &rarr; viewer (camera or your beautiful eyes)
+* elliptical-polarized system: light source &rarr; first polarizer &rarr; ice specimen &rarr; wave-plate &rarr; second polarizer &rarr; viewer.
 
 ## 3.0 Fabrication
 
