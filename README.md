@@ -31,6 +31,8 @@ Technology]. https://doi.org/10.4233/uuid:b8954e95-15d9-430d-b026-71f4cf99ef23
 
 Owen, C. C., & Hendrikse, H. (2023). An initial study of interference coloration for quantifying the texture and fabric of ice. Cold Regions Science and Technology, 206, 103735. https://doi.org/10.1016/j.coldregions.2022.103735
 
+Schulson, E. M., & Duval, P. (2009). Creep and fracture of ice. Cambridge University Press. https://doi.org/10.1017/CBO9780511581397
+
 ## Repository contents
 
 * **/Documentation** - Design, fabrication, assembly, and use and troubleshooting guides, as well as information on components used and associated costs.
