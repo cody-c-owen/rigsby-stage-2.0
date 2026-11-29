@@ -1,3 +1,3 @@
 # Rigsby stage 2.0 v200 instruction guide
 
-In progress...
+*WARNING: This document is under construction!*
