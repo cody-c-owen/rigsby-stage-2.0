@@ -14,12 +14,12 @@ This project describes the experimental design and fabrication steps necessary t
 ## 2. Methods
 
 ### 2.1. Version-350
-Rigsby stage 2.0 version-350 is the larger design with nominal outer dimensions of 350 mm in length, width, and height. The stage is compatible with an acrylic sample plate of 210 mm by 210 mm.
+Rigsby stage 2.0 version-350 is the larger design with nominal outer dimensions of 350 mm in length, width, and height. The stage is compatible with an acrylic specimen plate of 210 mm by 210 mm.
 
 In progress...
 
 ### 2.2. Version-200
-Rigsby stage 2.0 version-200 is the smaller design with nominal outer dimensions of 200 mm in length, width, and height. The stage is compatible with an acrylic sample plate of 120 mm by 120 mm.
+Rigsby stage 2.0 version-200 is the smaller design with nominal outer dimensions of 200 mm in length, width, and height. The stage is compatible with an acrylic specimen plate of 120 mm by 120 mm.
 
 In progress...
 
