@@ -63,31 +63,31 @@ Before proceeding with slicing the .stl files and generating G-code for your pri
 
 _Under construction..._
 
-#### 3.2.1 Legs
+#### 3.2.1. Legs
 
 _Under construction..._
 
-#### 3.2.2 Light source level
+#### 3.2.2. Light source level
 
 _Under construction..._
 
-#### 3.2.3 Polarizer source levels
+#### 3.2.3. Polarizer source levels
 
 _Under construction..._
 
-#### 3.2.4 Ice source level
+#### 3.2.4. Ice source level
 
 _Under construction..._
 
-#### 3.2.5 Gear big
+#### 3.2.5. Gear big
 
 _Under construction..._
 
-#### 3.2.6 Gear small
+#### 3.2.6. Gear small
 
 _Under construction..._
 
-#### 3.2.7 Gear shaft
+#### 3.2.7. Gear shaft
 
 _Under construction..._
 
