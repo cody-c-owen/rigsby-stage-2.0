@@ -41,7 +41,7 @@ What makes the v350 especially useful is the ability to rotate the polarizers re
 
 ### 2.1 Gear system
 
-
+_Under construction..._
 
 ## 3. Fabrication
 
