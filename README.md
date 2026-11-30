@@ -12,7 +12,7 @@ Experimental design and fabrication of an open-source polariscope for ice thin s
 ## 1. Introduction
 Polariscopes for ice thin section analysis either require an infrastructure-level laboratory investment (e.g., [G50 fabric analyser](https://www.russellheadinstruments.com/)) or are custom-made by laboratory technicians for in-house use. Off-the-shelf solutions for budget-limited ice engineers and scientists are simply not available. The traditional device, generally referred to as a universal stage, has been called a Rigsby stage after late glaciologist George P. Rigsby (1915-2009). In honor of Rigsby, I would like to call this open-source polariscope device the _Rigsby stage 2.0_.
 
-This project describes the experimental design and fabrication steps necessary to build your own polariscope for ice thin section analysis. The majority of the components can be fabricated by conventional FDM 3D printers using PLA or ABS material. Components which are not 3D-printed are common in most countries and can be purchased at hardware stores or online. Recommendations are given for these components.
+This project describes the experimental design and fabrication steps necessary to build your own polariscope for ice thin section analysis. The majority of the components can be fabricated by conventional FDM 3D printers using PLA or ABS filament. Components which are not 3D-printed are common in most countries and can be purchased at hardware stores or online. Recommendations are given for these components.
 
 ## 2. Designs
 
