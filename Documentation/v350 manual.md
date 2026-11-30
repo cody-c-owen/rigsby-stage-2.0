@@ -26,6 +26,8 @@ To determine the _c_-axis of each grain, we inspect each grain and rotate the sp
 
 ## 2. Description
 
+## 2.1. Overview
+
 The [v350](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/Version%20350/rigsby%20stage%202.0%20v350%20Drawing.pdf) is in essence a table with four legs and four levels. The levels in order from bottom to top:
 * First level is a support for the *light source*.
 * Second level is a support for the first *polarizer source*.
@@ -39,7 +41,7 @@ When assembled, the light system goes something like this:
 
 What makes the v350 especially useful is the ability to rotate the polarizers relative to a stationary ice specimen. This is performed with the *gear shaft* which you can turn by hand, which rotates a *gear small* on each of the *polarizer source* levels, which in turn rotates a *gear big*, upon which is the polarizer. The polarizer sheet ([Section 4.3](#43-polarizers)) is sandwiched between two acrylic plates ([Section 4.2.1](#421-polarizer-plates)) which support and protect the sheet. The *ice source* level has a hole with lip for an acrylic plate of 210 mm by 210 mm areal dimensions, which is used to support the ice specimen ([Section 4.2.2](#422-ice-specimen-plates)). The *light source* level is designed to accommodate a light source of some kind ([Section 4.1](#41-light-source)).
 
-### 2.1 Gear system
+### 2.1. Gear system
 
 _Under construction..._
 
