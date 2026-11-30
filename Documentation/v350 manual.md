@@ -103,3 +103,5 @@ A wave-plate sheet can be ordered from optics manufacturers. I have had success 
 
 ## Cost estimates
 Table 1 summarizes the costs associated with 3D printing and sourcing components based on my experience. Be forewarned, the 3D printing estimates are based on success on the first try, which almost never happens; include a cost buffer of 100 % for the 3D printing if you are new to 3D printing.
+
+_Under construction..._
