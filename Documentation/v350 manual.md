@@ -57,7 +57,7 @@ To allow for the most accessible form of open-source, I have included in this re
 
 **Warning**: the files in the GCODE folder are based on a specific slicer and printer and will not be readable on all printers.
 
-Before proceeding with slicing the .stl files and generating G-code for your printer, please read the entirety of **Section 3.0**.
+Before proceeding with slicing the .stl files and generating G-code for your printer, please read the entirety of [Section 3.0](#3.0-fabrication).
 
 ## 4.0 Components to order
 
