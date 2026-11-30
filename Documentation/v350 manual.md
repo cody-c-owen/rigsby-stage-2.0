@@ -37,7 +37,7 @@ When assembled, the light system goes something like this:
 * crossed- or parallel-polarized system: light source &rarr; first polarizer &rarr; ice specimen &rarr; second polarizer &rarr; viewer (camera or your beautiful eyes)
 * elliptical-polarized system: light source &rarr; first polarizer &rarr; ice specimen &rarr; wave-plate &rarr; second polarizer &rarr; viewer.
 
-What makes the v350 especially useful is the ability to rotate the polarizers relative to a stationary ice specimen. This is performed with the *gear shaft* which you can turn by hand, which rotates a *gear small* on each of the *polarizer source* levels, which in turn rotates a *gear big*, upon which is the polarizer. The polarizer film ([Section 4.2](#polarizers)) is sandwiched between two acrylic plates ([Section 4.4.1](#4.4.1-polarizer-plates)) which support and protect the film. The *ice source* level has a hole with lip for an acrylic plate of 210 mm by 210 mm areal dimensions, which is used to support the ice specimen ([Section 4.4.2](#4.4.2-ice-specimen-plates)). The *light source* level is designed to accommodate a light source of some kind ([Section 4.1](#4.1-light-source)).
+What makes the v350 especially useful is the ability to rotate the polarizers relative to a stationary ice specimen. This is performed with the *gear shaft* which you can turn by hand, which rotates a *gear small* on each of the *polarizer source* levels, which in turn rotates a *gear big*, upon which is the polarizer. The polarizer film ([Section 4.2](#polarizers)) is sandwiched between two acrylic plates ([Section 4.4.1](#441-polarizer-plates)) which support and protect the film. The *ice source* level has a hole with lip for an acrylic plate of 210 mm by 210 mm areal dimensions, which is used to support the ice specimen ([Section 4.4.2](#442-ice-specimen-plates)). The *light source* level is designed to accommodate a light source of some kind ([Section 4.1](#41-light-source)).
 
 ### 2.1 Gear system
 
@@ -57,7 +57,7 @@ To allow for the most accessible form of open-source, I have included in this re
 
 **Warning**: the files in the GCODE folder are based on a specific slicer and printer and will not be readable on all printers.
 
-Before proceeding with slicing the .stl files and generating G-code for your printer, please read the entirety of [Section 3.0](#3.0-fabrication).
+Before proceeding with slicing the .stl files and generating G-code for your printer, please read the entirety of [Section 3.0](#30-fabrication).
 
 ## 4.0 Components to order
 
