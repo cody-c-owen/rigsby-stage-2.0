@@ -3,7 +3,7 @@
 
 *WARNING: This document is under construction!*
 
-## 1.0 Introduction
+## 1. Introduction
 
 The Rigsby stage 2.0 version-350 (v350) is an open-source polariscope design intended for ice thin section analysis. I hope that this design provides budget-limited ice scientists and engineers the means to build their own polariscope for ice thin section analysis. Let's define some terms.
 
@@ -24,7 +24,7 @@ https://doi.org/10.1017/CBO9780511581397)). We are but poor, simple ice scientis
 
 To determine the _c_-axis of each grain, we inspect each grain and rotate the specimen relative to the polarizers. With this information, we can map the _c_-axis orientations relative to the polarizers and to each other. This is already more than what most studies include, and I do not blame them. Preparing ice thin sections and analyzing each grain in freezing conditions is not exactly the most pleasant experience. But hopefully, the Rigsby stage 2.0 can help make that experience faster and easier in your ice laboratory (or maybe even in the field!). 
 
-## 2.0 Description
+## 2. Description
 
 The [v350](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/Version%20350/rigsby%20stage%202.0%20v350%20Drawing.pdf) is in essence a table with four legs and four levels. The levels in order from bottom to top:
 * First level is a support for the *light source*.
@@ -43,9 +43,9 @@ What makes the v350 especially useful is the ability to rotate the polarizers re
 
 
 
-## 3.0 Fabrication
+## 3. Fabrication
 
-### 3.1 Files on files on files
+### 3.1. Files on files on files
 
 To allow for the most accessible form of open-source, I have included in this repository all necessary file types which describe the hardware:
 * [CAD](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/Version%20350/CAD): Autodesk Fusion .f3d files for components and .f3z file for the assembly.
@@ -59,16 +59,16 @@ To allow for the most accessible form of open-source, I have included in this re
 
 Before proceeding with slicing the .stl files and generating G-code for your printer, please read the entirety of [Section 3.0](#30-fabrication).
 
-## 4.0 Components to order
+## 4. Components to order
 
 You will need to purchase the following equipment which cannot be 3D printed.
 
-### 4.1 Light source
+### 4.1. Light source
 The light source can be a tracing lightpad, a light bulb with a diffuser, a modified ceiling light, whatever suits your needs. Make sure to find out the color temperature of the light source (e.g., 4000 k), you will need it for analysis at some point.
 
 In the Netherlands, I bought this [ceiling light](https://www.gamma.nl/assortiment/gamma-plafonniere-azoia-wit-30cm-18w-warm-wit-instelbaar/p/B323635) and fitted it with this [adapter](https://www.gamma.nl/assortiment/handson-eurosnoer-met-schakelaar-wit-2-meter/p/B122937) for conventional electrical outlets. Note that this is definitely not IP rated.
 
-### 4.2 Acrylic plates
+### 4.2. Acrylic plates
 
 No matter the type of acrylic plates you buy, make sure that they are **cast** and NOT extruded acrylic. The difference in manufacturing is this:
 * Cast acrylic is poured into a mold and allowed to settle and cool to gain its form, releasing any residual stresses from the pouring process.
@@ -76,28 +76,28 @@ No matter the type of acrylic plates you buy, make sure that they are **cast** a
 
 Extruded acrylic contains residual stresses which are visible as stress-induced birefringence and will visually interfere your transmitted light system (e.g., you can observe this in a transparent ruler). Cast acrylic is much less likely to have stress-induced birefringence. If you do not believe me, order one of each and compare them in crossed-polarized light.
 
-#### 4.2.1 Polarizer plates
+#### 4.2.1. Polarizer plates
 
 To support the polarizer sheets, you will need to order cast acrylic plates:
 * four (4) items: 320 mm diameter, 3 mm thickness.
 
 In the Netherlands, I was able to order these plates at [kunststofplatenshop.nl](https://kunststofplatenshop.nl/product/plexiglas-helder-3-mm/?configId=2bee43a6-79f9-4b3d-ef48-08df4c8161e6&configToken=3eba4de88fff05157f403da057d065c2).
 
-#### 4.2.2 Ice specimen plates
+#### 4.2.2. Ice specimen plates
 
 To support the ice specimens, you should to order cast acrylic plates:
 * two (2) items: 210 mm by 210 mm by 10 mm thickness.
 
 In the Netherlands, I was able to order these plates at [kunststofplatenshop.nl](https://kunststofplatenshop.nl/product/plexiglas-helder-10-mm/?configId=9d7f36d5-913e-40f1-f08b-08df4c8161e6&configToken=b64a2b723025e9cc8fbb9df77b974653).
 
-### 4.3 Polarizers
+### 4.3. Polarizers
 Linear polarizing sheets can be ordered from optics manufacturers. I have had success with [Edmond Optics](https://www.edmundoptics.eu/) and [Thorlabs](https://www.thorlabs.com/) in the past. For example, a linear polarizer which fits the v350 is [this one](https://www.edmundoptics.eu/ViewDocument/prnt_20242.pdf) from Edmond Optics.
 
 The polarizers will have to be cut to size: a diameter of 320 mm. 
 
 Each polarizer sheet comes with a plastic protective film covering both sides. I strongly recommend NOT removing them until after you have cut the polarizer into its final shape and size. Only after you have cut the polarizer do I suggest removing the protective film, and really only immediately before placing the polarizers between the acrylic polarizer plates. I say this because the polarizers can be easily scratched or damaged, and that damage is quite visible when viewing the transmitted light system. The other benefit to keeping the protective film on until installation is that you can mark the film with marker for more accurate cutting of the film.
 
-### 4.4 Wave-plate
+### 4.4. Wave-plate
 A wave-plate sheet can be ordered from optics manufacturers. I have had success with [Edmond Optics](https://www.edmundoptics.eu/) and [Thorlabs](https://www.thorlabs.com/) in the past. For example, a wave-plate which fits the v350 is [this one](https://www.edmundoptics.eu/ViewDocument/prnt_14725.pdf) from Edmond Optics.
 
 
