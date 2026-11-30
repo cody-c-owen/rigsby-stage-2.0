@@ -79,10 +79,14 @@ Extruded acrylic contains residual stresses which are visible as stress-induced 
 To support the polarizer sheets, you will need to order cast acrylic plates:
 * four (4) items: 320 mm diameter, 3 mm thickness.
 
+In the Netherlands, I was able to order these plates at [kunststofplatenshop.nl](https://kunststofplatenshop.nl/product/plexiglas-helder-3-mm/?configId=2bee43a6-79f9-4b3d-ef48-08df4c8161e6&configToken=3eba4de88fff05157f403da057d065c2).
+
 #### 4.2.2 Ice specimen plates
 
 To support the ice specimens, you should to order cast acrylic plates:
 * two (2) items: 210 mm by 210 mm by 10 mm thickness.
+
+In the Netherlands, I was able to order these plates at [kunststofplatenshop.nl](https://kunststofplatenshop.nl/product/plexiglas-helder-10-mm/?configId=9d7f36d5-913e-40f1-f08b-08df4c8161e6&configToken=b64a2b723025e9cc8fbb9df77b974653).
 
 ### 4.3 Polarizers
 Linear polarizing sheets can be ordered from optics manufacturers. I have had success with [Edmond Optics](https://www.edmundoptics.eu/) and [Thorlabs](https://www.thorlabs.com/) in the past. For example, a linear polarizer which fits the v350 is [this one](https://www.edmundoptics.eu/ViewDocument/prnt_20242.pdf) from Edmond Optics.
