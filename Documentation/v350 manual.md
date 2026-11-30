@@ -100,8 +100,11 @@ Each polarizer sheet comes with a plastic protective film covering both sides. I
 ### 4.4. Wave-plate
 A wave-plate sheet can be ordered from optics manufacturers. I have had success with [Edmond Optics](https://www.edmundoptics.eu/) and [Thorlabs](https://www.thorlabs.com/) in the past. For example, a wave-plate which fits the v350 is [this one](https://www.edmundoptics.eu/ViewDocument/prnt_14725.pdf) from Edmond Optics.
 
+## 5. Assembly
 
-## Cost estimates
+_Under construction..._
+
+## 6. Cost estimates
 Table 1 summarizes the costs associated with 3D printing and sourcing components based on my experience. Be forewarned, the 3D printing estimates are based on success on the first try, which almost never happens; include a cost buffer of 100 % for the 3D printing if you are new to 3D printing.
 
 _Under construction..._
