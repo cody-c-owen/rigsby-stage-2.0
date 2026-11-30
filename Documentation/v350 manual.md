@@ -15,7 +15,7 @@ A polariscope is a device to view a thin section of ice in transmitted polarized
 <p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/crossed-polarized%20example.JPG" width="240" >
 <img width="240" src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/parallel-polarized%20example.JPG"> <img width="240" src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/elliptical-polarized%20example.JPG"></p>
 
-A polarizer is generally a plastic film or sheet with specific properties that filters light into a certain orientation. A common example is sunglasses, which elliptically polarize light to reduce glare and brightness. A thin section of ice is simply a thin slice of ice, typically 2 mm or thinner (the sweet spot for analyzing most ice types is 0.5-1.0 mm) ([Owen and Hendrikse, 2023](https://www.sciencedirect.com/science/article/pii/S0165232X22002543?via%3Dihub)). Ice is often consisting of many crystals, or grains, and referred to as polycrystalline. A certain kind of exception can be found in quiescent bodies of freshwater like ponds and lakes, where the calm surface in freezing conditions permits the growth of grains which are larger than the ice sample itself; i.e., a single grain can be larger than the thin section. Analyzing a single grain can be an almost trivial process, so let's assume that our ice specimens are polycrystalline and consist of many grains. Microstructural analysis refers to the identification and quantification of the ice type based on two parts:
+A polarizer is generally a plastic film or sheet with specific properties that filters light into a certain orientation. A common example is sunglasses, which elliptically polarize light to reduce glare and brightness. A wave-plate is a material with a known birefringence which can be used to enhance the color contrast in the transmitted light system. A thin section of ice is simply a thin slice of ice, typically 2 mm or thinner (the sweet spot for analyzing most ice types is 0.5-1.0 mm) ([Owen and Hendrikse, 2023](https://www.sciencedirect.com/science/article/pii/S0165232X22002543?via%3Dihub)). Ice is often consisting of many crystals, or grains, and referred to as polycrystalline. A certain kind of exception can be found in quiescent bodies of freshwater like ponds and lakes, where the calm surface in freezing conditions permits the growth of grains which are larger than the ice sample itself; i.e., a single grain can be larger than the thin section. Analyzing a single grain can be an almost trivial process, so let's assume that our ice specimens are polycrystalline and consist of many grains. Microstructural analysis refers to the identification and quantification of the ice type based on two parts:
 * texture: grain size and shape
 * fabric: crystallographic axes of each grain (_c_-axis and _a_-axis)
 
@@ -66,6 +66,8 @@ You will need to purchase the following equipment which cannot be 3D printed.
 ### 4.1 Light source
 The light source can be a tracing lightpad, a light bulb with a diffuser, a modified ceiling light, whatever suits your needs. Make sure to find out the color temperature of the light source (e.g., 4000 k), you will need it for analysis at some point.
 
+In the Netherlands, I bought this [ceiling light](https://www.gamma.nl/assortiment/gamma-plafonniere-azoia-wit-30cm-18w-warm-wit-instelbaar/p/B323635) and fitted it with this [adapter](https://www.gamma.nl/assortiment/handson-eurosnoer-met-schakelaar-wit-2-meter/p/B122937) for conventional electrical outlets. Note that this is definitely not IP rated.
+
 ### 4.2 Acrylic plates
 
 No matter the type of acrylic plates you buy, make sure that they are **cast** and NOT extruded acrylic. The difference in manufacturing is this:
@@ -96,6 +98,8 @@ The polarizers will have to be cut to size: a diameter of 320 mm.
 Each polarizer sheet comes with a plastic protective film covering both sides. I strongly recommend NOT removing them until after you have cut the polarizer into its final shape and size. Only after you have cut the polarizer do I suggest removing the protective film, and really only immediately before placing the polarizers between the acrylic polarizer plates. I say this because the polarizers can be easily scratched or damaged, and that damage is quite visible when viewing the transmitted light system. The other benefit to keeping the protective film on until installation is that you can mark the film with marker for more accurate cutting of the film.
 
 ### 4.4 Wave-plate
+A wave-plate sheet can be ordered from optics manufacturers. I have had success with [Edmond Optics](https://www.edmundoptics.eu/) and [Thorlabs](https://www.thorlabs.com/) in the past. For example, a wave-plate which fits the v350 is [this one](https://www.edmundoptics.eu/ViewDocument/prnt_14725.pdf) from Edmond Optics.
+
 
 ## Cost estimates
 Table 1 summarizes the costs associated with 3D printing and sourcing components based on my experience. Be forewarned, the 3D printing estimates are based on success on the first try, which almost never happens; include a cost buffer of 100 % for the 3D printing if you are new to 3D printing.
