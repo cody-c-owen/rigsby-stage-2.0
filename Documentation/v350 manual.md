@@ -37,7 +37,7 @@ When assembled, the light system goes something like this:
 * crossed- or parallel-polarized system: light source &rarr; first polarizer &rarr; ice specimen &rarr; second polarizer &rarr; viewer (camera or your beautiful eyes)
 * elliptical-polarized system: light source &rarr; first polarizer &rarr; ice specimen &rarr; wave-plate &rarr; second polarizer &rarr; viewer.
 
-What makes the v350 especially useful is the ability to rotate the polarizers relative to a stationary ice specimen. This is performed with the *gear shaft* which you can turn by hand, which rotates a *gear small* on each of the *polarizer source* levels, which in turn rotates a *gear big*, upon which is the polarizer. The polarizer film ([Section 4.2](#42-polarizers)) is sandwiched between two acrylic plates ([Section 4.4.1](#441-polarizer-plates)) which support and protect the film. The *ice source* level has a hole with lip for an acrylic plate of 210 mm by 210 mm areal dimensions, which is used to support the ice specimen ([Section 4.4.2](#442-ice-specimen-plates)). The *light source* level is designed to accommodate a light source of some kind ([Section 4.1](#41-light-source)).
+What makes the v350 especially useful is the ability to rotate the polarizers relative to a stationary ice specimen. This is performed with the *gear shaft* which you can turn by hand, which rotates a *gear small* on each of the *polarizer source* levels, which in turn rotates a *gear big*, upon which is the polarizer. The polarizer film ([Section 4.3](#43-polarizers)) is sandwiched between two acrylic plates ([Section 4.2.1](#421-polarizer-plates)) which support and protect the film. The *ice source* level has a hole with lip for an acrylic plate of 210 mm by 210 mm areal dimensions, which is used to support the ice specimen ([Section 4.2.2](#422-ice-specimen-plates)). The *light source* level is designed to accommodate a light source of some kind ([Section 4.1](#41-light-source)).
 
 ### 2.1 Gear system
 
@@ -66,14 +66,7 @@ You will need to purchase the following equipment which cannot be 3D printed.
 ### 4.1 Light source
 The light source can be a tracing lightpad, a light bulb with a diffuser, a modified ceiling light, whatever suits your needs. Make sure to find out the color temperature of the light source (e.g., 4000 k), you will need it for analysis at some point.
 
-### 4.2 Polarizers
-Linear polarizing film or sheets can be ordered from optics manufacturers. I have had success with [Edmond Optics](https://www.edmundoptics.eu/) and [Thorlabs](https://www.thorlabs.com/) in the past. For example, a linear polarizer which fits the v350 is [this one](https://www.edmundoptics.eu/ViewDocument/prnt_20242.pdf) from Edmond Optics.
-
-The polarizers will have to be cut to size: a diameter of 320 mm.
-
-### 4.3 Wave-plate
-
-### 4.4 Acrylic plates
+### 4.2 Acrylic plates
 
 No matter the type of acrylic plates you buy, make sure that they are **cast** and NOT extruded acrylic. The difference in manufacturing is this:
 * Cast acrylic is poured into a mold and allowed to settle and cool to gain its form, releasing any residual stresses from the pouring process.
@@ -81,15 +74,22 @@ No matter the type of acrylic plates you buy, make sure that they are **cast** a
 
 Extruded acrylic contains residual stresses which are visible as stress-induced birefringence and will visually interfere your transmitted light system (e.g., you can observe this in a transparent ruler). Cast acrylic is much less likely to have stress-induced birefringence. If you do not believe me, order one of each and compare them in crossed-polarized light.
 
-#### 4.4.1 Polarizer plates
+#### 4.2.1 Polarizer plates
 
 To support the polarizer films, you will need to order cast acrylic plates:
 * four (4) items: 320 mm diameter, 3 mm thickness.
 
-#### 4.4.2 Ice specimen plates
+#### 4.2.2 Ice specimen plates
 
 To support the ice specimens, you should to order cast acrylic plates:
 * two (2) items: 210 mm by 210 mm by 10 mm thickness.
+
+### 4.3 Polarizers
+Linear polarizing film or sheets can be ordered from optics manufacturers. I have had success with [Edmond Optics](https://www.edmundoptics.eu/) and [Thorlabs](https://www.thorlabs.com/) in the past. For example, a linear polarizer which fits the v350 is [this one](https://www.edmundoptics.eu/ViewDocument/prnt_20242.pdf) from Edmond Optics.
+
+### 4.4 Wave-plate
+
+The polarizers will have to be cut to size: a diameter of 320 mm. Each polarizer film comes with a plastic protective film covering both sides. I strongly recommend NOT removing them until after you have cut the polarizer into its final shape and size. Only after you have cut the polarizer do I suggest removing the protective film, and really only immediately before placing the polarizers between the acrylic polarizer plates. I say this because the polarizers can be easily scratched or damaged, and that damage is quite visible when viewing the transmitted light system.
 
 ## Cost estimates
 Table 1 summarizes the costs associated with 3D printing and sourcing components based on my experience. Be forewarned, the 3D printing estimates are based on success on the first try, which almost never happens; include a cost buffer of 100 % for the 3D printing if you are new to 3D printing.
