@@ -57,7 +57,23 @@ To allow for the most accessible form of open-source, I have included in this re
 
 **Warning**: the files in the GCODE folder are based on a specific slicer and printer and will not be readable on all printers.
 
-Before proceeding with slicing the .stl files and generating G-code for your printer, please read the entirety of [Section 3.0](#30-fabrication).
+Before proceeding with slicing the .stl files and generating G-code for your printer, please read the entirety of [Section 3.0](#3-fabrication).
+
+### 3.2. 3D printing
+
+#### 3.2.1 Legs
+
+#### 3.2.2 Light source level
+
+#### 3.2.3 Polarizer source levels
+
+#### 3.2.4 Ice source level
+
+#### 3.2.5 Gear big
+
+#### 3.2.6 Gear small
+
+#### 3.2.7 Gear shaft
 
 ## 4. Components to order
 
