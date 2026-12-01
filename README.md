@@ -28,7 +28,7 @@ I would like to give credit to the organizations that funded, inspired, or other
 
 This project has received financial support from the Academy of Finland research project (348586) WindySea - Modelling engine to design, assess environmental impacts, and operate wind farms for ice-covered waters.
 
-<img width="400" height="100" alt="image" src="https://github.com/user-attachments/assets/ef9cdd8d-0740-4cbf-9550-fae54354807b" />
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/ef9cdd8d-0740-4cbf-9550-fae54354807b" />
 
 
 ## 4. References
