@@ -22,7 +22,14 @@ This project describes the experimental design and fabrication steps necessary t
 ### 2.2. Version-200
 [Rigsby stage 2.0 version-200 (v200)](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Documentation/v200%20manual.md) is the smaller design with nominal outer dimensions of 200 mm in length, width, and height. The stage is compatible with an acrylic specimen plate of 120 mm by 120 mm. The v200 is suitable for thin sections of 110 mm by 110 mm or smaller, compatible with ice cores from the Kovacs Mark II Ice Coring System (90 mm diameter). The v200 requires print bed dimensions of at least 200 mm by 200 mm, which is typical for most conventional hobby 3D printers.
 
-## 3. References
+## 3. Acknowledgements
+
+This project has received financial support from the Academy of Finland research project (348586) WindySea - Modelling engine to design, assess environmental impacts, and operate wind farms for ice-covered waters.
+
+<img width="867" height="174" alt="image" src="https://github.com/user-attachments/assets/ef9cdd8d-0740-4cbf-9550-fae54354807b" />
+
+
+## 4. References
 
 Nomura, D., Akino, R., Hara, K., Kanna, N., Kunimatsu, K., Kuramoto, T., Kuroi, R., Kurosaki, Y., Kurosawa, N., Makabe, R., Matoba, S., Matsuda, R., Mori, N., Narusawa, M., Nosaka, Y., Numata, M., Obata, H., Ohnishi, F., Owen, C. C., … Zhan, L. (2025). Overview of the SLOPE2024 for sea ice biogeochemistry and physics in Saroma-ko Lagoon, Hokkaido, Japan. Bulletin of Glaciological Research, 43(0), 25R01. https://doi.org/10.5331/bgr.25R01
 
