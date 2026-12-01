@@ -28,9 +28,12 @@ I would like to give credit to the organizations that inspired, funded, or other
 
 This project has received financial support from the Academy of Finland research project (348586) WindySea - Modelling engine to design, assess environmental impacts, and operate wind farms for ice-covered waters.
 
-<img width="200" alt="image" src="https://github.com/user-attachments/assets/ef9cdd8d-0740-4cbf-9550-fae54354807b" />
+<img width="240" alt="image" src="https://github.com/user-attachments/assets/ef9cdd8d-0740-4cbf-9550-fae54354807b" />
 
 This work was supported by TKI-Energy by the ‘Toeslag voor Topconsortia voor Kennis en Innovatie (TKI’s)’ of the Dutch Ministry of Economic Affairs and Climate Policy. (grant reference: TKITOE_WOZ_1906_TUD_SHIVER).
+
+<img width="420" alt="image" src="https://github.com/user-attachments/assets/07ea2608-7f94-4663-bfdc-a9b79e6bfc40" />
+
 
 
 ## 4. References
