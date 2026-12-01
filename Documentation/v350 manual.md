@@ -142,7 +142,7 @@ A wave-plate sheet can be ordered from optics manufacturers. I have had success 
 
 _Under construction..._
 
-### 5.1 Joining parts with glue
+### 5.1 Joining split components with glue
 
 _Under construction..._
 
