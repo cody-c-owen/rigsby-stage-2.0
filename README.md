@@ -26,10 +26,10 @@ This project describes the experimental design and fabrication steps necessary t
 
 I would like to give credit to the organizations that inspired, funded, or otherwise supported this esoteric hobby of mine:
 
-* Delft University of Technology (TU Delft), Department of Hydraulic Engineering
-* Norwegian University of Science and Technology (NTNU), Department of Civil and Environmental Engineering
-* Aalto University, Department of Marine and Arctic Technology
-* Hokkaido University, Institute of Low Temperature Science (ILTS)
+* Delft University of Technology ([TU Delft](https://www.tudelft.nl/en/ceg/about-faculty/departments/hydraulic-engineering)), Department of Hydraulic Engineering
+* Norwegian University of Science and Technology ([NTNU](https://www.ntnu.edu/ibm)), Department of Civil and Environmental Engineering
+* Aalto University, [Department of Marine and Arctic Technology](https://www.aalto.fi/en/marineandarctic)
+* Hokkaido University, Institute of Low Temperature Science ([ILTS](https://www2.lowtem.hokudai.ac.jp/en/))
 * [3BeePrinting](https://www.linkedin.com/company/3beeprinting/home/)
 
 This project has received financial support from the Academy of Finland research project (348586) WindySea - Modelling engine to design, assess environmental impacts, and operate wind farms for ice-covered waters.
