@@ -103,7 +103,7 @@ You will need to purchase the following equipment which cannot be 3D printed.
 ### 4.1. Light source
 The light source can be a tracing lightpad, a light bulb with a diffuser, a modified ceiling light, whatever suits your needs. Make sure to find out the color temperature of the light source (e.g., 4000 k), you will need it for analysis at some point.
 
-In the Netherlands, I bought this [ceiling light](https://www.gamma.nl/assortiment/gamma-plafonniere-azoia-wit-30cm-18w-warm-wit-instelbaar/p/B323635) and fitted it with this [adapter](https://www.gamma.nl/assortiment/handson-eurosnoer-met-schakelaar-wit-2-meter/p/B122937) for conventional electrical outlets. Note that this is definitely not IP rated.
+In the Netherlands, I bought this [ceiling light](https://www.gamma.nl/assortiment/prolight-plafondlamp-vigo-led-12w-rond-17cm-wit-ip20/p/B348453?channable=00b9c86964004233343834353311&gclsrc=aw.ds&&utm_source=google&utm_medium=cpc&utm_campaign=PPC%20-%20Shopping%20-%20SB%20-%20DECO%20-%20114%20VERLICHTING%20-%20Push&utm_id=23560144745&bg_source=ga&bg_campaign=23560144745&bg_kw=pla-2506046827665-mi-100421043-pi-B348453-ppi-2506046827665&bg_source_id=797231343751&mt=&stmt=&tid=pla-2506046827665&kw=&gad_source=1&gad_campaignid=23560144745&gbraid=0AAAAADqUGn8PtnCNiaXY0YKGj4UbHkqy2&gclid=Cj0KCQiA_bnYBhDcARIsANd3ZIricqIBlnJkLZHat-_uii5HOHPQLbZnPmUOPNr7C3XC8TTkPjU8_RkaAiTmEALw_wcB) for conventional electrical outlets. Note that this is definitely not IP rated.
 
 ### 4.2. Acrylic plates
 
