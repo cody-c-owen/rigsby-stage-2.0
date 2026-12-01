@@ -1,7 +1,7 @@
 # Rigsby stage 2.0 v350 manual
 
 
-*WARNING: This document is under construction!*
+:construction:*WARNING: This document is under construction!*:construction:
 
 ## 1. Introduction
 
