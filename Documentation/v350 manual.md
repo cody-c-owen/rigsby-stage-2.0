@@ -47,7 +47,7 @@ What makes the v350 especially useful is the ability to rotate the polarizers re
 
 ### 2.1. Gear system
 
-_Under construction..._
+:construction:_Under construction..._:construction:
 
 ## 3. Fabrication
 
@@ -67,7 +67,7 @@ Before proceeding with slicing the .stl files and generating G-code for your pri
 
 ### 3.2. 3D printing
 
-_Under construction..._
+:construction:_Under construction..._:construction:
 
 #### 3.2.1. Legs
 
@@ -75,27 +75,27 @@ _Under construction..._
 
 #### 3.2.2. Light source level
 
-_Under construction..._
+:construction:_Under construction..._:construction:
 
 #### 3.2.3. Polarizer source levels
 
-_Under construction..._
+:construction:_Under construction..._:construction:
 
 #### 3.2.4. Ice source level
 
-_Under construction..._
+:construction:_Under construction..._:construction:
 
 #### 3.2.5. Gear big
 
-_Under construction..._
+:construction:_Under construction..._:construction:
 
 #### 3.2.6. Gear small
 
-_Under construction..._
+:construction:_Under construction..._:construction:
 
 #### 3.2.7. Gear shaft
 
-_Under construction..._
+:construction:_Under construction..._:construction:
 
 ## 4. Components to order
 
@@ -140,13 +140,13 @@ A wave-plate sheet can be ordered from optics manufacturers. I have had success 
 
 ## 5. Assembly
 
-_Under construction..._
+:construction:_Under construction..._:construction:
 
 ### 5.1 Joining split components with glue
 
-_Under construction..._
+:construction:_Under construction..._:construction:
 
 ## 6. Cost estimates
 Table 1 summarizes the costs associated with 3D printing and sourcing components based on my experience. Be forewarned, the 3D printing estimates are based on success on the first try, which almost never happens; include a cost buffer of 100 % for the 3D printing if you are new to 3D printing.
 
-_Under construction..._
+:construction:_Under construction..._:construction:
