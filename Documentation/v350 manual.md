@@ -47,6 +47,8 @@ What makes the v350 especially useful is the ability to rotate the polarizers re
 
 ### 2.1. Gear system
 
+![](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/v350%20gear%20system.jpg)
+
 :construction:_Under construction..._:construction:
 
 ## 3. Fabrication
