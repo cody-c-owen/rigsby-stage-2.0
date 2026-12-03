@@ -120,7 +120,7 @@ Use the following slicer settings:
 | Supports           | Everywhere: grid or organic |
 | Seam position      | Aligned                     |
 
-:construction:_Under construction..._:construction:
+Four (4) *leg* components are required for the design.
 
 #### 3.2.2. Light source
 
@@ -139,7 +139,7 @@ Use the following slicer settings:
 | Supports           | None              |
 | Seam position      | Aligned           |
 
-:construction:_Under construction..._:construction:
+One (1) *light source* component is required for the design.
 
 #### 3.2.3. Polarizer source
 
@@ -158,7 +158,7 @@ Use the following slicer settings:
 | Supports           | None              |
 | Seam position      | Random            |
 
-:construction:_Under construction..._:construction:
+Two (2) *polarizer source* components are required for the design.
 
 #### 3.2.4. Ice source
 
@@ -177,7 +177,7 @@ Use the following slicer settings:
 | Supports           | None              |
 | Seam position      | Aligned           |
 
-:construction:_Under construction..._:construction:
+One (1) *ice source* component is required for the design.
 
 #### 3.2.5. Gear big
 
