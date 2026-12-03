@@ -54,11 +54,11 @@ The gear system was designed with simplicity and 3D-print fabrication limitation
 All gears are type spur and were designed based on this [YouTube video](https://www.youtube.com/watch?v=B8A_11o7QZ0). The design was made in AutoDesk Fusion following these steps:
 1. In Fusion, go to Utilites tab, go to Add-ins, go to Add-ins tab, select Python SpurGear, click Run.
 
-<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/v350%20spur%20gear%20step%201.jpg" width="360" >
+<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/v350%20spur%20gear%20step%201.jpg" width="720" >
 
 2. The following appears on the righthand side of the screen:
 
-<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/v350%20spur%20gear%20step%202.jpg" width="360" >
+<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/v350%20spur%20gear%20step%202.jpg" width="240" >
 
 3. Choose the following settings:
 
