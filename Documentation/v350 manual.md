@@ -82,6 +82,9 @@ All other changes made to the spur gears for the designs were performed in Autod
 
 ## 3. Fabrication
 
+> [!IMPORTANT]
+> Please read the entirety of [Section 3](#3-fabrication) before proceeding with printing!
+
 ### 3.1. Files on files on files
 
 To allow for the most accessible form of open-source, I have included in this repository all necessary file types which describe the hardware:
