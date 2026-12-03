@@ -44,7 +44,38 @@ When assembled, the light system goes something like this:
 
 What makes the v200 especially useful is the ability to rotate the polarizers relative to a stationary ice specimen. This is performed with the *gear shaft* which you can turn by hand, which rotates a *gear small* on each of the *polarizer source* levels, which in turn rotates a *gear big*, upon which is the polarizer. The polarizer sheet ([Section 4.3](#43-polarizers)) is sandwiched between two acrylic plates ([Section 4.2.1](#421-polarizer-plates)) which support and protect the sheet. The *ice source* level has a hole with lip for an acrylic plate of 210 mm by 210 mm areal dimensions, which is used to support the ice specimen ([Section 4.2.2](#422-ice-specimen-plates)). The *light source* level is designed to accommodate a light source of some kind ([Section 4.1](#41-light-source)).
 
-### 2.1. Gear system
+### 2.2. Gear system
+
+The gear system was designed with simplicity and 3D-print fabrication limitations in mind. On each of the *polarizer source* levels is a *gear small* and *gear big*. A *gear shaft* runs through both *gear small* components and is used to rotate them synchronously. 
+
+<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/v200%20gear%20system.jpg" width="360" >
+
+All gears are type spur and were designed based on this [YouTube video](https://www.youtube.com/watch?v=B8A_11o7QZ0). The design was made in Autodesk&#x00AE; Fusion following these steps:
+1. In Fusion, go to Utilites tab (1), go to Add-ins (2), go to Add-ins tab, select Python SpurGear (3), click Run (4):
+
+<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/v350%20spur%20gear%20step%201.jpg" width="720" >
+
+2. The following appears on the righthand side of the screen:
+
+<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/v350%20spur%20gear%20step%202.jpg" width="240" >
+
+3. Choose the following settings:
+
+| Configuration      | v200 big gear         | v200 small gear         |
+| ------------------ | --------------------- | ----------------------- |
+| Standard           | Metric                | Metric                  |
+| Pressure Angle     | 20 deg                | 20 deg                  |
+| Module             | 1                     | 1                       |
+| Number of Teeth    | 190                   | 19                      |
+| Backlash           | 0.15 mm               | 0.15 mm                 |
+| Root Fillet Radius | 0.5 mm                | 0.5 mm                  |
+| Gear Thickness     | 12 mm                 | 12 mm                   |
+| Hole Diameter      | 0 mm                  | 0 mm                    |
+| Pitch Diameter     | 190                   | 19                      |
+
+When the correct settings are selected, the Pitch Diameter should display the correct value at the bottom of the table. There is a 10:1 ratio between the *gear big* and the *gear small*. This means that there are 10 times as many teeth on the *gear big* as there are on the *gear small*. For simplicity of design for the v200, with the *polarizer plate* (acrylic circular plate) having a diameter of 170 mm, the pitch diameter is chosen as 190 mm, and the number of teeth as 190 for *gear big*. This means that the *gear small* has a pitch diameter of 19 mm, and 19 teeth. They are spaced with the pitch diameters coincident or tangential, meaning there is a distance of 19/2+190/2=104.5 mm between centers of the gears.
+
+All other changes made to the spur gears for the designs were performed in Autodesk&#x00AE; Fusion and can be found in the folders described below.
 
 :construction:_Under construction..._:construction:
 
