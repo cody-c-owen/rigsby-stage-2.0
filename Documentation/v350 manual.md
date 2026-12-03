@@ -49,7 +49,7 @@ What makes the v350 especially useful is the ability to rotate the polarizers re
 
 The gear system was designed with simplicity and 3D-print fabrication limitations in mind. On each of the *polarizer source* levels is a *gear small* and *gear big*. A *gear shaft* runs through both *gear small* components and is used to rotate them synchronously. 
 
-<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/v350%20gear%20system.jpg" width="240" >
+<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/v350%20gear%20system.jpg" width="360" >
 
 :construction:_Under construction..._:construction:
 
