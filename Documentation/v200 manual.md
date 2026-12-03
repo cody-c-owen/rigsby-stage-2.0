@@ -101,9 +101,14 @@ To allow for the most accessible form of open-source, I have included in this re
 
 The components in the following sections can be 3D printed using a conventional FDM printer and slicer software. Slicer software is used to convert an `.stl` file into a `.3mf` file which then can be used to generate the `.gcode`. The `.stl` file describes the geometry of a component. The `.3mf` file describes the project, consisting of the geometry of the component, its orientation on the build plate of the printer, and the printer settings. The `.gcode` file is the list of commands to the printer to manufacture the component.
 
-For a demonstration of the fabrication of the 3D-printed components for the v200, I show here how I oriented and printed the components. I used the slicer software [Prusa Slicer](https://www.prusa3d.com/p/prusaslicer/) for each of the components to import the `.stl` file, create the `.3mf` project file, and finally generate the `.gcode` file. I used an [Original Prusa i3 MK3S](https://help.prusa3d.com/product/mk3s) (print volume: 210 by 210 by 250 mm LxWxH) printer for printing the components. I printed all components in white or black standard PLA filament.
+For a demonstration of the fabrication of the 3D-printed components for the v200, I show here how I oriented and printed the components. I used the slicer software [Prusa Slicer](https://www.prusa3d.com/p/prusaslicer/) for each of the components to import the `.stl` file, create the `.3mf` project file, and finally generate the `.gcode` file. I used an [Original Prusa i3 MK3S](https://help.prusa3d.com/product/mk3s) (print volume: 210 by 210 by 250 mm LxWxH) printer for printing the components. I printed all components in white or black standard PLA filament. Unless otherwise specified, I used default settings of the slicer.
 
 #### 3.2.1. Legs
+
+I import [rigsby stage leg v200.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/Version%20200/STL/rigsby%20stage%20leg%20v200.stl) into the slicer and set the following orientation on the build plate:
+
+<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20leg%20v200%20build%20plate.jpg" width="480" >
+
 
 :construction:_Under construction..._:construction:
 
