@@ -51,7 +51,7 @@ The gear system was designed with simplicity and 3D-print fabrication limitation
 
 <p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/v350%20gear%20system.jpg" width="360" >
 
-All gears are type spur and were designed based on this [YouTube video](https://www.youtube.com/watch?v=B8A_11o7QZ0). The design was made in Autodesk Fusion following these steps:
+All gears are type spur and were designed based on this [YouTube video](https://www.youtube.com/watch?v=B8A_11o7QZ0). The design was made in Autodesk&copy; Fusion following these steps:
 1. In Fusion, go to Utilites tab, go to Add-ins, go to Add-ins tab, select Python SpurGear, click Run.
 
 <p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/v350%20spur%20gear%20step%201.jpg" width="720" >
@@ -76,7 +76,7 @@ All gears are type spur and were designed based on this [YouTube video](https://
 
 When the correct settings are input, the Pitch Diameter should display the correct value at the bottom of the table. There is a 10:1 ratio between the *gear big* and the *gear small*. This means that there are 10 times as many teeth on the *gear big* as there are on the *gear small*. For simplicity of design for the v350, with the *polarizer plate* (acrylic circular plate) having a diameter of 320 mm, the pitch diameter is chosen as 340 mm, and the number of teeth as 340 for *gear big*. This means that the *gear small* has a pitch diameter of 34 mm, and 34 teeth. They are spaced with the pitch diameters coincident or tangential, meaning there is a distance of 34/2+340/2=187 mm between centers of the gears.
 
-All other changes made to the spur gears for the designs were performed in Autodesk Fusion and can be found in the folders described below.
+All other changes made to the spur gears for the designs were performed in Autodesk&copy; Fusion and can be found in the folders described below.
 
 :construction:_Under construction..._:construction:
 
@@ -85,7 +85,7 @@ All other changes made to the spur gears for the designs were performed in Autod
 ### 3.1. Files on files on files
 
 To allow for the most accessible form of open-source, I have included in this repository all necessary file types which describe the hardware:
-* [CAD](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/Version%20350/CAD): Autodesk Fusion .f3d files for components and .f3z file for the assembly.
+* [CAD](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/Version%20350/CAD): Autodesk&copy; Fusion .f3d files for components and .f3z file for the assembly.
 * [STL](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/Version%20350/STL): .stl files of the components, which can be viewed in GitHub.
 * [PROJECT](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/Version%20350/PROJECT): example .3mf project files of the components, which contain the relevant component orientation and printer settings to generate the G-code.
 * [GCODE](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/Version%20350/GCODE): example .gcode files to illustrate the file size, material type, and print duration in the file names.
