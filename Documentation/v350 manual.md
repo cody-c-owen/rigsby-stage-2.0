@@ -62,6 +62,18 @@ All gears are type spur and were designed based on this [YouTube video](https://
 
 3. Choose the following settings:
 
+| Configuration      | ColorIce 350 big gear | ColorIce 350 small gear |
+| ------------------ | --------------------- | ----------------------- |
+| Standard           | Metric                | Metric                  |
+| Pressure Angle     | 20 deg                | 20 deg                  |
+| Module             | 1                     | 1                       |
+| Number of Teeth    | 340                   | 34                      |
+| Backlash           | 0.15 mm               | 0.15 mm                 |
+| Root Fillet Radius | 0.5 mm                | 0.5 mm                  |
+| Gear Thickness     | 12 mm                 | 12 mm                   |
+| Hole Diameter      | 0 mm                  | 0 mm                    |
+| Pitch Diameter     | 340 mm                | 34 mm                   |
+
 :construction:_Under construction..._:construction:
 
 ## 3. Fabrication
