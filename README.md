@@ -1,7 +1,7 @@
 # Rigsby stage 2.0
 ![License](https://img.shields.io/github/license/cody-c-owen/rigsby-stage-2.0)
 
-Experimental design and fabrication of an open-source polariscope for ice thin section analysis.
+Design and fabrication of an open-source polariscope for ice thin section analysis.
 
 <p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/Rigsby%20stage%202.0%20v350%20%26%20v200.jpg" width="360" >
 <img width="360" src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/Rigsby%20stage%202.0%20v350%20%26%20v200%20illuminated.jpg"></p>
