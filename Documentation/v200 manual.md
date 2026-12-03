@@ -100,7 +100,7 @@ To allow for the most accessible form of open-source, I have included in this re
 
 The components in the following sections can be 3D printed using a conventional FDM printer and slicer software. Slicer software is used to convert an `.stl` file into a `.3mf` file which then can be used to generate the `.gcode`. The `.stl` file describes the geometry of a component. The `.3mf` file describes the project, consisting of the geometry of the component, its orientation on the build plate of the printer, and the printer settings. The `.gcode` file is the list of commands to the printer to manufacture the component.
 
-For a demonstration of the fabrication of the 3D-printed components for the v200, I show here how I oriented and printed the components. I used the slicer software [Prusa Slicer](https://www.prusa3d.com/p/prusaslicer/) for each of the components to import the `.stl` file, create the `.3mf` project file, and finally generate the `.gcode` file. I used an [Original Prusa i3 MK3S](https://cdn.prusa3d.com/downloads/manual/prusa3d_manual_mk3s_en.pdf) (print volume: 210 by 210 by 250 mm LxWxH) printer for printing the components.
+For a demonstration of the fabrication of the 3D-printed components for the v200, I show here how I oriented and printed the components. I used the slicer software [Prusa Slicer](https://www.prusa3d.com/p/prusaslicer/) for each of the components to import the `.stl` file, create the `.3mf` project file, and finally generate the `.gcode` file. I used an [Original Prusa i3 MK3S](https://help.prusa3d.com/product/mk3s) (print volume: 210 by 210 by 250 mm LxWxH) printer for printing the components.
 
 :construction:_Under construction..._:construction:
 
