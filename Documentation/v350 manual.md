@@ -24,7 +24,7 @@ https://doi.org/10.1017/CBO9780511581397)). We are but poor, simple ice scientis
 
 To determine the _c_-axis of each grain, we inspect each grain and rotate the specimen relative to the polarizers. With this information, we can map the _c_-axis orientations relative to the polarizers and to each other. This is already more than what most studies include, and I do not blame them. Preparing ice thin sections and analyzing each grain in freezing conditions is not exactly the most pleasant experience. But hopefully, the Rigsby stage 2.0 can help make that experience faster and easier in your ice laboratory (or maybe even in the field!).
 
-[^1]: A certain kind of exception can be found in quiescent bodies of freshwater like ponds and lakes, where the calm surface in freezing conditions permits the growth of grains which are larger than the ice sample itself; i.e., a single grain can be larger than the thin section. Analyzing a single grain can be an almost trivial process, so let's assume that our ice specimens are polycrystalline and consist of many grains.
+[^1]: A certain kind of exception can be found in quiescent bodies of freshwater like ponds and [lakes](http://lakeice.squarespace.com/grain-size/;jsessionid=2109B3A624A2AD15CFCD4B68AB8ABA04.v5-web019), where the calm surface in freezing conditions permits the growth of grains which are larger than the ice sample itself; i.e., a single grain can be larger than the thin section. Analyzing a single grain can be an almost trivial process, so let's assume that our ice specimens are polycrystalline and consist of many grains.
 
 ## 2. Description
 
