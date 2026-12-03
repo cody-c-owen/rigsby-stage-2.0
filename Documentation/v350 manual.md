@@ -96,7 +96,7 @@ Before proceeding with slicing the `.stl` files and generating G-code for your p
 
 ### 3.2. 3D printing
 
-The components in the following sections can be 3D printed using a conventional FDM printer and slicer software. Slicer software is the tool used to convert an `.stl` file
+The components in the following sections can be 3D printed using a conventional FDM printer and slicer software. Slicer software is used to convert an `.stl` file into a `.3mf` file which then can be used to generate the `.gcode`. The `.stl` file describes the geometry of a component. The `.3mf` file describes the project, consisting of the geometry of the component, its orientation on the build plate of the printer, and the printer settings. The `.gcode` file is the list of commands to the printer to manufacture the component.
 
 For a demonstration of the fabrication of the 3D-printed components for the v350, I show here how I oriented and printed the components. I used the slicer software AnyCubic Next
 
