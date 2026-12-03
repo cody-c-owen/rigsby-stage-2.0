@@ -90,9 +90,11 @@ To allow for the most accessible form of open-source, I have included in this re
 * [PROJECT](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/Version%20350/PROJECT): the example `.3mf` project files of the components, which contain the relevant component orientation and printer settings to generate the G-code.
 * [GCODE](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/Version%20350/GCODE): the example `.gcode` files to illustrate the file size, material type, and print duration in the file names.
 
-**Warning**: the files in the PROJECT folder are based on a specific slicer and printer and may not be readable in all slicer softwares.
+[!WARNING]
+The files in the PROJECT folder are based on a specific slicer and printer and may not be readable in all slicer softwares.
 
-**Warning**: the files in the GCODE folder are based on a specific slicer and printer and will not be readable on all printers.
+[!WARNING]
+The files in the GCODE folder are based on a specific slicer and printer and will not be readable on all printers.
 
 Before proceeding with slicing the `.stl` files and generating G-code for your printer, please read the entirety of [Section 3](#3-fabrication).
 
