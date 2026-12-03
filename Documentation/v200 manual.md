@@ -4,6 +4,10 @@
      alt="GitHub Octocat" 
      style="width:20px;height:20px;border-radius:50%;vertical-align:middle;">
 
+<img src="https://github.com/get-icon/geticon/blob/master/icons/github-octocat.svg" 
+     alt="GitHub Octocat" 
+     style="width:16px;height:16px;border-radius:50%;vertical-align:middle;">
+
 > [!WARNING]
 > :construction:*This document is under construction!*:construction:
 
