@@ -103,7 +103,7 @@ The components in the following sections can be 3D printed using a conventional 
 
 For a demonstration of the fabrication of the 3D-printed components for the v200, I show here how I oriented and printed the components. I used the slicer software [Prusa Slicer](https://www.prusa3d.com/p/prusaslicer/) for each of the components to import the `.stl` file, create the `.3mf` project file, and finally generate the `.gcode` file. I used an [Original Prusa i3 MK3S](https://help.prusa3d.com/product/mk3s) (print volume: 210 by 210 by 250 mm LxWxH) printer for printing the components. I printed all components in white or black standard PLA filament. Unless otherwise specified, I used default settings of the slicer.
 
-#### 3.2.1. Legs
+#### 3.2.1. Leg
 
 Import [rigsby stage leg v200.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/Version%20200/STL/rigsby%20stage%20leg%20v200.stl) into the slicer and set the following orientation on the build plate:
 
@@ -111,21 +111,23 @@ Import [rigsby stage leg v200.stl](https://github.com/cody-c-owen/rigsby-stage-2
 
 Use the following slicer settings:
 
-| **Print setting**  | Value                       |
+| Print setting      | Value                       |
 | ------------------ | --------------------------- |
 | Layer height       | 0.2 mm                      |
 | Infill             | 15 %                        |
 | Infill pattern     | Gyroid or similar           |
-| Brim               | Outer                       |
+| Brim               | Outer only                  |
 | Supports           | Everywhere: grid or organic |
 
 :construction:_Under construction..._:construction:
 
 #### 3.2.2. Light source level
 
+Import [rigsby stage light source v200.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/Version%20200/STL/rigsby%20stage%20light%20source%20v200.stl) into the slicer and set the following orientation on the build plate:
+
 :construction:_Under construction..._:construction:
 
-#### 3.2.3. Polarizer source levels
+#### 3.2.3. Polarizer source level
 
 :construction:_Under construction..._:construction:
 
