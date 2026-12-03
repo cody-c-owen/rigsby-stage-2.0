@@ -83,7 +83,7 @@ All other changes made to the spur gears for the designs were performed in Autod
 ## 3. Fabrication
 
 > [!IMPORTANT]
-> Please read the entirety of [Section 3](#3-fabrication) before proceeding with slicing and printing!
+> Please read all of [Section 3](#3-fabrication) before proceeding with slicing and printing!
 
 ### 3.1. Files on files on files
 
