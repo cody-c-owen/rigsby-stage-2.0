@@ -81,19 +81,20 @@ All other changes made to the spur gears for the designs were performed in Autod
 
 ## 3. Fabrication
 
+> [!IMPORTANT]
+> Please read all of [Section 3](#3-fabrication) before proceeding with slicing and printing!
+
 ### 3.1. Files on files on files
 
 To allow for the most accessible form of open-source, I have included in this repository all necessary file types which describe the hardware:
-* [CAD](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/Version%20200/CAD): Autodesk Fusion .f3d files for components and .f3z file for the assembly.
-* [STL](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/Version%20200/STL): .stl files of the components, which can be viewed in GitHub.
-* [PROJECT](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/Version%20200/PROJECT): example .3mf project files of the components, which contain the relevant component orientation and printer settings to generate the G-code.
-* [GCODE](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/Version%20200/GCODE): example .gcode files to illustrate the file size, material type, and print duration in the file names.
+* [CAD](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/Version%20200/CAD): the Autodesk&#x00AE; Fusion `.f3d` files for components and `.f3z` file for the assembly.
+* [STL](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/Version%20200/STL): the `.stl` files of the components, which can be viewed in GitHub.
+* [PROJECT](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/Version%20200/PROJECT): the example `.3mf` project files of the components, which contain the relevant component orientation and printer settings to generate the G-code.
+* [GCODE](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/Version%20200/GCODE): the example `.gcode` files to illustrate the file size, material type, and print duration in the file names.
 
-**Warning**: the files in the PROJECT folder are based on a specific slicer and printer and may not be readable in all slicer softwares.
-
-**Warning**: the files in the GCODE folder are based on a specific slicer and printer and will not be readable on all printers.
-
-Before proceeding with slicing the .stl files and generating G-code for your printer, please read the entirety of [Section 3](#3-fabrication).
+> [!WARNING]
+> The files in the PROJECT folder are based on a specific slicer and printer and may not be readable in all slicer softwares.
+> The files in the GCODE folder are based on a specific slicer and printer and will not be readable on all printers.
 
 ### 3.2. 3D printing
 
