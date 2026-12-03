@@ -148,7 +148,7 @@ No matter the type of acrylic plates you buy, make sure that they are **cast** a
 
 Extruded acrylic contains residual stresses which are visible as stress-induced birefringence and will visually interfere your transmitted light system (e.g., you can observe this in a transparent ruler). Cast acrylic is much less likely to have stress-induced birefringence. If you do not believe me, order one of each and compare them in crossed-polarized light.
 
-<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/transparent%20ruler%20crossed%20polarized%20light.jpg" width="360" >
+<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/transparent%20ruler%20crossed%20polarized%20light.jpg" width="480" >
 
 #### 4.2.1. Polarizer plates
 
