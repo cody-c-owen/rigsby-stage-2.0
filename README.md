@@ -68,4 +68,4 @@ Best regards,
 
 **Cody C. Owen**
 
-![Description](Images/fw thin section rotation.gif)
+![Description](Images/fw ice thin section rotation.gif)
