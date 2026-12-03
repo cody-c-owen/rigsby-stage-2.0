@@ -68,4 +68,4 @@ Best regards,
 
 **Cody C. Owen**
 
-![Description](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/fw%20ice%20thin%20section%20rotation.gif)
+![Description](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/fw%20ice%20thin%20section%20rotation.gif "Lab-grown freshwater ice thin section rotated between crossed polarizers")
