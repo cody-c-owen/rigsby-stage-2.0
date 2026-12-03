@@ -1,15 +1,5 @@
 # Rigsby stage 2.0 v200 manual
 
-<img src="https://github.com/get-icon/geticon/blob/master/icons/github-octocat.svg" 
-     alt="GitHub Octocat" 
-     style="width:20px;height:20px;border-radius:50%;vertical-align:middle;">
-
-<img src="https://github.com/get-icon/geticon/blob/master/icons/github-octocat.svg" 
-     alt="GitHub Octocat" 
-     style="width:16px;height:16px;border-radius:50%;vertical-align:middle;">
-
-<img align="left" height="20" src="https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png" style="vertical-align: middle; margin-right: 5px;">
-
 > [!WARNING]
 > :construction:*This document is under construction!*:construction:
 
