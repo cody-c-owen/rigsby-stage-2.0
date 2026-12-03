@@ -83,7 +83,7 @@ All other changes made to the spur gears for the designs were performed in Autod
 ## 3. Fabrication
 
 > [!IMPORTANT]
-> Please read the entirety of [Section 3](#3-fabrication) before proceeding with printing!
+> Please read the entirety of [Section 3](#3-fabrication) before proceeding with slicing and printing!
 
 ### 3.1. Files on files on files
 
@@ -96,8 +96,6 @@ To allow for the most accessible form of open-source, I have included in this re
 > [!WARNING]
 > The files in the PROJECT folder are based on a specific slicer and printer and may not be readable in all slicer softwares.
 > The files in the GCODE folder are based on a specific slicer and printer and will not be readable on all printers.
-
-Before proceeding with slicing the `.stl` files and generating G-code for your printer, please read the entirety of [Section 3](#3-fabrication).
 
 ### 3.2. 3D printing
 
