@@ -157,7 +157,7 @@ In the Netherlands, I was able to order these plates at [kunststofplatenshop.nl]
 
 #### 4.2.2. Ice specimen plates
 
-To support the ice specimens, you should to order cast acrylic plates:
+To support the ice specimens, you should order cast acrylic plates:
 * two (2) items: 120 mm by 120 mm by 10 mm thickness.
 
 In the Netherlands, I was able to order these plates at [kunststofplatenshop.nl](https://kunststofplatenshop.nl/product/plexiglas-helder-10-mm/?configId=d7361a25-42a4-499b-bfda-08df4f8d19a0&configToken=a9e6b37cf1c7a59ea89400f7590febcd).
