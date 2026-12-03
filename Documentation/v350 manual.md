@@ -130,7 +130,7 @@ _Under construction..._
 
 :construction:_Under construction..._:construction:
 
-## 4. Components to order
+## 4. Components to purchase
 
 You will need to purchase the following equipment which cannot be 3D printed.
 
