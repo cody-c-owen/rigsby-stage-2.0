@@ -92,8 +92,6 @@ To allow for the most accessible form of open-source, I have included in this re
 
 > [!WARNING]
 > The files in the PROJECT folder are based on a specific slicer and printer and may not be readable in all slicer softwares.
-
-> [!WARNING]
 > The files in the GCODE folder are based on a specific slicer and printer and will not be readable on all printers.
 
 Before proceeding with slicing the `.stl` files and generating G-code for your printer, please read the entirety of [Section 3](#3-fabrication).
