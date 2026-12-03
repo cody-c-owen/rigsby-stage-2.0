@@ -122,7 +122,7 @@ Use the following slicer settings:
 
 :construction:_Under construction..._:construction:
 
-#### 3.2.2. Light source level
+#### 3.2.2. Light source
 
 Import [rigsby stage light source v200.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/Version%20200/STL/rigsby%20stage%20light%20source%20v200.stl) into the slicer and set the following orientation on the build plate:
 
@@ -141,11 +141,11 @@ Use the following slicer settings:
 
 :construction:_Under construction..._:construction:
 
-#### 3.2.3. Polarizer source level
+#### 3.2.3. Polarizer source
 
 :construction:_Under construction..._:construction:
 
-#### 3.2.4. Ice source level
+#### 3.2.4. Ice source
 
 :construction:_Under construction..._:construction:
 
