@@ -67,3 +67,5 @@ Schulson, E. M., & Duval, P. (2009). Creep and fracture of ice. Cambridge Univer
 Best regards,
 
 **Cody C. Owen**
+
+![Description](Images/fw thin section rotation.gif)
