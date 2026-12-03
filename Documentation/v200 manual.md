@@ -61,7 +61,7 @@ All gears are type spur and were designed based on this [YouTube video](https://
 
 3. Choose the following settings:
 
-| Configuration      | v200 big gear         | v200 small gear         |
+| Configuration      | v200 gear big         | v200 gear small         |
 | ------------------ | --------------------- | ----------------------- |
 | Standard           | Metric                | Metric                  |
 | Pressure Angle     | 20 deg                | 20 deg                  |
