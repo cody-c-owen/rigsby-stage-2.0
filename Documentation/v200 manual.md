@@ -111,7 +111,13 @@ Import [rigsby stage leg v200.stl](https://github.com/cody-c-owen/rigsby-stage-2
 
 Use the following slicer settings:
 
-
+| **Print setting**  | Value                       |
+| ------------------ | --------------------------- |
+| Layer height       | 0.2 mm                      |
+| Infill             | 15 %                        |
+| Infill pattern     | Gyroid or similar           |
+| Brim               | Outer                       |
+| Supports           | Everywhere: grid or organic |
 
 :construction:_Under construction..._:construction:
 
