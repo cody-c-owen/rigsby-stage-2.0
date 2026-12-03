@@ -53,7 +53,7 @@ Owen, C. C., & Hendrikse, H. (2023). An initial study of interference coloration
 
 Schulson, E. M., & Duval, P. (2009). Creep and fracture of ice. Cambridge University Press. https://doi.org/10.1017/CBO9780511581397
 
-## 4. Repository contents
+## 5. Repository contents
 
 * **/Documentation** - Design, fabrication, purchase, assembly, and use manuals, as well as information on associated costs.
 
@@ -61,7 +61,7 @@ Schulson, E. M., & Duval, P. (2009). Creep and fracture of ice. Cambridge Univer
 
 * **/Images** -  Images used for the .md files.
 
-## 5. License information
+## 6. License information
 <p xmlns:cc="http://creativecommons.org/ns#" >The Rigsby stage 2.0 is licensed under Creative Commons Attribution 4.0 International <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">CC BY 4.0 <img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1" alt=""><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1" alt=""></a></p>
 
 Best regards,
