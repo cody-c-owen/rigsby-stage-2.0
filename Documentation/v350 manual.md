@@ -12,7 +12,7 @@ A polariscope is a device to view a thin section of ice in transmitted polarized
 * plane-polarized (parallel polarizer orientations)
 * elliptically-polarized (orthogonal polarizer orientations with a wave-plate between the polarizers).
 
-<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/crossed-polarized%20example.JPG" width="240" onmouseover="showTooltip('Tooltip text')" >
+<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/crossed-polarized%20example.JPG" width="240" >
 <img width="240" src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/parallel-polarized%20example.JPG"> <img width="240" src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/elliptical-polarized%20example.JPG"></p>
 
 A polarizer is generally a plastic film or sheet with specific properties that filters light into a certain orientation. A common example is sunglasses, which elliptically polarize light to reduce glare and brightness. A wave-plate is a material with a known birefringence which can be used to enhance the color contrast in the transmitted light system. A thin section of ice is simply a thin slice of ice, typically 2 mm or thinner (the sweet spot for analyzing most ice types is 0.5-1.0 mm) ([Owen and Hendrikse, 2023](https://www.sciencedirect.com/science/article/pii/S0165232X22002543?via%3Dihub)). Ice is often consisting of many crystals, or grains, and referred to as polycrystalline[^1]. Microstructural analysis refers to the identification and quantification of the ice type based on two parts:
