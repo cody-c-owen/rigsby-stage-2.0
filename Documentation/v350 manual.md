@@ -45,7 +45,7 @@ When assembled, the light system goes something like this:
 
 What makes the v350 especially useful is the ability to rotate the polarizers relative to a stationary ice specimen. This is performed with the *gear shaft* which you can turn by hand, which rotates a *gear small* on each of the *polarizer source* levels, which in turn rotates a *gear big*, upon which is the polarizer. The *polarizer* ([Section 4.3](#43-polarizers)) is sandwiched between two acrylic plates, each called *polarizer plate* ([Section 4.2.1](#421-polarizer-plates)), which support and protect the sheet. The *ice source* level has a hole with lip for an acrylic plate of 210 mm by 210 mm areal dimensions, which is used to support the *ice specimen plate* ([Section 4.2.2](#422-ice-specimen-plates)). The *light source* level is designed to accommodate a light source of some kind ([Section 4.1](#41-light-source)).
 
-### 2.1. Gear system
+### 2.2. Gear system
 
 The gear system was designed with simplicity and 3D-print fabrication limitations in mind. On each of the *polarizer source* levels is a *gear small* and *gear big*. A *gear shaft* runs through both *gear small* components and is used to rotate them synchronously. 
 
