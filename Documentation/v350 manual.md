@@ -43,7 +43,7 @@ When assembled, the light system goes something like this:
 * crossed- or parallel-polarized system: light source &rarr; first polarizer &rarr; ice specimen &rarr; second polarizer &rarr; viewer (camera or your beautiful eyes)
 * elliptical-polarized system: light source &rarr; first polarizer &rarr; ice specimen &rarr; wave-plate &rarr; second polarizer &rarr; viewer.
 
-What makes the v350 especially useful is the ability to rotate the polarizers relative to a stationary ice specimen. This is performed with the *gear shaft* which you can turn by hand, which rotates a *gear small* on each of the *polarizer source* levels, which in turn rotates a *gear big*, upon which is the polarizer. The polarizer sheet ([Section 4.3](#43-polarizers)) is sandwiched between two acrylic plates ([Section 4.2.1](#421-polarizer-plates)) which support and protect the sheet. The *ice source* level has a hole with lip for an acrylic plate of 210 mm by 210 mm areal dimensions, which is used to support the ice specimen ([Section 4.2.2](#422-ice-specimen-plates)). The *light source* level is designed to accommodate a light source of some kind ([Section 4.1](#41-light-source)).
+What makes the v350 especially useful is the ability to rotate the polarizers relative to a stationary ice specimen. This is performed with the *gear shaft* which you can turn by hand, which rotates a *gear small* on each of the *polarizer source* levels, which in turn rotates a *gear big*, upon which is the polarizer. The *polarizer* ([Section 4.3](#43-polarizers)) is sandwiched between two acrylic plates, each called *polarizer plate* ([Section 4.2.1](#421-polarizer-plates)), which support and protect the sheet. The *ice source* level has a hole with lip for an acrylic plate of 210 mm by 210 mm areal dimensions, which is used to support the *ice specimen plate* ([Section 4.2.2](#422-ice-specimen-plates)). The *light source* level is designed to accommodate a light source of some kind ([Section 4.1](#41-light-source)).
 
 ### 2.1. Gear system
 
@@ -62,7 +62,7 @@ All gears are type spur and were designed based on this [YouTube video](https://
 
 3. Choose the following settings:
 
-| Configuration      | ColorIce 350 gear big | ColorIce 350 gear small |
+| Configuration      | v350 gear big         | v350 gear small         |
 | ------------------ | --------------------- | ----------------------- |
 | Standard           | Metric                | Metric                  |
 | Pressure Angle     | 20 deg                | 20 deg                  |
@@ -73,6 +73,9 @@ All gears are type spur and were designed based on this [YouTube video](https://
 | Gear Thickness     | 12 mm                 | 12 mm                   |
 | Hole Diameter      | 0 mm                  | 0 mm                    |
 | Pitch Diameter     | 340 mm                | 34 mm                   |
+
+When the correct settings are input, the Pitch Diameter should display the correct value at the bottom of the table. There is a 10:1 ratio between the big gear of the polarizer and the small gear of the shaft. This means that there are 10 times as many teeth on the big gear as there are on the small gear. For simplicity of design for the v350, with the *polarizer plate* (acrylic circular plate) having a diameter of 320 mm, the pitch diameter is chosen as 340 mm, and the number of teeth as 340 for *gear big*. This means that the *gear small* has a pitch diameter of 34 mm, and 34 teeth. They are spaced with the pitch diameters coincident or tangential, meaning there is a distance of 34/2+340/2=187 mm between centers of the gears.
+
 
 :construction:_Under construction..._:construction:
 
