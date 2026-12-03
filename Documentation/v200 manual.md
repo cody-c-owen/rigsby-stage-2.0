@@ -118,7 +118,7 @@ Use the following slicer settings:
 | Infill pattern     | Gyroid or similar           |
 | Brim               | Outer                       |
 | Supports           | Everywhere: grid or organic |
-| Seam               | Aligned                     |
+| Seam position      | Aligned                     |
 
 :construction:_Under construction..._:construction:
 
@@ -137,7 +137,7 @@ Use the following slicer settings:
 | Infill pattern     | Gyroid or similar |
 | Brim               | None              |
 | Supports           | None              |
-| Seam               | Aligned           |
+| Seam position      | Aligned           |
 
 :construction:_Under construction..._:construction:
 
@@ -148,6 +148,15 @@ Import [rigsby stage polarizer source v200.stl](https://github.com/cody-c-owen/r
 <p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20polarizer%20source%20v200%20build%20plate%20stl.jpg" height="240" > <img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20polarizer%20source%20v200%20build%20plate%203mf.jpg" height="240" ></p>
 
 Use the following slicer settings:
+
+| **Print settings** | **Values**        |
+| ------------------ | ----------------- |
+| Layer height       | 0.2 mm            |
+| Infill             | 15 %              |
+| Infill pattern     | Gyroid or similar |
+| Brim               | None              |
+| Supports           | None              |
+| Seam position      | Random            |
 
 :construction:_Under construction..._:construction:
 
