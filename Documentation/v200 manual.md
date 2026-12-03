@@ -189,6 +189,23 @@ One (1) *ice source* component is required for the design.
 
 #### 3.2.7. Gear shaft
 
+Import [rigsby stage gear shaft v200.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/Version%20200/STL/rigsby%20stage%20gear%20shaft%20v200.stl) into the slicer and set the following orientation on the build plate:
+
+<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20gear%20shaft%20v200%20build%20plate%20stl.jpg" height="240" > <img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20gear%20shaft%20v200%20build%20plate%203mf.jpg" height="240" ></p>
+
+Use the following slicer settings:
+
+| **Print settings** | **Values**        |
+| ------------------ | ----------------- |
+| Layer height       | 0.2 mm            |
+| Infill             | 15 %              |
+| Infill pattern     | Gyroid or similar |
+| Brim               | None              |
+| Supports           | None              |
+| Seam position      | Aligned           |
+
+One (1) *gear shaft* component is required for the design.
+
 :construction:_Under construction..._:construction:
 
 ## 4. Components to purchase
