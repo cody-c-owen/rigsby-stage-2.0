@@ -107,7 +107,7 @@ For a demonstration of the fabrication of the 3D-printed components for the v200
 
 Import [rigsby stage leg v200.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/Version%20200/STL/rigsby%20stage%20leg%20v200.stl) into the slicer and set the following orientation on the build plate:
 
-<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20leg%20v200%20build%20plate%20stl.jpg" width="480" > <img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20leg%20v200%20build%20plate%203mf.jpg" width="480" ></p>
+<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20leg%20v200%20build%20plate%20stl.jpg" height="360" > <img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20leg%20v200%20build%20plate%203mf.jpg" height="360" ></p>
 
 Use the following slicer settings:
 
