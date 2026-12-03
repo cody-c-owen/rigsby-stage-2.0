@@ -62,7 +62,7 @@ All gears are type spur and were designed based on this [YouTube video](https://
 
 3. Choose the following settings:
 
-| Configuration      | ColorIce 350 big gear | ColorIce 350 small gear |
+| Configuration      | ColorIce 350 gear big | ColorIce 350 gear small |
 | ------------------ | --------------------- | ----------------------- |
 | Standard           | Metric                | Metric                  |
 | Pressure Angle     | 20 deg                | 20 deg                  |
