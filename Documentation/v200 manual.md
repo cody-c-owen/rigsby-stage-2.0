@@ -8,6 +8,8 @@
      alt="GitHub Octocat" 
      style="width:16px;height:16px;border-radius:50%;vertical-align:middle;">
 
+<img align="left" height="20" src="https://assets-cdn.github.com/images/modules/logos_page/GitHub-Mark.png" style="vertical-align: middle; margin-right: 5px;">
+
 > [!WARNING]
 > :construction:*This document is under construction!*:construction:
 
