@@ -102,8 +102,6 @@ The components in the following sections can be 3D printed using a conventional 
 
 For a demonstration of the fabrication of the 3D-printed components for the v200, I show here how I oriented and printed the components. I used the slicer software [Prusa Slicer](https://www.prusa3d.com/p/prusaslicer/) for each of the components to import the `.stl` file, create the `.3mf` project file, and finally generate the `.gcode` file. I used an [Original Prusa i3 MK3S](https://help.prusa3d.com/product/mk3s) (print volume: 210 by 210 by 250 mm LxWxH) printer for printing the components. I printed all components in white or black standard PLA filament.
 
-:construction:_Under construction..._:construction:
-
 #### 3.2.1. Legs
 
 :construction:_Under construction..._:construction:
