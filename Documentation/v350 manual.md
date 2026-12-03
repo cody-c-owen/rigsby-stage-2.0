@@ -78,8 +78,6 @@ When the correct settings are selected, the Pitch Diameter should display the co
 
 All other changes made to the spur gears for the designs were performed in Autodesk&#x00AE; Fusion and can be found in the folders described below.
 
-:construction:_Under construction..._:construction:
-
 ## 3. Fabrication
 
 ### 3.1. Files on files on files
