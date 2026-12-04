@@ -207,4 +207,6 @@ The following table summarizes the costs associated with 3D printing and sourcin
 > [!NOTE]
 > Material quantities were rounded up to the nearest 5 g and were based on a 1 kg PLA filament cost of 25.00 EUR. Fabrication costs were determined based on energy cost of 0.50 EUR per kWh, average printer power consumption of 250 W, and print times were rounded up to the nearest hour. Purchase costs include taxes.
 
+[^2]: Costs are estimated in EUR as of December 2026.
+
 :construction:_Under construction..._:construction:
