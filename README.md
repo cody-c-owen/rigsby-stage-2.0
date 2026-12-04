@@ -8,7 +8,7 @@ Design and fabrication of an open-source polariscope for ice thin section analys
 
 ![Description](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/Saromabetsu%20River%20mouth%20ice.gif "Horizontal thin section of ice taken on 24 February 2024 from the Saromabetsu River mouth, viewed through crossed polarizers")
 
-<p align="center"><b>Teaser:</b> Horizontal thin section of ice taken on 24 February 2024 from the Saromabetsu River mouth, viewed through crossed polarizers on a polariscope <a href="https://doi.org/10.5331/bgr.25R01">(Nomura et al., 2025)</a>.</p>
+<p align="center"><b>Teaser:</b> Horizontal thin section of ice taken on 24 February 2024 from the Saromabetsu River mouth, rotated through crossed polarizers on a polariscope <a href="https://doi.org/10.5331/bgr.25R01">(Nomura et al., 2025)</a>.</p>
 
 ## 1. Introduction
 Polariscopes for ice thin section analysis either require an infrastructure-level laboratory investment (e.g., [G50 fabric analyser](https://www.russellheadinstruments.com/)) or are custom-made by laboratory technicians for in-house use. Off-the-shelf solutions for budget-limited ice engineers and scientists are simply not available (please prove me wrong). The traditional device, generally referred to as a universal stage, has been called a Rigsby stage after late glaciologist George P. Rigsby ([1915-2009](https://www.legacy.com/us/obituaries/sandiegouniontribune/name/george-rigsby-obituary?id=22332706)). In honor of Rigsby, I would like to call this open-source polariscope device the _Rigsby stage 2.0_.
