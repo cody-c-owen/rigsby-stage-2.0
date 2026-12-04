@@ -120,7 +120,7 @@ Use the following slicer settings:
 | Supports           | Everywhere: grid or organic |
 | Seam position      | Aligned                     |
 
-Four (4) *leg* components are required for the design.
+Four (4) *leg* components are required to be printed.
 
 #### 3.2.2. Light source
 
@@ -139,7 +139,7 @@ Use the following slicer settings:
 | Supports           | None              |
 | Seam position      | Aligned           |
 
-One (1) *light source* component is required for the design.
+One (1) *light source* component is required to be printed.
 
 #### 3.2.3. Polarizer source
 
@@ -158,7 +158,7 @@ Use the following slicer settings:
 | Supports           | None              |
 | Seam position      | Random            |
 
-Two (2) *polarizer source* components are required for the design.
+Two (2) *polarizer source* components are required to be printed.
 
 #### 3.2.4. Ice source
 
@@ -177,9 +177,26 @@ Use the following slicer settings:
 | Supports           | None              |
 | Seam position      | Aligned           |
 
-One (1) *ice source* component is required for the design.
+One (1) *ice source* component is required to be printed.
 
 #### 3.2.5. Gear big
+
+Import [rigsby stage gear big v200.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/Version%20200/STL/rigsby%20stage%20gear%20big%20v200.stl) into the slicer and set the following orientation on the build plate:
+
+<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20gear%20big%20v200%20build%20plate%20stl.jpg" height="240" > <img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20gear%20big%20v200%20build%20plate%203mf.jpg" height="240" ></p>
+
+Use the following slicer settings:
+
+| **Print settings** | **Values**                  |
+| ------------------ | --------------------------- |
+| Layer height       | 0.2 mm                      |
+| Infill             | 15 %                        |
+| Infill pattern     | Gyroid or similar           |
+| Brim               | None                        |
+| Supports           | Everywhere: grid or organic |
+| Seam position      | Random                      |
+
+Two (2) *gear big* components are required to be printed.
 
 :construction:_Under construction..._:construction:
 
@@ -204,7 +221,7 @@ Use the following slicer settings:
 | Supports           | None              |
 | Seam position      | Aligned           |
 
-One (1) *gear shaft* component is required for the design.
+One (1) *gear shaft* component is required to be printed.
 
 ## 4. Components to purchase
 
