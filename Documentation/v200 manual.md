@@ -307,6 +307,14 @@ A wave-plate sheet can be ordered from optics manufacturers. I have had success 
 
 ## 5. Assembly
 
+Once you have printed and purchased all of the components, you can proceed with assembly! Let's begin:
+
+1. Attach the *light source*, *polarizer source*, *ice source*, and other *polarizer source* to two *leg* components as shown below. The connection points need to be pressed firmly together and are held in place by friction.
+
+
+
+2. 
+
 :construction:_Under construction..._:construction:
 
 ## 6. Cost estimates
