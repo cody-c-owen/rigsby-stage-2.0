@@ -307,6 +307,22 @@ A wave-plate sheet can be ordered from optics manufacturers. I have had success 
 ## 6. Cost estimates
 The following table summarizes the costs associated with 3D printing and sourcing components based on my experience[^2]. Be forewarned, the 3D printing estimates are based on success on the first try, which almost never happens; include a cost buffer of 100 % for the 3D printing if you are new to 3D printing.
 
+| Component          | Quantity | Material cost | Fabrication cost | Purchase cost | Subtotal   |
+| ------------------ | -------: | ------------- | ---------------- | ------------- | ---------- |
+| Light source       |        1 | EUR 2.14      | EUR 0.35         | EUR 0.00      | EUR 2.49   |
+| Leg                |        4 | EUR 1.69      | EUR 0.35         | EUR 0.00      | EUR 8.15   |
+| Polarizer source   |        2 | EUR 1.69      | EUR 0.30         | EUR 0.00      | EUR 3.98   |
+| Ice source         |        1 | EUR 2.25      | EUR 0.35         | EUR 0.00      | EUR 2.60   |
+| Gear big           |        2 | EUR 1.01      | EUR 0.25         | EUR 0.00      | EUR 2.53   |
+| Gear small         |        2 | EUR 0.11      | EUR 0.05         | EUR 0.00      | EUR 0.33   |
+| Gear shaft         |        1 | EUR 0.23      | EUR 0.05         | EUR 0.00      | EUR 0.28   |
+| Polarizer plate    |        4 | EUR 0.00      | EUR 0.00         | EUR 3.64      | EUR 14.56  |
+| Polarizer          |        2 | EUR 0.00      | EUR 0.00         | EUR 64.50     | EUR 129.00 |
+| Ice specimen plate |        2 | EUR 0.00      | EUR 0.00         | EUR 3.63      | EUR 7.26   |
+| Wave-plate         |        1 | EUR 0.00      | EUR 0.00         | EUR 33.50     | EUR 33.50  |
+| Light panel        |        1 | EUR 0.00      | EUR 0.00         | EUR 21.19     | EUR 21.19  |
+| ---TOTAL---        |          |               |                  |               | EUR 225.85 |
+
 [^2]: Costs are estimated in EUR as of December 2026.
 
 :construction:_Under construction..._:construction:
