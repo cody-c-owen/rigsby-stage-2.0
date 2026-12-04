@@ -330,7 +330,7 @@ Once you have printed and purchased all of the components, you can proceed with 
 <p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%202.0%20v200%20assembly%20step05.jpg" width="480" >
 
 > [!NOTE]
-> If you plan to apply the wave-plate, you can place it between the uppermost *polarizer plate* and the upper *polarizer*, at a 45 degree angle to the *polarizer*. When you want to deploy the wave-plate in the transmitted light system, simply flip the *polarizer plate* sandwiched assembly and place it on the upper *gear big*. Now your transmitted light system is elliptically polarized!
+> If you plan to apply the wave-plate, you can place it between the uppermost *polarizer plate* and the upper *polarizer*, at a 45 degree angle to the *polarizer*. When you want to deploy the wave-plate in the transmitted light system, simply flip the *polarizer plate - wave-plate - polarizer - polarizer plate* sandwiched assembly and place it on the upper *gear big*. Now your transmitted light system is elliptically polarized!
 
 :construction:_Under construction..._:construction:
 
