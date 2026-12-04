@@ -325,6 +325,11 @@ Once you have printed and purchased all of the components, you can proceed with 
 
 <p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%202.0%20v200%20assembly%20step04.jpg" width="480" >
 
+5. Attach the last *leg* component. Place a *gear small* component on each of the *polarizer source* components. Place the *gear shaft* through the *gear small* components. Et voilà! ¡Ya está!
+
+<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%202.0%20v200%20assembly%20step05.jpg" width="480" >
+
+
 :construction:_Under construction..._:construction:
 
 ## 6. Cost estimates
