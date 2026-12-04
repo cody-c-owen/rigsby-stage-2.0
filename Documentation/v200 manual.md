@@ -291,15 +291,16 @@ To support the ice specimens, you should order cast acrylic plates:
 In the Netherlands, I was able to order these plates at [kunststofplatenshop.nl](https://kunststofplatenshop.nl/product/plexiglas-helder-10-mm/?configId=d7361a25-42a4-499b-bfda-08df4f8d19a0&configToken=a9e6b37cf1c7a59ea89400f7590febcd).
 
 ### 4.3. Polarizers
-Linear polarizing sheets can be ordered from optics manufacturers. I have had success with [Edmond Optics](https://www.edmundoptics.eu/) and [Thorlabs](https://www.thorlabs.com/) in the past. For example, a linear polarizer which fits the v200 is [this one](https://www.edmundoptics.eu/ViewDocument/prnt_20240.pdf) from Edmond Optics.
+Linear polarizing sheets can be ordered from optics manufacturers. I have had success with [Edmond Optics](https://www.edmundoptics.eu/) and [Thorlabs](https://www.thorlabs.com/) in the past. For example, a linear polarizer which fits the v200 is [150 x 150mm 38% Transmission Linear
+Polarizing Film (XP38)](https://www.edmundoptics.eu/ViewDocument/prnt_20240.pdf) from Edmond Optics.
 
 The polarizers will have to be cut to size: a diameter of 170 mm. 
 
 Each polarizer sheet comes with a plastic protective film covering both sides. I strongly recommend NOT removing them until after you have cut the polarizer into its final shape and size. Only after you have cut the polarizer do I suggest removing the protective film, and really only immediately before placing the polarizers between the acrylic polarizer plates. I say this because the polarizers can be easily scratched or damaged, and that damage is quite visible when viewing the transmitted light system. The other benefit to keeping the protective film on until installation is that you can mark the film with marker for more accurate cutting of the film.
 
 ### 4.4. Wave-plate
-A wave-plate sheet can be ordered from optics manufacturers. I have had success with [Edmond Optics](https://www.edmundoptics.eu/) and [Thorlabs](https://www.thorlabs.com/) in the past. For example, a wave-plate which fits the v200 is the [150 x 150mm 38% Transmission Linear
-Polarizing Film (XP38)](https://www.edmundoptics.eu/ViewDocument/prnt_14724.pdf) from Edmond Optics.
+A wave-plate sheet can be ordered from optics manufacturers. I have had success with [Edmond Optics](https://www.edmundoptics.eu/) and [Thorlabs](https://www.thorlabs.com/) in the past. For example, a wave-plate which fits the v200 is the [100 x 100mm, λ/4 RETARDER FILM (WP140HE)
+](https://www.edmundoptics.eu/ViewDocument/prnt_14724.pdf) from Edmond Optics.
 
 ## 5. Assembly
 
