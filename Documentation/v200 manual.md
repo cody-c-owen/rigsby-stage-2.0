@@ -317,7 +317,11 @@ Once you have printed and purchased all of the components, you can proceed with 
 
 <p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%202.0%20v200%20assembly%20step02.jpg" width="480" >
 
-3. 
+3. Take the *gear big* and place on it a *polarizer plate*, *polarizer*, and another *polarizer plate* as shown. Make sure the *gear big* upright, meaning the polarizer sandwich is placed on the smaller lip. Do this twice.
+
+<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%202.0%20v200%20assembly%20step03.jpg" width="480" >
+
+4.
 
 :construction:_Under construction..._:construction:
 
