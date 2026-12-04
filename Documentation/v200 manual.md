@@ -139,6 +139,9 @@ Use the following slicer settings:
 | Supports           | None              |
 | Seam position      | Aligned           |
 
+> [!NOTE]
+> Due to the lack of brim, I recommend applying [3D-print adhesive spray](https://www.3dlac.com/tienda/gb/adhesives/19-3dlac-adhesive-spray-400ml-8411322235803.html) to the build plate—prior to warming the build plate—to mitigate the risk of edge warping.
+
 One (1) *light source* component is required to be printed.
 
 #### 3.2.3. Polarizer source
