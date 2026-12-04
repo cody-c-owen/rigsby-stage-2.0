@@ -3,7 +3,7 @@
 
 Design and fabrication of an open-source polariscope for ice thin section analysis.
 
-<p align="left"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/Rigsby%20stage%202.0%20v350%20%26%20v200.jpg" width="360" >
+<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/Rigsby%20stage%202.0%20v350%20%26%20v200.jpg" width="360" >
 <img width="360" src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/Rigsby%20stage%202.0%20v350%20%26%20v200%20illuminated.jpg"></p>
 
 ![Description](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/Saromabetsu%20River%20mouth%20ice.gif "Horizontal thin section of ice taken on 24 February 2024 from the Saromabetsu River mouth, viewed through crossed polarizers")
