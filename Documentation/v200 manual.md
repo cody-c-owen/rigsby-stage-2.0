@@ -332,8 +332,6 @@ Once you have printed and purchased all of the components, you can proceed with 
 > [!NOTE]
 > If you plan to apply the wave-plate, you can place it between the uppermost *polarizer plate* and the upper *polarizer*, at a 45 degree angle to the *polarizer*. When you want to deploy the wave-plate in the transmitted light system, simply flip the *polarizer plate - wave-plate - polarizer - polarizer plate* sandwiched assembly and place it on the upper *gear big*. Now your transmitted light system is circularly polarized!
 
-:construction:_Under construction..._:construction:
-
 ## 6. Cost estimates
 The following table summarizes the costs associated with 3D printing and sourcing components based on my experience[^2]. Be forewarned, the 3D printing estimates are based on success on the first try, which almost never happens; include a cost buffer of 100 % for the 3D printing if you are new to 3D printing.
 
@@ -357,5 +355,7 @@ The following table summarizes the costs associated with 3D printing and sourcin
 > Material quantities were rounded up to the nearest 5 g and were based on a 1 kg PLA filament cost of 25.00 EUR. Fabrication costs were determined based on energy cost of 0.50 EUR per kWh, average printer power consumption of 100 W, and print times were rounded up to the nearest hour. Purchase costs include taxes.
 
 [^2]: Costs are estimated in EUR as of December 2026.
+
+## 7. How to use
 
 :construction:_Under construction..._:construction:
