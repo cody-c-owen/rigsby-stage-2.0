@@ -186,6 +186,25 @@ A wave-plate sheet can be ordered from optics manufacturers. I have had success 
 :construction:_Under construction..._:construction:
 
 ## 6. Cost estimates
-Table 1 summarizes the costs associated with 3D printing and sourcing components based on my experience. Be forewarned, the 3D printing estimates are based on success on the first try, which almost never happens; include a cost buffer of 100 % for the 3D printing if you are new to 3D printing.
+The following table summarizes the costs associated with 3D printing and sourcing components based on my experience[^2]. Be forewarned, the 3D printing estimates are based on success on the first try, which almost never happens; include a cost buffer of 100 % for the 3D printing if you are new to 3D printing.
+
+| Component          | Quantity | Material cost | Fabrication cost | Purchase cost | Subtotal   |
+| ------------------ | -------: | ------------- | ---------------- | ------------- | ---------- |
+| Light source       |        1 | EUR 5.38      | EUR 0.88         | EUR 0.00      | EUR 6.25   |
+| Leg                |        4 | EUR 3.25      | EUR 0.63         | EUR 0.00      | EUR 15.50  |
+| Polarizer source   |        2 | EUR 4.13      | EUR 0.75         | EUR 0.00      | EUR 9.75   |
+| Ice source         |        1 | EUR 7.00      | EUR 1.13         | EUR 0.00      | EUR 8.13   |
+| Gear big           |        2 | EUR 2.00      | EUR 0.50         | EUR 0.00      | EUR 5.00   |
+| Gear small         |        2 | EUR 0.25      | EUR 0.13         | EUR 0.00      | EUR 0.75   |
+| Gear shaft         |        1 | EUR 0.63      | EUR 0.13         | EUR 0.00      | EUR 0.75   |
+| Polarizer plate    |        4 | EUR 0.00      | EUR 0.00         | EUR 9.38      | EUR 37.52  |
+| Polarizer          |        2 | EUR 0.00      | EUR 0.00         | EUR 106.00    | EUR 212.00 |
+| Ice specimen plate |        2 | EUR 0.00      | EUR 0.00         | EUR 7.36      | EUR 14.72  |
+| Wave-plate         |        1 | EUR 0.00      | EUR 0.00         | EUR 173.00    | EUR 173.00 |
+| Light panel        |        1 | EUR 0.00      | EUR 0.00         | EUR 28.18     | EUR 28.18  |
+| ---TOTAL---        |          |               |                  |               | EUR 511.55 |
+
+> [!NOTE]
+> Material quantities were rounded up to the nearest 5 g and were based on a 1 kg PLA filament cost of 25.00 EUR. Fabrication costs were determined based on energy cost of 0.50 EUR per kWh, average printer power consumption of 250 W, and print times were rounded up to the nearest hour. Purchase costs include taxes.
 
 :construction:_Under construction..._:construction:
