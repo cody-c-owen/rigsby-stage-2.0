@@ -309,19 +309,22 @@ The following table summarizes the costs associated with 3D printing and sourcin
 
 | Component          | Quantity | Material cost | Fabrication cost | Purchase cost | Subtotal   |
 | ------------------ | -------: | ------------- | ---------------- | ------------- | ---------- |
-| Light source       |        1 | EUR 2.14      | EUR 0.35         | EUR 0.00      | EUR 2.49   |
-| Leg                |        4 | EUR 1.69      | EUR 0.35         | EUR 0.00      | EUR 8.15   |
-| Polarizer source   |        2 | EUR 1.69      | EUR 0.30         | EUR 0.00      | EUR 3.98   |
-| Ice source         |        1 | EUR 2.25      | EUR 0.35         | EUR 0.00      | EUR 2.60   |
-| Gear big           |        2 | EUR 1.01      | EUR 0.25         | EUR 0.00      | EUR 2.53   |
-| Gear small         |        2 | EUR 0.11      | EUR 0.05         | EUR 0.00      | EUR 0.33   |
-| Gear shaft         |        1 | EUR 0.23      | EUR 0.05         | EUR 0.00      | EUR 0.28   |
+| Light source       |        1 | EUR 2.38      | EUR 0.35         | EUR 0.00      | EUR 2.73   |
+| Leg                |        4 | EUR 1.88      | EUR 0.35         | EUR 0.00      | EUR 8.90   |
+| Polarizer source   |        2 | EUR 1.88      | EUR 0.30         | EUR 0.00      | EUR 4.35   |
+| Ice source         |        1 | EUR 2.50      | s                | EUR 0.00      | EUR 2.50   |
+| Gear big           |        2 | EUR 1.13      | EUR 0.25         | EUR 0.00      | EUR 2.75   |
+| Gear small         |        2 | EUR 0.13      | EUR 0.05         | EUR 0.00      | EUR 0.35   |
+| Gear shaft         |        1 | EUR 0.25      | EUR 0.05         | EUR 0.00      | EUR 0.30   |
 | Polarizer plate    |        4 | EUR 0.00      | EUR 0.00         | EUR 3.64      | EUR 14.56  |
 | Polarizer          |        2 | EUR 0.00      | EUR 0.00         | EUR 64.50     | EUR 129.00 |
 | Ice specimen plate |        2 | EUR 0.00      | EUR 0.00         | EUR 3.63      | EUR 7.26   |
 | Wave-plate         |        1 | EUR 0.00      | EUR 0.00         | EUR 33.50     | EUR 33.50  |
 | Light panel        |        1 | EUR 0.00      | EUR 0.00         | EUR 21.19     | EUR 21.19  |
-| ---TOTAL---        |          |               |                  |               | EUR 225.85 |
+| ---TOTAL---        |          |               |                  |               | EUR 227.39 |
+
+> [!NOTE]
+> Material quantities were rounded up to the nearest 5 g and were based on a 1 kg PLA filament cost of 25.00 EUR. Fabrication costs were determined based on energy cost of 0.5 EUR per kWh, average printer power consumption of 100 W, and print times were rounded up to the nearest hour. Purchase costs include taxes.
 
 [^2]: Costs are estimated in EUR as of December 2026.
 
