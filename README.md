@@ -6,12 +6,8 @@ Design and fabrication of an open-source polariscope for ice thin section analys
 <p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/Rigsby%20stage%202.0%20v350%20%26%20v200.jpg" width="360" >
 <img width="360" src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/Rigsby%20stage%202.0%20v350%20%26%20v200%20illuminated.jpg"></p>
 
-<p align="center">
-  <img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/Saromabetsu%20River%20mouth%20ice.gif" alt="Horizontal thin section of ice taken on 24 February 2024 from the Saromabetsu River mouth, viewed through crossed polarizers" width="400">
+<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/Saromabetsu%20River%20mouth%20ice.gif" alt="Horizontal thin section of ice taken on 24 February 2024 from the Saromabetsu River mouth, viewed through crossed polarizers" width="720">
 </p>
-
-![Description](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/Saromabetsu%20River%20mouth%20ice.gif "Horizontal thin section of ice taken on 24 February 2024 from the Saromabetsu River mouth, viewed through crossed polarizers")
-
 <p align="center"><b>Teaser:</b> Horizontal thin section of ice taken on 24 February 2024 from the Saromabetsu River mouth, rotated through crossed polarizers on a polariscope <a href="https://doi.org/10.5331/bgr.25R01">(Nomura et al., 2025)</a>.</p>
 
 ## 1. Introduction
