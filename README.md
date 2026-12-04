@@ -69,3 +69,5 @@ Best regards,
 **Cody C. Owen**
 
 ![Description](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/fw%20ice%20thin%20section%20rotation.gif "Lab-grown freshwater ice thin section rotated between crossed polarizers")
+
+<p align="center"><b>Outro:</b> Horizontal thin section of laboratory-grown freshwater ice made at NTNU, rotated between crossed polarizers on a classic Rigsby stage <a href="https://doi.org/10.1016/j.coldregions.2022.103735">(Owen and Hendrikse, 2023)</a>.</p>
