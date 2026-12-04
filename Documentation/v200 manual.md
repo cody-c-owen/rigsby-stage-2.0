@@ -313,7 +313,7 @@ Once you have printed and purchased all of the components, you can proceed with 
 
 <p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%202.0%20v200%20assembly%20step01.jpg" width="480" >
 
-2. Stand the assembly upright and attach another *leg* component to as shown below.
+2. Stand the assembly upright and attach another *leg* component.
 
 <p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%202.0%20v200%20assembly%20step02.jpg" width="480" >
 
@@ -322,6 +322,8 @@ Once you have printed and purchased all of the components, you can proceed with 
 <p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%202.0%20v200%20assembly%20step03.jpg" width="480" >
 
 4. Place the *gear big* assemblies on each of the *polarizer source* components. Place the light panel on the *light source*.
+
+<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%202.0%20v200%20assembly%20step04.jpg" width="480" >
 
 :construction:_Under construction..._:construction:
 
