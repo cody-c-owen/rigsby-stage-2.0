@@ -10,7 +10,7 @@ The Rigsby stage 2.0 version-200 (v200) is an open-source polariscope design int
 A polariscope is a device to view a thin section of ice in transmitted polarized light for the purpose of microstructural analysis. The light can be:
 * crossed-polarized (orthogonal/perpendicular polarizer orientations)
 * plane-polarized (parallel polarizer orientations)
-* elliptically-polarized (orthogonal polarizer orientations with a wave-plate between the polarizers).
+* circular-polarized (orthogonal polarizer orientations with a wave-plate between the polarizers).
 
 <p align="center">
 <img width="240" src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/SLOPE24StR02%20orthogonal.gif">
@@ -18,7 +18,7 @@ A polariscope is a device to view a thin section of ice in transmitted polarized
 <img width="240" src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/SLOPE24StR02%20waveplate.gif">
 </p>
 
-A polarizer is generally a plastic film or sheet with specific properties that filters light into a certain orientation. A common example is sunglasses, which elliptically polarize light to reduce glare and brightness. A wave-plate is a material with a known birefringence which can be used to enhance the color contrast in the transmitted light system. A thin section of ice is simply a thin slice of ice, typically 2 mm or thinner (the sweet spot for analyzing most ice types is 0.5-1.0 mm) ([Owen and Hendrikse, 2023](https://www.sciencedirect.com/science/article/pii/S0165232X22002543?via%3Dihub)). Ice is often consisting of many crystals, or grains, and referred to as polycrystalline[^1]. Microstructural analysis refers to the identification and quantification of the ice type based on two parts:
+A polarizer is generally a plastic film or sheet with specific properties that filters light into a certain orientation. A common example is sunglasses, which circularly polarize light to reduce glare and brightness. A wave-plate is a material with a known birefringence which can be used to enhance the color contrast in the transmitted light system. A thin section of ice is simply a thin slice of ice, typically 2 mm or thinner (the sweet spot for analyzing most ice types is 0.5-1.0 mm) ([Owen and Hendrikse, 2023](https://www.sciencedirect.com/science/article/pii/S0165232X22002543?via%3Dihub)). Ice is often consisting of many crystals, or grains, and referred to as polycrystalline[^1]. Microstructural analysis refers to the identification and quantification of the ice type based on two parts:
 * texture: grain size and shape
 * fabric: crystallographic axes of each grain (_c_-axis and _a_-axis)
 
@@ -46,7 +46,7 @@ The levels in order from bottom to top:
 When assembled, the light system goes something like this: 
 
 * crossed- or parallel-polarized system: light source &rarr; first polarizer &rarr; ice specimen &rarr; second polarizer &rarr; viewer (camera or your beautiful eyes)
-* elliptical-polarized system: light source &rarr; first polarizer &rarr; ice specimen &rarr; wave-plate &rarr; second polarizer &rarr; viewer.
+* circular-polarized system: light source &rarr; first polarizer &rarr; ice specimen &rarr; wave-plate &rarr; second polarizer &rarr; viewer.
 
 What makes the v200 especially useful is the ability to rotate the polarizers relative to a stationary ice specimen. This is performed with the *gear shaft* which you can turn by hand, which rotates a *gear small* on each of the *polarizer source* levels, which in turn rotates a *gear big*, upon which is the polarizer. The polarizer sheet ([Section 4.3](#43-polarizers)) is sandwiched between two acrylic plates ([Section 4.2.1](#421-polarizer-plates)) which support and protect the sheet. The *ice source* level has a hole with lip for an acrylic plate of 210 mm by 210 mm areal dimensions, which is used to support the ice specimen ([Section 4.2.2](#422-ice-specimen-plates)). The *light source* level is designed to accommodate a light source of some kind ([Section 4.1](#41-light-source)).
 
@@ -330,7 +330,7 @@ Once you have printed and purchased all of the components, you can proceed with 
 <p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%202.0%20v200%20assembly%20step05.jpg" width="480" >
 
 > [!NOTE]
-> If you plan to apply the wave-plate, you can place it between the uppermost *polarizer plate* and the upper *polarizer*, at a 45 degree angle to the *polarizer*. When you want to deploy the wave-plate in the transmitted light system, simply flip the *polarizer plate - wave-plate - polarizer - polarizer plate* sandwiched assembly and place it on the upper *gear big*. Now your transmitted light system is elliptically polarized!
+> If you plan to apply the wave-plate, you can place it between the uppermost *polarizer plate* and the upper *polarizer*, at a 45 degree angle to the *polarizer*. When you want to deploy the wave-plate in the transmitted light system, simply flip the *polarizer plate - wave-plate - polarizer - polarizer plate* sandwiched assembly and place it on the upper *gear big*. Now your transmitted light system is circularly polarized!
 
 :construction:_Under construction..._:construction:
 
