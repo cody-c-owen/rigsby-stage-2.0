@@ -313,9 +313,11 @@ Once you have printed and purchased all of the components, you can proceed with 
 
 <p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%202.0%20v200%20assembly%20step01.jpg" width="480" >
 
+2. Stand the assembly upright and attach another *leg* component to as shown below.
 
+<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%202.0%20v200%20assembly%20step02.jpg" width="480" >
 
-2. 
+3. 
 
 :construction:_Under construction..._:construction:
 
