@@ -311,6 +311,8 @@ Once you have printed and purchased all of the components, you can proceed with 
 
 1. Attach the *light source*, *polarizer source*, *ice source*, and other *polarizer source* to two *leg* components as shown below. The connection points need to be pressed firmly together and are held in place by friction.
 
+<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%202.0%20v200%20assembly%20step01.jpg" width="480" >
+
 
 
 2. 
