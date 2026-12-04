@@ -305,6 +305,8 @@ A wave-plate sheet can be ordered from optics manufacturers. I have had success 
 :construction:_Under construction..._:construction:
 
 ## 6. Cost estimates
-The following table summarizes the costs associated with 3D printing and sourcing components based on my experience. Be forewarned, the 3D printing estimates are based on success on the first try, which almost never happens; include a cost buffer of 100 % for the 3D printing if you are new to 3D printing.
+The following table summarizes the costs associated with 3D printing and sourcing components based on my experience[^2]. Be forewarned, the 3D printing estimates are based on success on the first try, which almost never happens; include a cost buffer of 100 % for the 3D printing if you are new to 3D printing.
+
+[^2]: Costs are estimated in EUR as of December 2026.
 
 :construction:_Under construction..._:construction:
