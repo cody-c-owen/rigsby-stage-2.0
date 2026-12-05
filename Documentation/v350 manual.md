@@ -209,6 +209,8 @@ Once you have printed and purchased all of the components, you can proceed with 
 
 ### 5.1 Joining split components with glue
 
+If you had to split the components to fit them on the build plate for printing, you will now need to glue the split components together. I recommend this [cyanoacrylate glue](https://www.dehoutdraaierij.nl/en/shop/ca-120-50-ca-120-ca-glue-50-gr-544) and this 3D print [adhesive activator](https://www.dehoutdraaierij.nl/en/shop/act400-activator-voor-ca-glue-505). Alternatively, you can use a two-part epoxy.
+
 :construction:_Under construction..._:construction:
 
 ## 6. Cost estimates
