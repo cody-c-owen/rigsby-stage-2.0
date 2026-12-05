@@ -180,6 +180,31 @@ A wave-plate sheet can be ordered from optics manufacturers. I have had success 
 
 ## 5. Assembly
 
+Once you have printed and purchased all of the components, you can proceed with assembly! Let's begin:
+
+1. Attach the *light source*, *polarizer source*, *ice source*, and other *polarizer source* to two *leg* components as shown below. The connection points need to be pressed firmly together and are held in place by friction.
+
+<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%202.0%20v350%20assembly%20step01.jpg" width="480" >
+
+2. Stand the assembly upright and attach another *leg* component.
+
+<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%202.0%20v350%20assembly%20step02.jpg" width="480" >
+
+3. Take the *gear big* and place on it a *polarizer plate*, *polarizer*, and another *polarizer plate* as shown. Make sure the *gear big* is upright, meaning the polarizer sandwich is placed on the smaller inner lip. Do this twice.
+
+<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%202.0%20v350%20assembly%20step03.jpg" width="480" >
+
+4. Place the *gear big* assemblies on each of the *polarizer source* components. Place the light panel on the *light source*.
+
+<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%202.0%20v350%20assembly%20step04.jpg" width="480" >
+
+5. Attach the last *leg* component. Place a *gear small* component on each of the *polarizer source* components. Place the *gear shaft* through the *gear small* components. Et voilà! ¡Ya está!
+
+<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%202.0%20v350%20assembly%20step05.jpg" width="480" >
+
+> [!NOTE]
+> If you plan to apply the wave-plate, you can place it between the uppermost *polarizer plate* and the upper *polarizer*, at a 45 degree angle to the *polarizer*. When you want to deploy the wave-plate in the transmitted light system, simply flip the *polarizer plate - wave-plate - polarizer - polarizer plate* sandwiched assembly and place it on the upper *gear big*. Now your transmitted light system is circularly polarized!
+
 :construction:_Under construction..._:construction:
 
 ### 5.1 Joining split components with glue
