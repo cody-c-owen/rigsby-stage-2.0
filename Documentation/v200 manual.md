@@ -246,14 +246,15 @@ Import [rigsby stage gear shaft v200.stl](https://github.com/cody-c-owen/rigsby-
 
 Use the following slicer settings:
 
-| **Print settings** | **Values**        |
-| ------------------ | ----------------- |
-| Layer height       | 0.2 mm            |
-| Infill             | 15 %              |
-| Infill pattern     | Gyroid or similar |
-| Brim               | None              |
-| Supports           | None              |
-| Seam position      | Aligned           |
+| **Print settings**               | **Values**        |
+| -------------------------------- | ----------------- |
+| Layer height                     | 0.2 mm            |
+| Vertical shell (wall) perimeters | 4                 |
+| Infill                           | 50 %              |
+| Infill pattern                   | Gyroid or similar |
+| Brim                             | None              |
+| Supports                         | None              |
+| Seam position                    | Aligned           |
 
 > [!NOTE]
 > Due to the lack of brim, I recommend applying [3D-print adhesive spray](https://www.3dlac.com/tienda/gb/adhesives/19-3dlac-adhesive-spray-400ml-8411322235803.html) to the build plate—prior to warming the build plate—to mitigate the risk of edge warping.
