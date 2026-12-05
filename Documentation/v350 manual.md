@@ -107,8 +107,7 @@ The components in the following sections can be 3D printed using a conventional 
 For a demonstration of the fabrication of the 3D-printed components for the v350, I show here how I oriented and printed the components. I used the slicer software [Anycubic Slicer Next](https://www.anycubic.com/slicerNextDownload) for each of the components to import the `.stl` file, create the `.3mf` project file, and finally generate the `.gcode` file. I used either an Anycubic [Kobra 2 Max](https://wiki.anycubic.com/en/fdm-3d-printer/kobra-2-max) (print volume: 420 by 420 by 500 mm LxWxH) or [Kobra 2 Pro](https://wiki.anycubic.com/en/fdm-3d-printer/kobra-2-pro) (print volume: 220 by 220 by 250 mm LxWxH) printer for printing the components; I specify which for each component below. I printed all components in white or black standard PLA filament.
 
 #### 3.2.1. Legs
-
-Import [rigsby stage leg v350.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/Version%20350/STL/rigsby%20stage%20leg%20v350.stl) into the slicer and set the following orientation on the build plate:
+This component was printed on the Kobra 2 Max. Import [rigsby stage leg v350.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/Version%20350/STL/rigsby%20stage%20leg%20v350.stl) into the slicer and set the following orientation on the build plate:
 
 <p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20leg%20v350%20build%20plate%20stl.jpg" height="240" > <img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20leg%20v350%20build%20plate%203mf.jpg" height="240" ></p>
 
@@ -127,25 +126,37 @@ Four (4) *leg* components are required to be printed.
 
 #### 3.2.2. Light source
 
+This component was printed on the Kobra 2 Max.
+
 :construction:_Under construction..._:construction:
 
 #### 3.2.3. Polarizer source
+
+This component was printed on the Kobra 2 Max.
 
 :construction:_Under construction..._:construction:
 
 #### 3.2.4. Ice source
 
+This component was printed on the Kobra 2 Max.
+
 :construction:_Under construction..._:construction:
 
 #### 3.2.5. Gear big
+
+This component was printed on the Kobra 2 Max.
 
 :construction:_Under construction..._:construction:
 
 #### 3.2.6. Gear small
 
+This component was printed on the Kobra 2 Pro.
+
 :construction:_Under construction..._:construction:
 
 #### 3.2.7. Gear shaft
+
+This component was printed on the Kobra 2 Pro.
 
 :construction:_Under construction..._:construction:
 
