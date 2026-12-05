@@ -141,6 +141,7 @@ Use the following slicer settings:
 | Supports           | None              |
 | Seam position      | Aligned           |
 
+One (1) *light source* component is required to be printed.
 
 :construction:_Under construction..._:construction:
 
