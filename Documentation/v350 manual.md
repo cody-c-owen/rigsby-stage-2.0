@@ -168,7 +168,8 @@ To support the ice specimens, you should order cast acrylic plates:
 In the Netherlands, I was able to order these plates at [kunststofplatenshop.nl](https://kunststofplatenshop.nl/product/plexiglas-helder-10-mm/?configId=9d7f36d5-913e-40f1-f08b-08df4c8161e6&configToken=b64a2b723025e9cc8fbb9df77b974653).
 
 ### 4.3. Polarizers
-Linear polarizing sheets can be ordered from optics manufacturers. I have had success with [Edmond Optics](https://www.edmundoptics.eu/) and [Thorlabs](https://www.thorlabs.com/) in the past. For example, a linear polarizer which fits the v350 is [this one](https://www.edmundoptics.eu/ViewDocument/prnt_20242.pdf) from Edmond Optics.
+Linear polarizing sheets can be ordered from optics manufacturers. I have had success with [Edmond Optics](https://www.edmundoptics.eu/) and [Thorlabs](https://www.thorlabs.com/) in the past. For example, a linear polarizer which fits the v350 is [300 x 300mm 38% Transmission Linear
+Polarizing Film (XP38)](https://www.edmundoptics.eu/ViewDocument/prnt_20242.pdf) from Edmond Optics.
 
 The polarizers will have to be cut to size: a diameter of 320 mm. 
 
