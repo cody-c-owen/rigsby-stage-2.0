@@ -143,8 +143,6 @@ Use the following slicer settings:
 
 One (1) *light source* component is required to be printed.
 
-:construction:_Under construction..._:construction:
-
 #### 3.2.3. Polarizer source
 
 This component was printed on the Kobra 2 Max. Import [rigsby stage polarizer source v350.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/Version%20350/STL/rigsby%20stage%20polarizer%20source%20v350.stl) into the slicer and set the following orientation on the build plate:
@@ -164,8 +162,6 @@ Use the following slicer settings:
 
 Two (2) *polarizer source* components are required to be printed.
 
-:construction:_Under construction..._:construction:
-
 #### 3.2.4. Ice source
 
 This component was printed on the Kobra 2 Max. Import [rigsby stage ice source v350.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/Version%20350/STL/rigsby%20stage%20ice%20source%20v350.stl) into the slicer and set the following orientation on the build plate:
@@ -184,8 +180,6 @@ Use the following slicer settings:
 | Seam position      | Aligned           |
 
 One (1) *ice source* component is required to be printed.
-
-:construction:_Under construction..._:construction:
 
 #### 3.2.5. Gear big
 
@@ -212,8 +206,6 @@ Use the following slicer settings:
 
 Two (2) *gear big* components are required to be printed.
 
-:construction:_Under construction..._:construction:
-
 #### 3.2.6. Gear small
 
 This component was printed on the Kobra 2 Pro. Import [rigsby stage gear small v350.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/Version%20350/STL/rigsby%20stage%20gear%20small%20v350.stl) into the slicer and set the following orientation on the build plate:
@@ -235,8 +227,6 @@ Use the following slicer settings:
 | Seam position      | Random                      |
 
 Two (2) *gear small* components are required to be printed.
-
-:construction:_Under construction..._:construction:
 
 #### 3.2.7. Gear shaft
 
@@ -260,8 +250,6 @@ Use the following slicer settings:
 > Due to the lack of brim, I recommend applying [3D-print adhesive spray](https://www.3dlac.com/tienda/gb/adhesives/19-3dlac-adhesive-spray-400ml-8411322235803.html) to the build plate—prior to warming the build plate—to mitigate the risk of edge warping.
 
 One (1) *gear shaft* component is required to be printed.
-
-:construction:_Under construction..._:construction:
 
 ## 4. Components to purchase
 
@@ -334,8 +322,6 @@ Once you have printed and purchased all of the components, you can proceed with 
 > [!NOTE]
 > If you plan to apply the wave-plate, you can place it between the uppermost *polarizer plate* and the upper *polarizer*, at a 45 degree angle to the *polarizer*. When you want to deploy the wave-plate in the transmitted light system, simply flip the *polarizer plate - wave-plate - polarizer - polarizer plate* sandwiched assembly and place it on the upper *gear big*. Now your transmitted light system is circularly polarized!
 
-:construction:_Under construction..._:construction:
-
 ### 5.1 Joining split components with glue
 
 If you had to split the components to fit them on the build plate for printing, you will now need to glue the split components together. I recommend this [cyanoacrylate glue](https://www.dehoutdraaierij.nl/en/shop/ca-120-50-ca-120-ca-glue-50-gr-544) and this 3D print [adhesive activator](https://www.dehoutdraaierij.nl/en/shop/act400-activator-voor-ca-glue-505). Alternatively, you can use a two-part epoxy.
@@ -365,5 +351,3 @@ The following table summarizes the costs associated with 3D printing and sourcin
 > Material quantities were rounded up to the nearest 5 g and were based on a 1 kg PLA filament cost of 25.00 EUR. Fabrication costs were determined based on energy cost of 0.50 EUR per kWh, average printer power consumption of 250 W, and print times were rounded up to the nearest hour. Purchase costs include taxes.
 
 [^2]: Costs are estimated in EUR as of December 2026.
-
-:construction:_Under construction..._:construction:
