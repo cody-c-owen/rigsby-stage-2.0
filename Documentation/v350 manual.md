@@ -179,7 +179,7 @@ Use the following slicer settings:
 | Layer height       | 0.2 mm            |
 | Infill             | 15 %              |
 | Infill pattern     | Gyroid or similar |
-| Brim               | None              |
+| Brim               | Outer             |
 | Supports           | None              |
 | Seam position      | Aligned           |
 
