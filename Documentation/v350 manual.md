@@ -216,7 +216,25 @@ Two (2) *gear big* components are required to be printed.
 
 #### 3.2.6. Gear small
 
-This component was printed on the Kobra 2 Pro.
+This component was printed on the Kobra 2 Pro. Import [rigsby stage gear small v350.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/Version%20350/STL/rigsby%20stage%20gear%20small%20v350.stl) into the slicer and set the following orientation on the build plate:
+
+<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20gear%20small%20v350%20build%20plate%20stl.jpg" height="240" > <img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20gear%20small%20v350%20build%20plate%203mf.jpg" height="240" ></p>
+
+> [!IMPORTANT]
+> The *gear small* must be oriented upside down on the build plate to ensure a smooth surface for the lip that is in contact with the *polarizer source*.
+
+Use the following slicer settings:
+
+| **Print settings** | **Values**                  |
+| ------------------ | --------------------------- |
+| Layer height       | 0.2 mm                      |
+| Infill             | 15 %                        |
+| Infill pattern     | Gyroid or similar           |
+| Brim               | None                        |
+| Supports           | Everywhere: grid or organic |
+| Seam position      | Random                      |
+
+Two (2) *gear small* components are required to be printed.
 
 :construction:_Under construction..._:construction:
 
