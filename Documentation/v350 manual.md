@@ -168,7 +168,22 @@ Two (2) *polarizer source* components are required to be printed.
 
 #### 3.2.4. Ice source
 
-This component was printed on the Kobra 2 Max.
+This component was printed on the Kobra 2 Max. Import [rigsby stage ice source v350.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/Version%20350/STL/rigsby%20stage%20ice%20source%20v350.stl) into the slicer and set the following orientation on the build plate:
+
+<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20ice%20source%20v350%20build%20plate%20stl.jpg" height="240" > <img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20ice%20source%20v350%20build%20plate%203mf.jpg" height="240" ></p>
+
+Use the following slicer settings:
+
+| **Print settings** | **Values**        |
+| ------------------ | ----------------- |
+| Layer height       | 0.2 mm            |
+| Infill             | 15 %              |
+| Infill pattern     | Gyroid or similar |
+| Brim               | None              |
+| Supports           | None              |
+| Seam position      | Aligned           |
+
+One (1) *ice source* component is required to be printed.
 
 :construction:_Under construction..._:construction:
 
