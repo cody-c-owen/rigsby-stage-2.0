@@ -222,7 +222,26 @@ This component was printed on the Kobra 2 Pro.
 
 #### 3.2.7. Gear shaft
 
-This component was printed on the Kobra 2 Pro.
+This component was printed on the Kobra 2 Pro. Import [rigsby stage gear shaft v350.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/Version%20350/STL/rigsby%20stage%20gear%20shaft%20v350.stl) into the slicer and set the following orientation on the build plate:
+
+<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20gear%20shaft%20v350%20build%20plate%20stl.jpg" height="240" > <img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20gear%20shaft%20v350%20build%20plate%203mf.jpg" height="240" ></p>
+
+Use the following slicer settings:
+
+| **Print settings**               | **Values**        |
+| -------------------------------- | ----------------- |
+| Layer height                     | 0.2 mm            |
+| Vertical shell (wall) perimeters | 4                 |
+| Infill                           | 50 %              |
+| Infill pattern                   | Gyroid or similar |
+| Brim                             | None              |
+| Supports                         | None              |
+| Seam position                    | Aligned           |
+
+> [!NOTE]
+> Due to the lack of brim, I recommend applying [3D-print adhesive spray](https://www.3dlac.com/tienda/gb/adhesives/19-3dlac-adhesive-spray-400ml-8411322235803.html) to the build plate—prior to warming the build plate—to mitigate the risk of edge warping.
+
+One (1) *gear shaft* component is required to be printed.
 
 :construction:_Under construction..._:construction:
 
