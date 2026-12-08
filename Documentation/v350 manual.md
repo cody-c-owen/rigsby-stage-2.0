@@ -251,6 +251,12 @@ Use the following slicer settings:
 
 One (1) *gear shaft* component is required to be printed.
 
+### 3.3. Joining split components with glue
+
+If you had to split the components to fit them on the build plate for printing, you will now need to glue the split components together. I recommend this [cyanoacrylate glue](https://www.dehoutdraaierij.nl/en/shop/ca-120-50-ca-120-ca-glue-50-gr-544) and this 3D print [adhesive activator](https://www.dehoutdraaierij.nl/en/shop/act400-activator-voor-ca-glue-505). Alternatively, you can use a two-part epoxy.
+
+:construction:_Under construction..._:construction:
+
 ## 4. Components to purchase
 
 You will need to purchase the following equipment which cannot be 3D printed.
@@ -321,12 +327,6 @@ Once you have printed and purchased all of the components, you can proceed with 
 
 > [!NOTE]
 > If you plan to apply the wave-plate, you can place it between the uppermost *polarizer plate* and the upper *polarizer*, at a 45 degree angle to the *polarizer*. When you want to deploy the wave-plate in the transmitted light system, simply flip the *polarizer plate - wave-plate - polarizer - polarizer plate* sandwiched assembly and place it on the upper *gear big*. Now your transmitted light system is circularly polarized!
-
-### 5.1 Joining split components with glue
-
-If you had to split the components to fit them on the build plate for printing, you will now need to glue the split components together. I recommend this [cyanoacrylate glue](https://www.dehoutdraaierij.nl/en/shop/ca-120-50-ca-120-ca-glue-50-gr-544) and this 3D print [adhesive activator](https://www.dehoutdraaierij.nl/en/shop/act400-activator-voor-ca-glue-505). Alternatively, you can use a two-part epoxy.
-
-:construction:_Under construction..._:construction:
 
 ## 6. Cost estimates
 The following table summarizes the costs associated with 3D printing and sourcing components based on my experience[^2]. Be forewarned, the 3D printing estimates are based on success on the first try, which almost never happens; include a cost buffer of 100 % for the 3D printing if you are new to 3D printing.
