@@ -189,7 +189,28 @@ One (1) *ice source* component is required to be printed.
 
 #### 3.2.5. Gear big
 
-This component was printed on the Kobra 2 Max.
+This component was printed on the Kobra 2 Max. Import [rigsby stage gear big v350.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/Version%20350/STL/rigsby%20stage%20gear%20big%20v350.stl) into the slicer and set the following orientation on the build plate:
+
+<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20gear%20big%20v350%20build%20plate%20stl.jpg" height="240" > <img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20gear%20big%20v350%20build%20plate%203mf.jpg" height="240" ></p>
+
+> [!IMPORTANT]
+> The *gear big* must be oriented upside down on the build plate to ensure a smooth surface for the lip that is in contact with the *polarizer source*. If you look at the upper and lower inner lips on *gear big*, you will see the upper lip is smaller and the lower lip is bigger: the bigger lip needs to be facing up on the build plate.
+
+Use the following slicer settings:
+
+| **Print settings** | **Values**                  |
+| ------------------ | --------------------------- |
+| Layer height       | 0.2 mm                      |
+| Infill             | 15 %                        |
+| Infill pattern     | Gyroid or similar           |
+| Brim               | None                        |
+| Supports           | Everywhere: grid or organic |
+| Seam position      | Random                      |
+
+> [!NOTE]
+> Due to the lack of brim, I recommend applying [3D-print adhesive spray](https://www.3dlac.com/tienda/gb/adhesives/19-3dlac-adhesive-spray-400ml-8411322235803.html) to the build plate—prior to warming the build plate—to mitigate the risk of edge warping.
+
+Two (2) *gear big* components are required to be printed.
 
 :construction:_Under construction..._:construction:
 
