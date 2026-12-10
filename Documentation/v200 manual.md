@@ -33,7 +33,7 @@ To determine the _c_-axis of each grain, we inspect each grain and rotate the sp
 
 ### 2.1. Overview
 
-The [v200](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/Version%20200/rigsby%20stage%202.0%20v200%20Drawing.pdf) is in essence a table with four legs and four levels. 
+The [v200](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/v200/rigsby%20stage%202.0%20v200%20Drawing.pdf) is in essence a table with four legs and four levels. 
 
 ![](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%202.0%20v200%20Drawing-1.jpg)
 
@@ -91,10 +91,10 @@ All other changes made to the spur gears for the designs were performed in Autod
 ### 3.1. Files on files on files
 
 To allow for the most accessible form of open-source, I have included in this repository all necessary file types which describe the hardware:
-* [CAD](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/Version%20200/CAD): the Autodesk&#x00AE; Fusion `.f3d` files for components and `.f3z` file for the assembly.
-* [STL](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/Version%20200/STL): the `.stl` files of the components, which can be viewed in GitHub <img src="https://github.com/github.png" alt="GitHub" style="vertical-align: middle; height: 1em;">.
-* [PROJECT](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/Version%20200/PROJECT): the example `.3mf` project files of the components, which contain the relevant component orientation and printer settings to generate the G-code.
-* [GCODE](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/Version%20200/GCODE): the example `.gcode` files to illustrate the file size, material type, and print duration in the file names.
+* [CAD](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/v200/CAD): the Autodesk&#x00AE; Fusion `.f3d` files for components and `.f3z` file for the assembly.
+* [STL](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/v200/STL): the `.stl` files of the components, which can be viewed in GitHub <img src="https://github.com/github.png" alt="GitHub" style="vertical-align: middle; height: 1em;">.
+* [PROJECT](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/v200/PROJECT): the example `.3mf` project files of the components, which contain the relevant component orientation and printer settings to generate the G-code.
+* [GCODE](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/v200/GCODE): the example `.gcode` files to illustrate the file size, material type, and print duration in the file names.
 
 > [!WARNING]
 > The files in the PROJECT folder are based on a specific slicer and printer and may not be readable in all slicer softwares.
@@ -108,7 +108,7 @@ For a demonstration of the fabrication of the 3D-printed components for the v200
 
 #### 3.2.1. Leg
 
-Import [rigsby stage leg v200.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/Version%20200/STL/rigsby%20stage%20leg%20v200.stl) into the slicer and set the following orientation on the build plate:
+Import [rigsby stage leg v200.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/v200/STL/rigsby%20stage%20leg%20v200.stl) into the slicer and set the following orientation on the build plate:
 
 <p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20leg%20v200%20build%20plate%20stl.jpg" height="240" > <img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20leg%20v200%20build%20plate%203mf.jpg" height="240" ></p>
 
@@ -127,7 +127,7 @@ Four (4) *leg* components are required to be printed.
 
 #### 3.2.2. Light source
 
-Import [rigsby stage light source v200.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/Version%20200/STL/rigsby%20stage%20light%20source%20v200.stl) into the slicer and set the following orientation on the build plate:
+Import [rigsby stage light source v200.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/v200/STL/rigsby%20stage%20light%20source%20v200.stl) into the slicer and set the following orientation on the build plate:
 
 <p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20light%20source%20v200%20build%20plate%20stl.jpg" height="240" > <img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20light%20source%20v200%20build%20plate%203mf.jpg" height="240" ></p>
 
@@ -149,7 +149,7 @@ One (1) *light source* component is required to be printed.
 
 #### 3.2.3. Polarizer source
 
-Import [rigsby stage polarizer source v200.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/Version%20200/STL/rigsby%20stage%20polarizer%20source%20v200.stl) into the slicer and set the following orientation on the build plate:
+Import [rigsby stage polarizer source v200.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/v200/STL/rigsby%20stage%20polarizer%20source%20v200.stl) into the slicer and set the following orientation on the build plate:
 
 <p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20polarizer%20source%20v200%20build%20plate%20stl.jpg" height="240" > <img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20polarizer%20source%20v200%20build%20plate%203mf.jpg" height="240" ></p>
 
@@ -171,7 +171,7 @@ Two (2) *polarizer source* components are required to be printed.
 
 #### 3.2.4. Ice source
 
-Import [rigsby stage ice source v200.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/Version%20200/STL/rigsby%20stage%20ice%20source%20v200.stl) into the slicer and set the following orientation on the build plate:
+Import [rigsby stage ice source v200.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/v200/STL/rigsby%20stage%20ice%20source%20v200.stl) into the slicer and set the following orientation on the build plate:
 
 <p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20ice%20source%20v200%20build%20plate%20stl.jpg" height="240" > <img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20ice%20source%20v200%20build%20plate%203mf.jpg" height="240" ></p>
 
@@ -193,7 +193,7 @@ One (1) *ice source* component is required to be printed.
 
 #### 3.2.5. Gear big
 
-Import [rigsby stage gear big v200.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/Version%20200/STL/rigsby%20stage%20gear%20big%20v200.stl) into the slicer and set the following orientation on the build plate:
+Import [rigsby stage gear big v200.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/v200/STL/rigsby%20stage%20gear%20big%20v200.stl) into the slicer and set the following orientation on the build plate:
 
 <p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20gear%20big%20v200%20build%20plate%20stl.jpg" height="240" > <img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20gear%20big%20v200%20build%20plate%203mf.jpg" height="240" ></p>
 
@@ -218,7 +218,7 @@ Two (2) *gear big* components are required to be printed.
 
 #### 3.2.6. Gear small
 
-Import [rigsby stage gear small v200.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/Version%20200/STL/rigsby%20stage%20gear%20small%20v200.stl) into the slicer and set the following orientation on the build plate:
+Import [rigsby stage gear small v200.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/v200/STL/rigsby%20stage%20gear%20small%20v200.stl) into the slicer and set the following orientation on the build plate:
 
 <p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20gear%20small%20v200%20build%20plate%20stl.jpg" height="240" > <img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20gear%20small%20v200%20build%20plate%203mf.jpg" height="240" ></p>
 
@@ -240,7 +240,7 @@ Two (2) *gear small* components are required to be printed.
 
 #### 3.2.7. Gear shaft
 
-Import [rigsby stage gear shaft v200.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/Version%20200/STL/rigsby%20stage%20gear%20shaft%20v200.stl) into the slicer and set the following orientation on the build plate:
+Import [rigsby stage gear shaft v200.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/v200/STL/rigsby%20stage%20gear%20shaft%20v200.stl) into the slicer and set the following orientation on the build plate:
 
 <p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20gear%20shaft%20v200%20build%20plate%20stl.jpg" height="240" > <img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20gear%20shaft%20v200%20build%20plate%203mf.jpg" height="240" ></p>
 
