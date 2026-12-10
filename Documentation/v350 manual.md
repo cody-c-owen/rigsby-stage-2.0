@@ -33,7 +33,7 @@ To determine the _c_-axis of each grain, we inspect each grain and rotate the sp
 
 ### 2.1. Overview
 
-The [v350](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/Version%20350/rigsby%20stage%202.0%20v350%20Drawing.pdf) is in essence a table with four legs and four levels. 
+The [v350](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/v350/rigsby%20stage%202.0%20v350%20Drawing.pdf) is in essence a table with four legs and four levels. 
 
 ![](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%202.0%20v350%20Drawing-1.jpg)
 
@@ -91,10 +91,10 @@ All other changes made to the spur gears for the designs were performed in Autod
 ### 3.1. Files on files on files
 
 To allow for the most accessible form of open-source, I have included in this repository all necessary file types which describe the hardware:
-* [CAD](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/Version%20350/CAD): the Autodesk&#x00AE; Fusion `.f3d` files for components and `.f3z` file for the assembly.
-* [STL](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/Version%20350/STL): the `.stl` files of the components, which can be viewed in GitHub <img src="https://github.com/github.png" alt="GitHub" style="vertical-align: middle; height: 1em;">.
-* [PROJECT](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/Version%20350/PROJECT): the example `.3mf` project files of the components, which contain the relevant component orientation and printer settings to generate the G-code.
-* [GCODE](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/Version%20350/GCODE): the example `.gcode` files to illustrate the file size, material type, and print duration in the file names.
+* [CAD](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/v350/CAD): the Autodesk&#x00AE; Fusion `.f3d` files for components and `.f3z` file for the assembly.
+* [STL](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/v350/STL): the `.stl` files of the components, which can be viewed in GitHub <img src="https://github.com/github.png" alt="GitHub" style="vertical-align: middle; height: 1em;">.
+* [PROJECT](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/v350/PROJECT): the example `.3mf` project files of the components, which contain the relevant component orientation and printer settings to generate the G-code.
+* [GCODE](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/v350/GCODE): the example `.gcode` files to illustrate the file size, material type, and print duration in the file names.
 
 > [!WARNING]
 > The files in the PROJECT folder are based on a specific slicer and printer and may not be readable in all slicer softwares.
@@ -107,7 +107,7 @@ The components in the following sections can be 3D printed using a conventional 
 For a demonstration of the fabrication of the 3D-printed components for the v350, I show here how I oriented and printed the components. I used the slicer software [Anycubic Slicer Next](https://www.anycubic.com/slicerNextDownload) for each of the components to import the `.stl` file, create the `.3mf` project file, and finally generate the `.gcode` file. I used either an Anycubic [Kobra 2 Max](https://wiki.anycubic.com/en/fdm-3d-printer/kobra-2-max) (print volume: 420 by 420 by 500 mm LxWxH) or [Kobra 2 Pro](https://wiki.anycubic.com/en/fdm-3d-printer/kobra-2-pro) (print volume: 220 by 220 by 250 mm LxWxH) printer for printing the components; I specify which for each component below. I printed all components in white or black standard PLA filament.
 
 #### 3.2.1. Legs
-This component was printed on the Kobra 2 Max. Import [rigsby stage leg v350.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/Version%20350/STL/rigsby%20stage%20leg%20v350.stl) into the slicer and set the following orientation on the build plate:
+This component was printed on the Kobra 2 Max. Import [rigsby stage leg v350.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/v350/STL/rigsby%20stage%20leg%20v350.stl) into the slicer and set the following orientation on the build plate:
 
 <p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20leg%20v350%20build%20plate%20stl.jpg" height="240" > <img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20leg%20v350%20build%20plate%203mf.jpg" height="240" ></p>
 
@@ -126,7 +126,7 @@ Four (4) *leg* components are required to be printed.
 
 #### 3.2.2. Light source
 
-This component was printed on the Kobra 2 Max. Import [rigsby stage light source v350.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/Version%20350/STL/rigsby%20stage%20light%20source%20v350.stl) into the slicer and set the following orientation on the build plate:
+This component was printed on the Kobra 2 Max. Import [rigsby stage light source v350.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/v350/STL/rigsby%20stage%20light%20source%20v350.stl) into the slicer and set the following orientation on the build plate:
 
 <p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20light%20source%20v350%20build%20plate%20stl.jpg" height="240" > <img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20light%20source%20v350%20build%20plate%203mf.jpg" height="240" ></p>
 
@@ -183,7 +183,7 @@ One (1) *ice source* component is required to be printed.
 
 #### 3.2.5. Gear big
 
-This component was printed on the Kobra 2 Max. Import [rigsby stage gear big v350.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/Version%20350/STL/rigsby%20stage%20gear%20big%20v350.stl) into the slicer and set the following orientation on the build plate:
+This component was printed on the Kobra 2 Max. Import [rigsby stage gear big v350.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/v350/STL/rigsby%20stage%20gear%20big%20v350.stl) into the slicer and set the following orientation on the build plate:
 
 <p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20gear%20big%20v350%20build%20plate%20stl.jpg" height="240" > <img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20gear%20big%20v350%20build%20plate%203mf.jpg" height="240" ></p>
 
@@ -208,7 +208,7 @@ Two (2) *gear big* components are required to be printed.
 
 #### 3.2.6. Gear small
 
-This component was printed on the Kobra 2 Pro. Import [rigsby stage gear small v350.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/Version%20350/STL/rigsby%20stage%20gear%20small%20v350.stl) into the slicer and set the following orientation on the build plate:
+This component was printed on the Kobra 2 Pro. Import [rigsby stage gear small v350.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/v350/STL/rigsby%20stage%20gear%20small%20v350.stl) into the slicer and set the following orientation on the build plate:
 
 <p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20gear%20small%20v350%20build%20plate%20stl.jpg" height="240" > <img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20gear%20small%20v350%20build%20plate%203mf.jpg" height="240" ></p>
 
@@ -230,7 +230,7 @@ Two (2) *gear small* components are required to be printed.
 
 #### 3.2.7. Gear shaft
 
-This component was printed on the Kobra 2 Pro. Import [rigsby stage gear shaft v350.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/Version%20350/STL/rigsby%20stage%20gear%20shaft%20v350.stl) into the slicer and set the following orientation on the build plate:
+This component was printed on the Kobra 2 Pro. Import [rigsby stage gear shaft v350.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/v350/STL/rigsby%20stage%20gear%20shaft%20v350.stl) into the slicer and set the following orientation on the build plate:
 
 <p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20gear%20shaft%20v350%20build%20plate%20stl.jpg" height="240" > <img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20gear%20shaft%20v350%20build%20plate%203mf.jpg" height="240" ></p>
 
