@@ -354,10 +354,10 @@ The following table summarizes the costs associated with 3D printing and sourcin
 [^2]: Costs are estimated in EUR as of December 2026.
 
 ## 7. How to use
-
-The simplest way to use the Rigsby stage 2.0 is to freeze an ice sample to the *ice specimen plate*, place the *ice specimen plate* on the *ice source*, turn on the light panel
+The simplest way to use the Rigsby stage 2.0 is to freeze an ice sample to the *ice specimen plate*, place the *ice specimen plate* on the *ice source*, turn on the *light panel*, and view the ice sample in the polarized light! Depending on the thickness and type of the ice sample, you can enjoy the vibrant kaleidoscopic colors of ice birefringence!
 
 ### 7.1. Exploration
+
 
 ### 7.2. Thin section analysis
 
