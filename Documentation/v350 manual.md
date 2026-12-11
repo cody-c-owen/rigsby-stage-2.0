@@ -366,7 +366,8 @@ For ice thin section analysis, let's assume here that you have already prepared 
 * Circular-polarized light: 0-175 degrees at 5 degree increments (36 photographs)
 * Parallel-polarized light: 0 degrees with transparent ruler in image for scale (1 photograph)
 
-I recommend setting the photograph color space to Adobe RGB, the general settings to manual, the ISO to the lowest or second-lowest value (e.g., 200), and adjust the focus manually to avoid changes during rotation. As mentioned earlier, record or determine the color temperature of the light source. With these images, your thin section is well-captured for analysis. Please review [Owen and Hendrikse (2023)](https://www.sciencedirect.com/science/article/pii/S0165232X22002543?via%3Dihub) for next steps. I am in the process of making another GitHub repository for an updated version of the *Colorice* thin section image processing tool, please stay tuned for updates.
+I recommend setting the photograph color space to Adobe RGB, the general settings to manual, the ISO to the lowest or second-lowest value (e.g., 200), and adjust the focus manually to avoid changes during rotation. As mentioned earlier, record or determine the color temperature of the light source. With these images, your thin section is well-captured for analysis. Please review [Owen and Hendrikse (2023)](https://www.sciencedirect.com/science/article/pii/S0165232X22002543?via%3Dihub) for next steps. I am in the process of making another GitHub repository for an updated version of the *Colorice* thin section image processing tool (current version in [![MATLAB](https://img.shields.io/badge/MATLAB-%23e16737.svg?style=flat&logo=matlab&logoColor=white)](https://www.mathworks.com/products/matlab.html), new version will be in [![Python](https://img.shields.io/badge/python-%233776AB.svg?logo=python)](https://www.python.org/) ); please stay tuned for updates.
+
 
 
 :construction:_Under construction..._:construction:
