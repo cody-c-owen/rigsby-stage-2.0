@@ -48,7 +48,7 @@ When assembled, the light system goes something like this:
 * crossed- or parallel-polarized system: light source &rarr; first polarizer &rarr; ice specimen &rarr; second polarizer &rarr; viewer (camera or your beautiful eyes)
 * circular-polarized system: light source &rarr; first polarizer &rarr; ice specimen &rarr; wave-plate &rarr; second polarizer &rarr; viewer.
 
-What makes the v350 especially useful is the ability to rotate the polarizers relative to a stationary ice specimen. This is performed with the *gear shaft* which you can turn by hand, which rotates a *gear small* on each of the *polarizer source* levels, which in turn rotates a *gear big*, upon which is the polarizer. The *polarizer* ([Section 4.3](#43-polarizers)) is sandwiched between two acrylic plates, each called *polarizer plate* ([Section 4.2.1](#421-polarizer-plates)), which support and protect the sheet. The *ice source* level has a hole with lip for an acrylic plate of 210 mm by 210 mm areal dimensions, which is used to support the *ice specimen plate* ([Section 4.2.2](#422-ice-specimen-plates)). The *light source* level is designed to accommodate a light source of some kind ([Section 4.1](#41-light-source)).
+What makes the v350 especially useful is the ability to rotate the polarizers relative to a stationary ice specimen. This is performed with the *gear shaft* which you can turn by hand, which rotates a *gear small* on each of the *polarizer source* levels, which in turn rotates a *gear big*, upon which is the polarizer. The *polarizer* ([Section 4.3](#43-polarizers)) is sandwiched between two acrylic plates, each called *polarizer plate* ([Section 4.2.1](#421-polarizer-plates)), which support and protect the sheet. The *ice source* level has a hole with lip for an acrylic plate of 210 mm by 210 mm areal dimensions, which is used to support the *ice specimen plate* ([Section 4.2.2](#422-ice-specimen-plates)). The *light source* level is designed to accommodate a light source of some kind ([Section 4.1](#41-light-panel)).
 
 ### 2.2. Gear system
 
@@ -261,8 +261,8 @@ If you had to split the components to fit them on the build plate for printing, 
 
 You will need to purchase the following equipment which cannot be 3D printed.
 
-### 4.1. Light source
-The light source can be a tracing lightpad, a light bulb with a diffuser, a modified ceiling light, whatever suits your needs. Make sure to find out the color temperature of the light source (e.g., 4000 k), you will need it for analysis at some point.
+### 4.1. Light panel
+The *light panel* can be a tracing lightpad, a light bulb with a diffuser, a modified ceiling light, whatever suits your needs. Make sure to find out the color temperature of the light source (e.g., 4000 k), you will need it for analysis at some point.
 
 In the Netherlands, I bought this [ceiling light](https://www.gamma.nl/assortiment/gamma-plafonniere-azoia-wit-30cm-18w-warm-wit-instelbaar/p/B323635) and fitted it with this [adapter](https://www.gamma.nl/assortiment/handson-eurosnoer-met-schakelaar-wit-2-meter/p/B122937) for conventional electrical outlets. Note that this is definitely not IP rated.
 
@@ -300,7 +300,7 @@ The polarizers will have to be cut to size: a diameter of 320 mm.
 > Each polarizer sheet comes with a plastic protective film covering both sides. I strongly recommend NOT removing them until after you have cut the polarizer into its final shape and size. Only after you have cut the polarizer do I suggest removing the protective film, and really only immediately before placing the polarizers between the acrylic polarizer plates. I say this because the polarizers can be easily scratched or damaged, and that damage is quite visible when viewing the transmitted light system. The other benefit to keeping the protective film on until installation is that you can mark the film with marker for more accurate cutting of the film.
 
 ### 4.4. Wave-plate
-A wave-plate sheet can be ordered from optics manufacturers. I have had success with [Edmond Optics](https://www.edmundoptics.eu/) and [Thorlabs](https://www.thorlabs.com/) in the past. For example, a wave-plate which fits the v350 is the [300 x 300mm, λ/4 RETARDER FILM (WP140HE)](https://www.edmundoptics.eu/ViewDocument/prnt_14725.pdf) from Edmond Optics.
+A *wave-plate* sheet can be ordered from optics manufacturers. I have had success with [Edmond Optics](https://www.edmundoptics.eu/) and [Thorlabs](https://www.thorlabs.com/) in the past. For example, a wave-plate which fits the v350 is the [300 x 300mm, λ/4 RETARDER FILM (WP140HE)](https://www.edmundoptics.eu/ViewDocument/prnt_14725.pdf) from Edmond Optics.
 
 ## 5. Assembly
 
@@ -327,7 +327,7 @@ Once you have printed and purchased all of the components, you can proceed with 
 <p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%202.0%20v350%20assembly%20step05.jpg" width="480" >
 
 > [!NOTE]
-> If you plan to apply the wave-plate, you can place it between the uppermost *polarizer plate* and the upper *polarizer*, at a 45 degree angle to the *polarizer*. When you want to deploy the wave-plate in the transmitted light system, simply flip the *polarizer plate - wave-plate - polarizer - polarizer plate* sandwiched assembly and place it on the upper *gear big*. Now your transmitted light system is circularly polarized!
+> If you plan to apply the *wave-plate*, you can place it between the uppermost *polarizer plate* and the upper *polarizer*, at a 45 degree angle to the *polarizer*. When you want to deploy the *wave-plate* in the transmitted light system, simply flip the *polarizer plate - wave-plate - polarizer - polarizer plate* sandwiched assembly and place it on the upper *gear big*. Now your transmitted light system is circularly polarized!
 
 ## 6. Cost estimates
 The following table summarizes the costs associated with 3D printing and sourcing components based on my experience[^2]. Be forewarned, the 3D printing estimates are based on success on the first try, which almost never happens; include a cost buffer of 100 % for the 3D printing if you are new to 3D printing.
@@ -354,5 +354,11 @@ The following table summarizes the costs associated with 3D printing and sourcin
 [^2]: Costs are estimated in EUR as of December 2026.
 
 ## 7. How to use
+
+The simplest way to use the Rigsby stage 2.0 is to freeze an ice sample to the *ice specimen plate*, place the *ice specimen plate* on the *ice source*, turn on the light panel
+
+### 7.1. Exploration
+
+### 7.2. Thin section analysis
 
 :construction:_Under construction..._:construction:
