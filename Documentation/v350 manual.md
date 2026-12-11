@@ -296,7 +296,8 @@ Polarizing Film (XP38)](https://www.edmundoptics.eu/ViewDocument/prnt_20242.pdf)
 
 The polarizers will have to be cut to size: a diameter of 320 mm. 
 
-Each polarizer sheet comes with a plastic protective film covering both sides. I strongly recommend NOT removing them until after you have cut the polarizer into its final shape and size. Only after you have cut the polarizer do I suggest removing the protective film, and really only immediately before placing the polarizers between the acrylic polarizer plates. I say this because the polarizers can be easily scratched or damaged, and that damage is quite visible when viewing the transmitted light system. The other benefit to keeping the protective film on until installation is that you can mark the film with marker for more accurate cutting of the film.
+> [!NOTE]
+> Each polarizer sheet comes with a plastic protective film covering both sides. I strongly recommend NOT removing them until after you have cut the polarizer into its final shape and size. Only after you have cut the polarizer do I suggest removing the protective film, and really only immediately before placing the polarizers between the acrylic polarizer plates. I say this because the polarizers can be easily scratched or damaged, and that damage is quite visible when viewing the transmitted light system. The other benefit to keeping the protective film on until installation is that you can mark the film with marker for more accurate cutting of the film.
 
 ### 4.4. Wave-plate
 A wave-plate sheet can be ordered from optics manufacturers. I have had success with [Edmond Optics](https://www.edmundoptics.eu/) and [Thorlabs](https://www.thorlabs.com/) in the past. For example, a wave-plate which fits the v350 is the [300 x 300mm, λ/4 RETARDER FILM (WP140HE)](https://www.edmundoptics.eu/ViewDocument/prnt_14725.pdf) from Edmond Optics.
