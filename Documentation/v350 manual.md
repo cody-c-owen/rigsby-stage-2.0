@@ -278,14 +278,14 @@ Extruded acrylic contains residual stresses which are visible as stress-induced 
 
 #### 4.2.1. Polarizer plates
 
-To support the polarizer sheets, you will need to order cast acrylic plates:
+To support the polarizer sheets, you will need to order cast acrylic plates (*polarizer plates*):
 * four (4) items: 320 mm diameter, 3 mm thickness.
 
 In the Netherlands, I was able to order these plates at [kunststofplatenshop.nl](https://kunststofplatenshop.nl/product/plexiglas-helder-3-mm/?configId=2bee43a6-79f9-4b3d-ef48-08df4c8161e6&configToken=3eba4de88fff05157f403da057d065c2).
 
 #### 4.2.2. Ice specimen plates
 
-To support the ice specimens, you should order cast acrylic plates:
+To support the ice specimens, you should order cast acrylic plates (*ice specimen plates*):
 * two (2) items: 210 mm by 210 mm by 10 mm thickness.
 
 In the Netherlands, I was able to order these plates at [kunststofplatenshop.nl](https://kunststofplatenshop.nl/product/plexiglas-helder-10-mm/?configId=9d7f36d5-913e-40f1-f08b-08df4c8161e6&configToken=b64a2b723025e9cc8fbb9df77b974653).
@@ -357,7 +357,7 @@ The following table summarizes the costs associated with 3D printing and sourcin
 The simplest way to use the Rigsby stage 2.0 is to freeze an ice sample to the *ice specimen plate*, place the *ice specimen plate* on the *ice source*, turn on the *light panel*, and view the ice sample in the polarized light! Depending on the thickness and type of the ice sample, you can enjoy the vibrant kaleidoscopic colors of ice birefringence!
 
 ### 7.1. Exploration
-
+With your ice sample in the Rigsby stage 2.0, you can use either crossed- or parallel- or circular-polarized light. Begin with the polarizers crossed, meaning extinction of light (darkness) from the *light panel* when the polarizers are perpendicular to each other. You can either slide the *gear shaft* up and out of the lower *gear small* and rotate the upper *polarizer* until light extinction, or you can rotate the *polarizer* sandwiched between the 
 
 ### 7.2. Thin section analysis
 
