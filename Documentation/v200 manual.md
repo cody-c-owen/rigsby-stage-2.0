@@ -77,7 +77,7 @@ All gears are type spur and were designed based on this [YouTube video](https://
 | Root Fillet Radius | 0.5 mm                | 0.5 mm                  |
 | Gear Thickness     | 12 mm                 | 12 mm                   |
 | Hole Diameter      | 0 mm                  | 0 mm                    |
-| Pitch Diameter     | 190                   | 19                      |
+| Pitch Diameter     | 190 mm                | 19 mm                   |
 
 When the correct settings are selected, the Pitch Diameter should display the correct value at the bottom of the table. There is a 10:1 ratio between the *gear big* and the *gear small*. This means that there are 10 times as many teeth on the *gear big* as there are on the *gear small*. For simplicity of design for the v200, with the *polarizer plate* (acrylic circular plate) having a diameter of 170 mm, the pitch diameter is chosen as 190 mm, and the number of teeth as 190 for *gear big*. This means that the *gear small* has a pitch diameter of 19 mm, and 19 teeth. They are spaced with the pitch diameters coincident or tangential, meaning there is a distance of 19/2+190/2=104.5 mm between centers of the gears.
 
