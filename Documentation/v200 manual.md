@@ -233,7 +233,7 @@ Use the following slicer settings:
 | Infill             | 15 %                        |
 | Infill pattern     | Gyroid or similar           |
 | Brim               | None                        |
-| Supports           | Everywhere: grid or organic |
+| Supports           | None                        |
 | Seam position      | Random                      |
 
 Two (2) *gear small* components are required to be printed.
