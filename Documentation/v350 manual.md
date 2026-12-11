@@ -354,11 +354,19 @@ The following table summarizes the costs associated with 3D printing and sourcin
 [^2]: Costs are estimated in EUR as of December 2026.
 
 ## 7. How to use
-The simplest way to use the Rigsby stage 2.0 is to freeze an ice sample to the *ice specimen plate*, place the *ice specimen plate* on the *ice source*, turn on the *light panel*, and view the ice sample in the polarized light! Depending on the thickness and type of the ice sample, you can enjoy the vibrant kaleidoscopic colors of ice birefringence!
+The simplest way to use the Rigsby stage 2.0 is to freeze an ice sample to the *ice specimen plate*, place the *ice specimen plate* on the *ice source*, turn on the *light panel*, and view the ice sample in the polarized light! Depending on the thickness and type of the ice sample, you can enjoy the vibrant kaleidoscopic colors of interference coloration from ice birefringence!
 
 ### 7.1. Exploration
-With your ice sample in the Rigsby stage 2.0, you can use either crossed- or parallel- or circular-polarized light. Begin with the polarizers crossed, meaning extinction of light (darkness) from the *light panel* when the polarizers are perpendicular to each other. You can either slide the *gear shaft* up and out of the lower *gear small* and rotate the upper *polarizer* until light extinction, or you can rotate the *polarizer* sandwiched between the 
+With your ice sample in the Rigsby stage 2.0, you can use either crossed- or parallel- or circular-polarized light. Begin with the polarizers crossed, meaning extinction of light (darkness) from the *light panel* when the polarizers are perpendicular to each other. You can either slide the *gear shaft* up and out of the lower *gear small* and rotate the upper *polarizer* until light extinction, or you can rotate the *polarizer plates* with the *polarizer* between until light extinction. Now you can rotate the polarizers synchronously and observe the changes in the interference coloration. Now do the same with the polarizers parallel to each other, meaning maximum transmittance of light from the *light panel*. Finally, flip the *polarizer plates* with the *polarizer* and *wave-plate* so that the light passes through the *wave-plate* first and again rotate the polarizers. What do you see?
 
 ### 7.2. Thin section analysis
+For ice thin section analysis, let's assume here that you have already prepared your excellently made ice thin section. You probably have noticed that each *polarizer source* has small azimuthal markings: these are 5 degree increments. I recommend taking photographs of your thin section every 5 degrees in crossed-, parallel-, and circular-polarized light with a digital camera on a tripod or camera stand:
+* Crossed-polarized light: 0-85 degrees at 5 degree increments (18 photographs)
+* Parallel-polarized light: 0-85 degrees at 5 degree increments (18 photographs)
+* Circular-polarized light: 0-175 degrees at 5 degree increments (36 photographs)
+* Parallel-polarized light: 0 degrees with transparent ruler in image for scale (1 photograph)
+
+I recommend setting the photograph color space to Adobe RGB, the general settings to manual, the ISO to the lowest or second-lowest value (e.g., 200), and adjust the focus manually to avoid changes during rotation. As mentioned earlier, record or determine the color temperature of the light source. With these images, your thin section is well-captured for analysis. Please review [Owen and Hendrikse (2023)](https://www.sciencedirect.com/science/article/pii/S0165232X22002543?via%3Dihub) for next steps. I am in the process of making another GitHub repository for an updated version of the *Colorice* thin section image processing tool, please stay tuned for updates.
+
 
 :construction:_Under construction..._:construction:
