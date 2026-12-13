@@ -194,7 +194,7 @@ One (1) *ice source* component is required to be printed.
 
 #### 3.2.5. Gear big
 
-This component was printed on the Kobra 2 Max. Import [rigsby stage gear big v350.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/v350/STL/rigsby%20stage%20gear%20big%20v350.stl) into the slicer and set the following orientation on the build plate:
+This component was printed on the Kobra 2 Max. Import [rigsby stage gear big v350.stl](../Hardware/v350/STL/rigsby%20stage%20gear%20big%20v350.stl) into the slicer and set the following orientation on the build plate:
 
 <p align="center">
   <img src="../Images/rigsby%20stage%20gear%20big%20v350%20build%20plate%20stl.jpg" height="240" > 
@@ -222,9 +222,12 @@ Two (2) *gear big* components are required to be printed.
 
 #### 3.2.6. Gear small
 
-This component was printed on the Kobra 2 Pro. Import [rigsby stage gear small v350.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/v350/STL/rigsby%20stage%20gear%20small%20v350.stl) into the slicer and set the following orientation on the build plate:
+This component was printed on the Kobra 2 Pro. Import [rigsby stage gear small v350.stl](../Hardware/v350/STL/rigsby%20stage%20gear%20small%20v350.stl) into the slicer and set the following orientation on the build plate:
 
-<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20gear%20small%20v350%20build%20plate%20stl.jpg" height="240" > <img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20gear%20small%20v350%20build%20plate%203mf.jpg" height="240" ></p>
+<p align="center">
+  <img src="../Images/rigsby%20stage%20gear%20small%20v350%20build%20plate%20stl.jpg" height="240" > 
+  <img src="../Images/rigsby%20stage%20gear%20small%20v350%20build%20plate%203mf.jpg" height="240" >
+</p>
 
 > [!IMPORTANT]
 > The *gear small* must be oriented upside down on the build plate to ensure a smooth surface for the lip that is in contact with the *polarizer source*.
@@ -244,9 +247,12 @@ Two (2) *gear small* components are required to be printed.
 
 #### 3.2.7. Gear shaft
 
-This component was printed on the Kobra 2 Pro. Import [rigsby stage gear shaft v350.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/v350/STL/rigsby%20stage%20gear%20shaft%20v350.stl) into the slicer and set the following orientation on the build plate:
+This component was printed on the Kobra 2 Pro. Import [rigsby stage gear shaft v350.stl](../Hardware/v350/STL/rigsby%20stage%20gear%20shaft%20v350.stl) into the slicer and set the following orientation on the build plate:
 
-<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20gear%20shaft%20v350%20build%20plate%20stl.jpg" height="240" > <img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20gear%20shaft%20v350%20build%20plate%203mf.jpg" height="240" ></p>
+<p align="center">
+  <img src="../Images/rigsby%20stage%20gear%20shaft%20v350%20build%20plate%20stl.jpg" height="240" > 
+  <img src="../Images/rigsby%20stage%20gear%20shaft%20v350%20build%20plate%203mf.jpg" height="240" >
+</p>
 
 Use the following slicer settings:
 
@@ -288,7 +294,7 @@ No matter the type of acrylic plates you buy, make sure that they are **cast** a
 
 Extruded acrylic contains residual stresses which are visible as stress-induced birefringence and will visually interfere with your transmitted light system (e.g., you can observe this in a transparent ruler). Cast acrylic is much less likely to have stress-induced birefringence. If you do not believe me, order one of each and compare them in crossed-polarized light.
 
-<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/transparent%20ruler%20crossed%20polarized%20light.jpg" width="480" >
+<p align="center"><img src="../Images/transparent%20ruler%20crossed%20polarized%20light.jpg" width="480" >
 
 #### 4.2.1. Polarizer plates
 
@@ -322,23 +328,23 @@ Once you have printed and purchased all of the components, you can proceed with 
 
 1. Attach the *light source*, *polarizer source*, *ice source*, and other *polarizer source* to two *leg* components as shown below. The connection points need to be pressed firmly together and are held in place by friction.
 
-<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%202.0%20v350%20assembly%20step01.jpg" width="480" >
+<p align="center"><img src="../Images/rigsby%20stage%202.0%20v350%20assembly%20step01.jpg" width="480" >
 
 2. Stand the assembly upright and attach another *leg* component.
 
-<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%202.0%20v350%20assembly%20step02.jpg" width="480" >
+<p align="center"><img src="../Images/rigsby%20stage%202.0%20v350%20assembly%20step02.jpg" width="480" >
 
 3. Take the *gear big* and place on it a *polarizer plate*, *polarizer*, and another *polarizer plate* as shown. Make sure the *gear big* is upright, meaning the polarizer sandwich is placed on the smaller inner lip. Do this twice.
 
-<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%202.0%20v350%20assembly%20step03.jpg" width="480" >
+<p align="center"><img src="../Images/rigsby%20stage%202.0%20v350%20assembly%20step03.jpg" width="480" >
 
 4. Place the *gear big* assemblies on each of the *polarizer source* components. Place the light panel on the *light source*.
 
-<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%202.0%20v350%20assembly%20step04.jpg" width="480" >
+<p align="center"><img src="../Images/rigsby%20stage%202.0%20v350%20assembly%20step04.jpg" width="480" >
 
 5. Attach the last *leg* component. Place a *gear small* component on each of the *polarizer source* components. Place the *gear shaft* through the *gear small* components. Et voilà! ¡Ya está!
 
-<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%202.0%20v350%20assembly%20step05.jpg" width="480" >
+<p align="center"><img src="../Images/rigsby%20stage%202.0%20v350%20assembly%20step05.jpg" width="480" >
 
 > [!NOTE]
 > If you plan to apply the *wave-plate*, you can place it between the uppermost *polarizer plate* and the upper *polarizer*, at a 45 degree angle to the *polarizer*. When you want to deploy the *wave-plate* in the transmitted light system, simply flip the *polarizer plate - wave-plate - polarizer - polarizer plate* sandwiched assembly and place it on the upper *gear big*. Now your transmitted light system is circularly polarized!
