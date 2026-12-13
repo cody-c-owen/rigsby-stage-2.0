@@ -262,7 +262,7 @@ If you had to split the components to fit them on the build plate for printing, 
 You will need to purchase the following equipment which cannot be 3D printed.
 
 ### 4.1. Light panel
-The *light panel* can be a tracing lightpad, a light bulb with a diffuser, a modified ceiling light, whatever suits your needs. Make sure to find out the color temperature of the light source (e.g., 4000 k), you will need it for analysis at some point.
+The *light panel* can be a tracing lightpad, a light bulb with a diffuser, a modified ceiling light, whatever suits your needs. Make sure to find out the color temperature of the *light panel* (e.g., 4000 k), you will need it for analysis at some point.
 
 In the Netherlands, I bought this [ceiling light](https://www.gamma.nl/assortiment/gamma-plafonniere-azoia-wit-30cm-18w-warm-wit-instelbaar/p/B323635) and fitted it with this [adapter](https://www.gamma.nl/assortiment/handson-eurosnoer-met-schakelaar-wit-2-meter/p/B122937) for conventional electrical outlets. Note that this is definitely not IP rated.
 
