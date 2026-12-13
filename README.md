@@ -56,7 +56,7 @@ Schulson, E. M., & Duval, P. (2009). Creep and fracture of ice. Cambridge Univer
 
 ## 5. Repository contents
 
-* **/Documentation** - Design, fabrication, purchase, assembly, and use manuals, as well as information on associated costs.
+* [**/Documentation**](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Documentation) - Design, fabrication, purchase, assembly, and use manuals, as well as information on associated costs.
 
 * **/Hardware** - Design files: CAD &rarr; STL &rarr; PROJECT &rarr; GCODE.
 
