@@ -13,9 +13,9 @@ A polariscope is a device to view a thin section of ice in transmitted polarized
 * circular-polarized (orthogonal polarizer orientations with a wave-plate between the polarizers).
 
 <p align="center">
-<img width="240" src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/SLOPE24StR02%20orthogonal.gif">
-<img width="240" src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/SLOPE24StR02%20parallel.gif">
-<img width="240" src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/SLOPE24StR02%20waveplate.gif">
+  <img width="240" src="../Images/SLOPE24StR02%20orthogonal.gif">
+  <img width="240" src="../Images/SLOPE24StR02%20parallel.gif">
+  <img width="240" src="../Images/SLOPE24StR02%20waveplate.gif">
 </p>
 
 A polarizer is generally a plastic film or sheet with specific properties that filters light into a certain orientation. A common example is sunglasses, which circularly polarize light to reduce glare and brightness. A wave-plate is a material with a known birefringence which can be used to enhance the color contrast in the transmitted light system. A thin section of ice is simply a thin slice of ice, typically 2 mm or thinner (the sweet spot for analyzing most ice types is 0.5-1.0 mm) ([Owen and Hendrikse, 2023](../README.md#4-references)). Ice often consists of many crystals, or grains, and is referred to as polycrystalline[^1]. Microstructural analysis refers to the identification and quantification of the ice type based on two parts:
@@ -34,7 +34,7 @@ To determine the _c_-axis of each grain, we inspect each grain and rotate the sp
 
 The [v200](../Hardware/v200/rigsby%20stage%202.0%20v200%20Drawing.pdf) is in essence a table with four legs and four levels. 
 
-![](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%202.0%20v200%20Drawing-1.jpg)
+![](../Images/rigsby%20stage%202.0%20v200%20Drawing-1.jpg)
 
 The levels in order from bottom to top:
 * First level is a support for the *light source*.
@@ -53,16 +53,22 @@ What makes the v200 especially useful is the ability to rotate the polarizers re
 
 The gear system was designed with simplicity and 3D-print fabrication limitations in mind. On each of the *polarizer source* levels is a *gear small* and *gear big*. A *gear shaft* runs through both *gear small* components and is used to rotate them synchronously. 
 
-<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/v200%20gear%20system.jpg" width="360" >
+<p align="center">
+  <img src="../Images/v200%20gear%20system.jpg" width="360" >
+</p>
 
 All gears are type spur and were designed based on this [YouTube video](https://www.youtube.com/watch?v=B8A_11o7QZ0). The design was made in Autodesk&#x00AE; Fusion following these steps:
 1. In Fusion, go to Utilities tab (1), go to Add-ins (2), go to Add-ins tab, select Python SpurGear (3), click Run (4):
 
-<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/v350%20spur%20gear%20step%201.jpg" width="720" >
+<p align="center">
+  <img src="../Images/v350%20spur%20gear%20step%201.jpg" width="720" >
+</p>
 
 2. The following appears on the righthand side of the screen:
 
-<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/v350%20spur%20gear%20step%202.jpg" width="240" >
+<p align="center">
+  <img src="../Images/v350%20spur%20gear%20step%202.jpg" width="240" >
+</p>
 
 3. Choose the following settings:
 
@@ -91,10 +97,10 @@ All other changes made to the spur gears for the designs were performed in Autod
 ### 3.1. Files on files on files
 
 To allow for the most accessible form of open-source, I have included in this repository all necessary file types which describe the hardware:
-* [CAD](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/v200/CAD): the Autodesk&#x00AE; Fusion `.f3d` files for components and `.f3z` file for the assembly.
-* [STL](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/v200/STL): the `.stl` files of the components, which can be viewed in GitHub <img src="https://github.com/github.png" alt="GitHub" style="vertical-align: middle; height: 1em;">.
-* [PROJECT](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/v200/PROJECT): the example `.3mf` project files of the components, which contain the relevant component orientation and printer settings to generate the G-code.
-* [GCODE](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/v200/GCODE): the example `.gcode` files to illustrate the file size, material type, and print duration in the file names.
+* [CAD](../Hardware/v200/CAD): the Autodesk&#x00AE; Fusion `.f3d` files for components and `.f3z` file for the assembly.
+* [STL](../Hardware/v200/STL): the `.stl` files of the components, which can be viewed in GitHub <img src="https://github.com/github.png" alt="GitHub" style="vertical-align: middle; height: 1em;">.
+* [PROJECT](../Hardware/v200/PROJECT): the example `.3mf` project files of the components, which contain the relevant component orientation and printer settings to generate the G-code.
+* [GCODE](../Hardware/v200/GCODE): the example `.gcode` files to illustrate the file size, material type, and print duration in the file names.
 
 > [!WARNING]
 > The files in the PROJECT folder are based on a specific slicer and printer and may not be readable in all slicer programs.
@@ -108,9 +114,12 @@ For a demonstration of the fabrication of the 3D-printed components for the v200
 
 #### 3.2.1. Leg
 
-Import [rigsby stage leg v200.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/v200/STL/rigsby%20stage%20leg%20v200.stl) into the slicer and set the following orientation on the build plate:
+Import [rigsby stage leg v200.stl](../Hardware/v200/STL/rigsby%20stage%20leg%20v200.stl) into the slicer and set the following orientation on the build plate:
 
-<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20leg%20v200%20build%20plate%20stl.jpg" height="240" > <img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20leg%20v200%20build%20plate%203mf.jpg" height="240" ></p>
+<p align="center">
+  <img src="../Images/rigsby%20stage%20leg%20v200%20build%20plate%20stl.jpg" height="240" > 
+  <img src="../Images/rigsby%20stage%20leg%20v200%20build%20plate%203mf.jpg" height="240" >
+</p>
 
 Use the following slicer settings:
 
@@ -127,9 +136,12 @@ Four (4) *leg* components are required to be printed.
 
 #### 3.2.2. Light source
 
-Import [rigsby stage light source v200.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/v200/STL/rigsby%20stage%20light%20source%20v200.stl) into the slicer and set the following orientation on the build plate:
+Import [rigsby stage light source v200.stl](../Hardware/v200/STL/rigsby%20stage%20light%20source%20v200.stl) into the slicer and set the following orientation on the build plate:
 
-<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20light%20source%20v200%20build%20plate%20stl.jpg" height="240" > <img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20light%20source%20v200%20build%20plate%203mf.jpg" height="240" ></p>
+<p align="center">
+  <img src="../Images/rigsby%20stage%20light%20source%20v200%20build%20plate%20stl.jpg" height="240" > 
+  <img src="../Images/rigsby%20stage%20light%20source%20v200%20build%20plate%203mf.jpg" height="240" >
+</p>
 
 Use the following slicer settings:
 
@@ -149,9 +161,12 @@ One (1) *light source* component is required to be printed.
 
 #### 3.2.3. Polarizer source
 
-Import [rigsby stage polarizer source v200.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/v200/STL/rigsby%20stage%20polarizer%20source%20v200.stl) into the slicer and set the following orientation on the build plate:
+Import [rigsby stage polarizer source v200.stl](../Hardware/v200/STL/rigsby%20stage%20polarizer%20source%20v200.stl) into the slicer and set the following orientation on the build plate:
 
-<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20polarizer%20source%20v200%20build%20plate%20stl.jpg" height="240" > <img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20polarizer%20source%20v200%20build%20plate%203mf.jpg" height="240" ></p>
+<p align="center">
+  <img src="../Images/rigsby%20stage%20polarizer%20source%20v200%20build%20plate%20stl.jpg" height="240" >
+  <img src="../Images/rigsby%20stage%20polarizer%20source%20v200%20build%20plate%203mf.jpg" height="240" >
+</p>
 
 Use the following slicer settings:
 
@@ -171,9 +186,12 @@ Two (2) *polarizer source* components are required to be printed.
 
 #### 3.2.4. Ice source
 
-Import [rigsby stage ice source v200.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/v200/STL/rigsby%20stage%20ice%20source%20v200.stl) into the slicer and set the following orientation on the build plate:
+Import [rigsby stage ice source v200.stl](../Hardware/v200/STL/rigsby%20stage%20ice%20source%20v200.stl) into the slicer and set the following orientation on the build plate:
 
-<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20ice%20source%20v200%20build%20plate%20stl.jpg" height="240" > <img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20ice%20source%20v200%20build%20plate%203mf.jpg" height="240" ></p>
+<p align="center">
+  <img src="../Images/rigsby%20stage%20ice%20source%20v200%20build%20plate%20stl.jpg" height="240" >
+  <img src="../Images/rigsby%20stage%20ice%20source%20v200%20build%20plate%203mf.jpg" height="240" >
+</p>
 
 Use the following slicer settings:
 
@@ -193,9 +211,12 @@ One (1) *ice source* component is required to be printed.
 
 #### 3.2.5. Gear big
 
-Import [rigsby stage gear big v200.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/v200/STL/rigsby%20stage%20gear%20big%20v200.stl) into the slicer and set the following orientation on the build plate:
+Import [rigsby stage gear big v200.stl](../Hardware/v200/STL/rigsby%20stage%20gear%20big%20v200.stl) into the slicer and set the following orientation on the build plate:
 
-<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20gear%20big%20v200%20build%20plate%20stl.jpg" height="240" > <img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20gear%20big%20v200%20build%20plate%203mf.jpg" height="240" ></p>
+<p align="center">
+  <img src="../Images/rigsby%20stage%20gear%20big%20v200%20build%20plate%20stl.jpg" height="240" >
+  <img src="../Images/rigsby%20stage%20gear%20big%20v200%20build%20plate%203mf.jpg" height="240" >
+</p>
 
 > [!IMPORTANT]
 > The *gear big* must be oriented upside down on the build plate to ensure a smooth surface for the lip that is in contact with the *polarizer source*. If you look at the upper and lower inner lips on *gear big*, you will see the upper lip is smaller and the lower lip is bigger: the bigger lip needs to be facing up on the build plate.
@@ -218,9 +239,12 @@ Two (2) *gear big* components are required to be printed.
 
 #### 3.2.6. Gear small
 
-Import [rigsby stage gear small v200.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/v200/STL/rigsby%20stage%20gear%20small%20v200.stl) into the slicer and set the following orientation on the build plate:
+Import [rigsby stage gear small v200.stl](../Hardware/v200/STL/rigsby%20stage%20gear%20small%20v200.stl) into the slicer and set the following orientation on the build plate:
 
-<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20gear%20small%20v200%20build%20plate%20stl.jpg" height="240" > <img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20gear%20small%20v200%20build%20plate%203mf.jpg" height="240" ></p>
+<p align="center">
+  <img src="../Images/rigsby%20stage%20gear%20small%20v200%20build%20plate%20stl.jpg" height="240" > 
+  <img src="../Images/rigsby%20stage%20gear%20small%20v200%20build%20plate%203mf.jpg" height="240" >
+</p>
 
 > [!IMPORTANT]
 > The *gear small* must be oriented upside down on the build plate to ensure a smooth surface for the lip that is in contact with the *polarizer source*.
@@ -240,9 +264,12 @@ Two (2) *gear small* components are required to be printed.
 
 #### 3.2.7. Gear shaft
 
-Import [rigsby stage gear shaft v200.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/v200/STL/rigsby%20stage%20gear%20shaft%20v200.stl) into the slicer and set the following orientation on the build plate:
+Import [rigsby stage gear shaft v200.stl](../Hardware/v200/STL/rigsby%20stage%20gear%20shaft%20v200.stl) into the slicer and set the following orientation on the build plate:
 
-<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20gear%20shaft%20v200%20build%20plate%20stl.jpg" height="240" > <img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20gear%20shaft%20v200%20build%20plate%203mf.jpg" height="240" ></p>
+<p align="center">
+  <img src="../Images/rigsby%20stage%20gear%20shaft%20v200%20build%20plate%20stl.jpg" height="240" > 
+  <img src="../Images/rigsby%20stage%20gear%20shaft%20v200%20build%20plate%203mf.jpg" height="240" >
+</p>
 
 Use the following slicer settings:
 
@@ -278,7 +305,9 @@ No matter the type of acrylic plates you buy, make sure that they are **cast** a
 
 Extruded acrylic contains residual stresses which are visible as stress-induced birefringence and will visually interfere with your transmitted light system (e.g., you can observe this in a transparent ruler). Cast acrylic is much less likely to have stress-induced birefringence. If you do not believe me, order one of each and compare them in crossed-polarized light.
 
-<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/transparent%20ruler%20crossed%20polarized%20light.jpg" width="480" >
+<p align="center">
+  <img src="../Images/transparent%20ruler%20crossed%20polarized%20light.jpg" width="480" >
+</p>
 
 #### 4.2.1. Polarizer plates
 
@@ -313,23 +342,33 @@ Once you have printed and purchased all of the components, you can proceed with 
 
 1. Attach the *light source*, *polarizer source*, *ice source*, and other *polarizer source* to two *leg* components as shown below. The connection points need to be pressed firmly together and are held in place by friction.
 
-<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%202.0%20v200%20assembly%20step01.jpg" width="480" >
+<p align="center">
+  <img src="../Images/rigsby%20stage%202.0%20v200%20assembly%20step01.jpg" width="480" >
+</p>
 
 2. Stand the assembly upright and attach another *leg* component.
 
-<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%202.0%20v200%20assembly%20step02.jpg" width="480" >
+<p align="center">
+  <img src="../Images/rigsby%20stage%202.0%20v200%20assembly%20step02.jpg" width="480" >
+</p>
 
 3. Take the *gear big* and place on it a *polarizer plate*, *polarizer*, and another *polarizer plate* as shown. Make sure the *gear big* is upright, meaning the polarizer sandwich is placed on the smaller inner lip. Do this twice.
 
-<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%202.0%20v200%20assembly%20step03.jpg" width="480" >
+<p align="center">
+  <img src="../Images/rigsby%20stage%202.0%20v200%20assembly%20step03.jpg" width="480" >
+</p>
 
 4. Place the *gear big* assemblies on each of the *polarizer source* components. Place the light panel on the *light source*.
 
-<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%202.0%20v200%20assembly%20step04.jpg" width="480" >
+<p align="center">
+  <img src="../Images/rigsby%20stage%202.0%20v200%20assembly%20step04.jpg" width="480" >
+</p>
 
 5. Attach the last *leg* component. Place a *gear small* component on each of the *polarizer source* components. Place the *gear shaft* through the *gear small* components. Et voilà! ¡Ya está!
 
-<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%202.0%20v200%20assembly%20step05.jpg" width="480" >
+<p align="center">
+  <img src="../Images/rigsby%20stage%202.0%20v200%20assembly%20step05.jpg" width="480" >
+</p>
 
 > [!NOTE]
 > If you plan to apply the wave-plate, you can place it between the uppermost *polarizer plate* and the upper *polarizer*, at a 45 degree angle to the *polarizer*. When you want to deploy the wave-plate in the transmitted light system, simply flip the *polarizer plate - wave-plate - polarizer - polarizer plate* sandwiched assembly and place it on the upper *gear big*. Now your transmitted light system is circularly polarized!
