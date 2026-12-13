@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this open-source polariscope design or documentation in your research, please cite it using the metadata below."
+type: hardware
+authors:
+  - given-names: "Cody C."
+    family-names: "Owen"
+    orcid: "https://orcid.org/0000-0003-0551-6973"
+repository-code: "https://github.com/cody-c-owen/rigsby-stage-2.0"
+url: "https://github.com/cody-c-owen/rigsby-stage-2.0"
+abstract: >-
+  Open-source, 3D-printable polariscope (Rigsby stage) designs (v200 and v350)
+  and fabrication manuals for microstructural analysis of ice thin sections
+  under crossed-, parallel-, and circular-polarized light.
+keywords:
+  - 3d-printing
+  - cryosphere
+  - crystallography
+  - ice
+  - ice-core
+  - open-source
+  - polariscope
+  - rigsby-stage
+  - sea-ice
+  - thin-section
+license: CC-BY-4.0
+title: "rigsby-stage-2.0"
+version: "1.0.0"
+date-released: "2026-12-13"
