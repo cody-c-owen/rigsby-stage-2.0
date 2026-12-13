@@ -32,7 +32,7 @@ To determine the _c_-axis of each grain, we inspect each grain and rotate the sp
 
 ### 2.1. Overview
 
-The [v350](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/v350/rigsby%20stage%202.0%20v350%20Drawing.pdf) is in essence a table with four legs and four levels. 
+The [v350](../Hardware/v350/rigsby%20stage%202.0%20v350%20Drawing.pdf) is in essence a table with four legs and four levels. 
 
 ![](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%202.0%20v350%20Drawing-1.jpg)
 
