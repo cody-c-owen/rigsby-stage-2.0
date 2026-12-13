@@ -196,7 +196,10 @@ One (1) *ice source* component is required to be printed.
 
 This component was printed on the Kobra 2 Max. Import [rigsby stage gear big v350.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/v350/STL/rigsby%20stage%20gear%20big%20v350.stl) into the slicer and set the following orientation on the build plate:
 
-<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20gear%20big%20v350%20build%20plate%20stl.jpg" height="240" > <img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20gear%20big%20v350%20build%20plate%203mf.jpg" height="240" ></p>
+<p align="center">
+  <img src="../Images/rigsby%20stage%20gear%20big%20v350%20build%20plate%20stl.jpg" height="240" > 
+  <img src="../Images/rigsby%20stage%20gear%20big%20v350%20build%20plate%203mf.jpg" height="240" >
+</p>
 
 > [!IMPORTANT]
 > The *gear big* must be oriented upside down on the build plate to ensure a smooth surface for the lip that is in contact with the *polarizer source*. If you look at the upper and lower inner lips on *gear big*, you will see the upper lip is smaller and the lower lip is bigger: the bigger lip needs to be facing up on the build plate.
