@@ -97,7 +97,7 @@ To allow for the most accessible form of open-source, I have included in this re
 * [GCODE](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/v350/GCODE): the example `.gcode` files to illustrate the file size, material type, and print duration in the file names.
 
 > [!WARNING]
-> The files in the PROJECT folder are based on a specific slicer and printer and may not be readable in all slicer softwares.
+> The files in the PROJECT folder are based on a specific slicer and printer and may not be readable in all slicer programs.
 > The files in the GCODE folder are based on a specific slicer and printer and will not be readable on all printers.
 
 ### 3.2. 3D printing
