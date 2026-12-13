@@ -34,7 +34,7 @@ To determine the _c_-axis of each grain, we inspect each grain and rotate the sp
 
 The [v350](../Hardware/v350/rigsby%20stage%202.0%20v350%20Drawing.pdf) is in essence a table with four legs and four levels. 
 
-![](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%202.0%20v350%20Drawing-1.jpg)
+![](../Images/rigsby%20stage%202.0%20v350%20Drawing-1.jpg)
 
 The levels in order from bottom to top:
 * First level is a support for the *light source*.
@@ -53,16 +53,16 @@ What makes the v350 especially useful is the ability to rotate the polarizers re
 
 The gear system was designed with simplicity and 3D-print fabrication limitations in mind. On each of the *polarizer source* levels is a *gear small* and *gear big*. A *gear shaft* runs through both *gear small* components and is used to rotate them synchronously. 
 
-<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/v350%20gear%20system.jpg" width="360" >
+<p align="center"><img src="../Images/v350%20gear%20system.jpg" width="360" >
 
 All gears are type spur and were designed based on this [YouTube video](https://www.youtube.com/watch?v=B8A_11o7QZ0). The design was made in Autodesk&#x00AE; Fusion following these steps:
 1. In Fusion, go to Utilities tab (1), go to Add-ins (2), go to Add-ins tab, select Python SpurGear (3), click Run (4):
 
-<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/v350%20spur%20gear%20step%201.jpg" width="720" >
+<p align="center"><img src="../Images/v350%20spur%20gear%20step%201.jpg" width="720" >
 
 2. The following appears on the righthand side of the screen:
 
-<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/v350%20spur%20gear%20step%202.jpg" width="240" >
+<p align="center"><img src="../Images/v350%20spur%20gear%20step%202.jpg" width="240" >
 
 3. Choose the following settings:
 
@@ -90,10 +90,10 @@ All other changes made to the spur gears for the designs were performed in Autod
 ### 3.1. Files on files on files
 
 To allow for the most accessible form of open-source, I have included in this repository all necessary file types which describe the hardware:
-* [CAD](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/v350/CAD): the Autodesk&#x00AE; Fusion `.f3d` files for components and `.f3z` file for the assembly.
-* [STL](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/v350/STL): the `.stl` files of the components, which can be viewed in GitHub <img src="https://github.com/github.png" alt="GitHub" style="vertical-align: middle; height: 1em;">.
-* [PROJECT](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/v350/PROJECT): the example `.3mf` project files of the components, which contain the relevant component orientation and printer settings to generate the G-code.
-* [GCODE](https://github.com/cody-c-owen/rigsby-stage-2.0/tree/main/Hardware/v350/GCODE): the example `.gcode` files to illustrate the file size, material type, and print duration in the file names.
+* [CAD](../Hardware/v350/CAD): the Autodesk&#x00AE; Fusion `.f3d` files for components and `.f3z` file for the assembly.
+* [STL](../Hardware/v350/STL): the `.stl` files of the components, which can be viewed in GitHub <img src="https://github.com/github.png" alt="GitHub" style="vertical-align: middle; height: 1em;">.
+* [PROJECT](../Hardware/v350/PROJECT): the example `.3mf` project files of the components, which contain the relevant component orientation and printer settings to generate the G-code.
+* [GCODE](../Hardware/v350/GCODE): the example `.gcode` files to illustrate the file size, material type, and print duration in the file names.
 
 > [!WARNING]
 > The files in the PROJECT folder are based on a specific slicer and printer and may not be readable in all slicer programs.
@@ -106,9 +106,12 @@ The components in the following sections can be 3D printed using a conventional 
 For a demonstration of the fabrication of the 3D-printed components for the v350, I show here how I oriented and printed the components. I used the slicer software [Anycubic Slicer Next](https://www.anycubic.com/slicerNextDownload) for each of the components to import the `.stl` file, create the `.3mf` project file, and finally generate the `.gcode` file. I used either an Anycubic [Kobra 2 Max](https://wiki.anycubic.com/en/fdm-3d-printer/kobra-2-max) (print volume: 420 by 420 by 500 mm LxWxH) or [Kobra 2 Pro](https://wiki.anycubic.com/en/fdm-3d-printer/kobra-2-pro) (print volume: 220 by 220 by 250 mm LxWxH) printer for printing the components; I specify which for each component below. I printed all components in white or black standard PLA filament.
 
 #### 3.2.1. Leg
-This component was printed on the Kobra 2 Max. Import [rigsby stage leg v350.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/v350/STL/rigsby%20stage%20leg%20v350.stl) into the slicer and set the following orientation on the build plate:
+This component was printed on the Kobra 2 Max. Import [rigsby stage leg v350.stl](../Hardware/v350/STL/rigsby%20stage%20leg%20v350.stl) into the slicer and set the following orientation on the build plate:
 
-<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20leg%20v350%20build%20plate%20stl.jpg" height="240" > <img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20leg%20v350%20build%20plate%203mf.jpg" height="240" ></p>
+<p align="center">
+  <img src="../Images/rigsby%20stage%20leg%20v350%20build%20plate%20stl.jpg" height="240" >
+  <img src="../Images/rigsby%20stage%20leg%20v350%20build%20plate%203mf.jpg" height="240" >
+</p>
 
 Use the following slicer settings:
 
@@ -125,9 +128,12 @@ Four (4) *leg* components are required to be printed.
 
 #### 3.2.2. Light source
 
-This component was printed on the Kobra 2 Max. Import [rigsby stage light source v350.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/v350/STL/rigsby%20stage%20light%20source%20v350.stl) into the slicer and set the following orientation on the build plate:
+This component was printed on the Kobra 2 Max. Import [rigsby stage light source v350.stl](../Hardware/v350/STL/rigsby%20stage%20light%20source%20v350.stl) into the slicer and set the following orientation on the build plate:
 
-<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20light%20source%20v350%20build%20plate%20stl.jpg" height="240" > <img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20light%20source%20v350%20build%20plate%203mf.jpg" height="240" ></p>
+<p align="center">
+  <img src="../Images/rigsby%20stage%20light%20source%20v350%20build%20plate%20stl.jpg" height="240" > 
+  <img src="../Images/rigsby%20stage%20light%20source%20v350%20build%20plate%203mf.jpg" height="240" >
+</p>
 
 Use the following slicer settings:
 
@@ -144,9 +150,12 @@ One (1) *light source* component is required to be printed.
 
 #### 3.2.3. Polarizer source
 
-This component was printed on the Kobra 2 Max. Import [rigsby stage polarizer source v350.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/v350/STL/rigsby%20stage%20polarizer%20source%20v350.stl) into the slicer and set the following orientation on the build plate:
+This component was printed on the Kobra 2 Max. Import [rigsby stage polarizer source v350.stl](../Hardware/v350/STL/rigsby%20stage%20polarizer%20source%20v350.stl) into the slicer and set the following orientation on the build plate:
 
-<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20polarizer%20source%20v350%20build%20plate%20stl.jpg" height="240" > <img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20polarizer%20source%20v350%20build%20plate%203mf.jpg" height="240" ></p>
+<p align="center">
+  <img src="../Images/rigsby%20stage%20polarizer%20source%20v350%20build%20plate%20stl.jpg" height="240" > 
+  <img src="../Images/rigsby%20stage%20polarizer%20source%20v350%20build%20plate%203mf.jpg" height="240" >
+</p>
 
 Use the following slicer settings:
 
@@ -163,9 +172,12 @@ Two (2) *polarizer source* components are required to be printed.
 
 #### 3.2.4. Ice source
 
-This component was printed on the Kobra 2 Max. Import [rigsby stage ice source v350.stl](https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Hardware/v350/STL/rigsby%20stage%20ice%20source%20v350.stl) into the slicer and set the following orientation on the build plate:
+This component was printed on the Kobra 2 Max. Import [rigsby stage ice source v350.stl](../Hardware/v350/STL/rigsby%20stage%20ice%20source%20v350.stl) into the slicer and set the following orientation on the build plate:
 
-<p align="center"><img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20ice%20source%20v350%20build%20plate%20stl.jpg" height="240" > <img src="https://github.com/cody-c-owen/rigsby-stage-2.0/blob/main/Images/rigsby%20stage%20ice%20source%20v350%20build%20plate%203mf.jpg" height="240" ></p>
+<p align="center">
+  <img src="../Images/rigsby%20stage%20ice%20source%20v350%20build%20plate%20stl.jpg" height="240" > 
+  <img src="../Images/rigsby%20stage%20ice%20source%20v350%20build%20plate%203mf.jpg" height="240" >
+</p>
 
 Use the following slicer settings:
 
