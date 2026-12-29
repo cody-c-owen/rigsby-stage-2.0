@@ -30,7 +30,7 @@ To determine the _c_-axis of each grain, we inspect each grain and rotate the sp
 
 ### 2.1. Overview
 
-The [v350](../Hardware/v350/rigsby%20stage%202.0%20v350%20Drawing.pdf) is in essence a table with four legs and four levels. Note that although the material of the 3D-printed components is "ABS Plastic" in the drawing, I recommend either PLA (easier and cheaper to print) or ABS (harder and more costly but more resilient) filaments; I refer to them interchangeably in this manual.
+The [v350](../Hardware/v350/rigsby%20stage%202.0%20v350%20Drawing.pdf) is in essence a table with four legs and four levels. Note that although the material of the 3D-printed components is "ABS Plastic" in the drawing, I recommend either PLA (easier and cheaper to print) or ABS (harder and more costly to print but more resilient) filaments; I refer to them interchangeably in this manual.
 
 ![](../Images/rigsby%20stage%202.0%20v350%20Drawing-1.jpg)
 
