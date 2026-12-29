@@ -284,7 +284,10 @@ In the Netherlands, I bought this [ceiling light](https://www.gamma.nl/assortime
 
 ### 4.2. Acrylic plates
 
-No matter the type of acrylic plates you buy, make sure that they are **cast** and NOT extruded acrylic. The difference in manufacturing is this:
+> [!WARNING]
+> No matter the type of acrylic plates you buy, make sure that they are **cast** and NOT extruded acrylic.
+
+ The difference in manufacturing between cast and extruded acrylic is this:
 * Cast acrylic is poured into a mold and allowed to settle and cool to gain its form, releasing any residual stresses from the pouring process.
 * Extruded acrylic is forced through a mold or form into its shape, which retains the residual stresses during cooling.
 
