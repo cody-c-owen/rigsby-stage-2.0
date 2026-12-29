@@ -330,7 +330,7 @@ Polarizing Film (XP38)](https://www.edmundoptics.eu/ViewDocument/prnt_20240.pdf)
 
 The polarizers will have to be cut to size: a diameter of 170 mm. 
 
-> [!NOTE]
+> [!IMPORTANT]
 > Each polarizer sheet comes with a plastic protective film covering both sides. I strongly recommend NOT removing them until after you have cut the polarizer into its final shape and size. Only after you have cut the polarizer do I suggest removing the protective film, and really only immediately before placing the polarizers between the acrylic polarizer plates. I say this because the polarizers can be easily scratched or damaged, and that damage is quite visible when viewing the transmitted light system. The other benefit to keeping the protective film on until installation is that you can mark the film with marker for more accurate cutting of the film.
 
 ### 4.4. Wave-plate
