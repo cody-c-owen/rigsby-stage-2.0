@@ -1,7 +1,5 @@
 # Rigsby stage 2.0 v350 manual
 
-> [!WARNING]
-> :construction:*This document is under construction!*:construction:
 
 ## 1. Introduction
 
@@ -275,8 +273,6 @@ One (1) *gear shaft* component is required to be printed.
 
 If you had to split the components to fit them on the build plate for printing, you will now need to glue the split components together. I recommend this [cyanoacrylate glue](https://www.dehoutdraaierij.nl/en/shop/ca-120-50-ca-120-ca-glue-50-gr-544) and this 3D print [adhesive activator](https://www.dehoutdraaierij.nl/en/shop/act400-activator-voor-ca-glue-505). Alternatively, you can use a two-part epoxy.
 
-:construction:_Under construction..._:construction:
-
 ## 4. Components to purchase
 
 You will need to purchase the following equipment which cannot be 3D printed.
@@ -389,7 +385,3 @@ You probably have noticed that each *polarizer source* has small azimuthal marki
 * Parallel-polarized light: 0 degrees with transparent ruler in image for scale (1 photograph)
 
 I recommend setting the photograph color space to Adobe RGB, the general settings to manual, the ISO to the lowest or second-lowest value (e.g., 200), and adjust the focus manually to avoid changes during rotation. As mentioned earlier, record or determine the color temperature of the light source. With these images, your thin section is well-captured for analysis. Please review [Owen and Hendrikse (2023)](../README.md#4-references) for next steps. I am in the process of making another GitHub repository for an updated version of the *Colorice* thin section image processing tool (current version in [![MATLAB](https://img.shields.io/badge/MATLAB-%23e16737.svg?style=flat&logo=matlab&logoColor=white)](https://www.mathworks.com/products/matlab.html), new version will be in [![Python](https://img.shields.io/badge/python-%233776AB.svg?logo=python)](https://www.python.org/) ); please stay tuned for updates.
-
-
-
-:construction:_Under construction..._:construction:
