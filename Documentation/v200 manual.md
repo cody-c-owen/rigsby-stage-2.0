@@ -184,7 +184,7 @@ Two (2) *polarizer source* components are required to be printed.
 
 #### 3.2.4. Ice source
 
-Import [rigsby stage ice source v200.stl](../Hardware/v200/STL/rigsby%20stage%20ice%20source%20v200.stl) into the slicer and set the following orientation on the build plate:
+Import [rigsby_stage_ice_source_v200.stl](../Hardware/v200/STL/rigsby_stage_ice_source_v200.stl) into the slicer and set the following orientation on the build plate:
 
 <p align="center">
   <img src="../Images/rigsby%20stage%20ice%20source%20v200%20build%20plate%20stl.jpg" height="240" >
@@ -209,7 +209,7 @@ One (1) *ice source* component is required to be printed.
 
 #### 3.2.5. Gear big
 
-Import [rigsby stage gear big v200.stl](../Hardware/v200/STL/rigsby%20stage%20gear%20big%20v200.stl) into the slicer and set the following orientation on the build plate:
+Import [rigsby_stage_gear_big_v200.stl](../Hardware/v200/STL/rigsby_stage_gear_big_v200.stl) into the slicer and set the following orientation on the build plate:
 
 <p align="center">
   <img src="../Images/rigsby%20stage%20gear%20big%20v200%20build%20plate%20stl.jpg" height="240" >
@@ -237,7 +237,7 @@ Two (2) *gear big* components are required to be printed.
 
 #### 3.2.6. Gear small
 
-Import [rigsby stage gear small v200.stl](../Hardware/v200/STL/rigsby%20stage%20gear%20small%20v200.stl) into the slicer and set the following orientation on the build plate:
+Import [rigsby_stage_gear_small_v200.stl](../Hardware/v200/STL/rigsby_stage_gear_small_v200.stl) into the slicer and set the following orientation on the build plate:
 
 <p align="center">
   <img src="../Images/rigsby%20stage%20gear%20small%20v200%20build%20plate%20stl.jpg" height="240" > 
@@ -262,7 +262,7 @@ Two (2) *gear small* components are required to be printed.
 
 #### 3.2.7. Gear shaft
 
-Import [rigsby stage gear shaft v200.stl](../Hardware/v200/STL/rigsby%20stage%20gear%20shaft%20v200.stl) into the slicer and set the following orientation on the build plate:
+Import [rigsby_stage_gear_shaft_v200.stl](../Hardware/v200/STL/rigsby_stage_gear_shaft_v200.stl) into the slicer and set the following orientation on the build plate:
 
 <p align="center">
   <img src="../Images/rigsby%20stage%20gear%20shaft%20v200%20build%20plate%20stl.jpg" height="240" > 
