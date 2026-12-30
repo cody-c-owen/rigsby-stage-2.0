@@ -112,7 +112,7 @@ For a demonstration of the fabrication of the 3D-printed components for the v200
 
 #### 3.2.1. Leg
 
-Import [rigsby stage leg v200.stl](../Hardware/v200/STL/rigsby%20stage%20leg%20v200.stl) into the slicer and set the following orientation on the build plate:
+Import [rigsby_stage_leg_v200.stl](../Hardware/v200/STL/rigsby_stage_leg_v200.stl) into the slicer and set the following orientation on the build plate:
 
 <p align="center">
   <img src="../Images/rigsby%20stage%20leg%20v200%20build%20plate%20stl.jpg" height="240" > 
@@ -134,7 +134,7 @@ Four (4) *leg* components are required to be printed.
 
 #### 3.2.2. Light source
 
-Import [rigsby stage light source v200.stl](../Hardware/v200/STL/rigsby%20stage%20light%20source%20v200.stl) into the slicer and set the following orientation on the build plate:
+Import [rigsby_stage_light_source_v200.stl](../Hardware/v200/STL/rigsby_stage_light_source_v200.stl) into the slicer and set the following orientation on the build plate:
 
 <p align="center">
   <img src="../Images/rigsby%20stage%20light%20source%20v200%20build%20plate%20stl.jpg" height="240" > 
@@ -159,7 +159,7 @@ One (1) *light source* component is required to be printed.
 
 #### 3.2.3. Polarizer source
 
-Import [rigsby stage polarizer source v200.stl](../Hardware/v200/STL/rigsby%20stage%20polarizer%20source%20v200.stl) into the slicer and set the following orientation on the build plate:
+Import [rigsby_stage_polarizer_source_v200.stl](../Hardware/v200/STL/rigsby_stage_polarizer_source_v200.stl) into the slicer and set the following orientation on the build plate:
 
 <p align="center">
   <img src="../Images/rigsby%20stage%20polarizer%20source%20v200%20build%20plate%20stl.jpg" height="240" >
