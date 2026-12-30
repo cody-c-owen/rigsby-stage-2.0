@@ -148,7 +148,7 @@ One (1) *light source* component is required to be printed.
 
 #### 3.2.3. Polarizer source
 
-This component was printed on the Kobra 2 Max. Import [rigsby stage polarizer source v350.stl](../Hardware/v350/STL/rigsby%20stage%20polarizer%20source%20v350.stl) into the slicer and set the following orientation on the build plate:
+This component was printed on the Kobra 2 Max. Import [rigsby_stage_polarizer_source_v350.stl](../Hardware/v350/STL/rigsby_stage_polarizer_source_v350.stl) into the slicer and set the following orientation on the build plate:
 
 <p align="center">
   <img src="../Images/rigsby%20stage%20polarizer%20source%20v350%20build%20plate%20stl.jpg" height="240" > 
@@ -170,7 +170,7 @@ Two (2) *polarizer source* components are required to be printed.
 
 #### 3.2.4. Ice source
 
-This component was printed on the Kobra 2 Max. Import [rigsby stage ice source v350.stl](../Hardware/v350/STL/rigsby%20stage%20ice%20source%20v350.stl) into the slicer and set the following orientation on the build plate:
+This component was printed on the Kobra 2 Max. Import [rigsby_stage_ice_source_v350.stl](../Hardware/v350/STL/rigsby_stage_ice_source_v350.stl) into the slicer and set the following orientation on the build plate:
 
 <p align="center">
   <img src="../Images/rigsby%20stage%20ice%20source%20v350%20build%20plate%20stl.jpg" height="240" > 
@@ -192,7 +192,7 @@ One (1) *ice source* component is required to be printed.
 
 #### 3.2.5. Gear big
 
-This component was printed on the Kobra 2 Max. Import [rigsby stage gear big v350.stl](../Hardware/v350/STL/rigsby%20stage%20gear%20big%20v350.stl) into the slicer and set the following orientation on the build plate:
+This component was printed on the Kobra 2 Max. Import [rigsby_stage_gear_big_v350.stl](../Hardware/v350/STL/rigsby_stage_gear_big_v350.stl) into the slicer and set the following orientation on the build plate:
 
 <p align="center">
   <img src="../Images/rigsby%20stage%20gear%20big%20v350%20build%20plate%20stl.jpg" height="240" > 
@@ -220,7 +220,7 @@ Two (2) *gear big* components are required to be printed.
 
 #### 3.2.6. Gear small
 
-This component was printed on the Kobra 2 Pro. Import [rigsby stage gear small v350.stl](../Hardware/v350/STL/rigsby%20stage%20gear%20small%20v350.stl) into the slicer and set the following orientation on the build plate:
+This component was printed on the Kobra 2 Pro. Import [rigsby_stage_gear_small_v350.stl](../Hardware/v350/STL/rigsby_stage_gear_small_v350.stl) into the slicer and set the following orientation on the build plate:
 
 <p align="center">
   <img src="../Images/rigsby%20stage%20gear%20small%20v350%20build%20plate%20stl.jpg" height="240" > 
@@ -245,7 +245,7 @@ Two (2) *gear small* components are required to be printed.
 
 #### 3.2.7. Gear shaft
 
-This component was printed on the Kobra 2 Pro. Import [rigsby stage gear shaft v350.stl](../Hardware/v350/STL/rigsby%20stage%20gear%20shaft%20v350.stl) into the slicer and set the following orientation on the build plate:
+This component was printed on the Kobra 2 Pro. Import [rigsby_stage_gear_shaft_v350.stl](../Hardware/v350/STL/rigsby_stage_gear_shaft_v350.stl) into the slicer and set the following orientation on the build plate:
 
 <p align="center">
   <img src="../Images/rigsby%20stage%20gear%20shaft%20v350%20build%20plate%20stl.jpg" height="240" > 
