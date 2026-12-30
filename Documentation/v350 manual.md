@@ -104,7 +104,7 @@ The components in the following sections can be 3D printed using a conventional 
 For a demonstration of the fabrication of the 3D-printed components for the v350, I show here how I oriented and printed the components. I used the slicer software [Anycubic Slicer Next](https://www.anycubic.com/slicerNextDownload) for each of the components to import the `.stl` file, create the `.3mf` project file, and finally generate the `.gcode` file. I used either an Anycubic [Kobra 2 Max](https://wiki.anycubic.com/en/fdm-3d-printer/kobra-2-max) (print volume: 420 by 420 by 500 mm LxWxH) or [Kobra 2 Pro](https://wiki.anycubic.com/en/fdm-3d-printer/kobra-2-pro) (print volume: 220 by 220 by 250 mm LxWxH) printer for printing the components; I specify which for each component below. I printed all components in white or black standard PLA filament.
 
 #### 3.2.1. Leg
-This component was printed on the Kobra 2 Max. Import [rigsby stage leg v350.stl](../Hardware/v350/STL/rigsby%20stage%20leg%20v350.stl) into the slicer and set the following orientation on the build plate:
+This component was printed on the Kobra 2 Max. Import [rigsby_stage_leg_v350.stl](../Hardware/v350/STL/rigsby_stage_leg_v350.stl) into the slicer and set the following orientation on the build plate:
 
 <p align="center">
   <img src="../Images/rigsby%20stage%20leg%20v350%20build%20plate%20stl.jpg" height="240" >
