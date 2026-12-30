@@ -126,7 +126,7 @@ Four (4) *leg* components are required to be printed.
 
 #### 3.2.2. Light source
 
-This component was printed on the Kobra 2 Max. Import [rigsby stage light source v350.stl](../Hardware/v350/STL/rigsby%20stage%20light%20source%20v350.stl) into the slicer and set the following orientation on the build plate:
+This component was printed on the Kobra 2 Max. Import [rigsby_stage_light_source_v350.stl](../Hardware/v350/STL/rigsby_stage_light_source_v350.stl) into the slicer and set the following orientation on the build plate:
 
 <p align="center">
   <img src="../Images/rigsby%20stage%20light%20source%20v350%20build%20plate%20stl.jpg" height="240" > 
